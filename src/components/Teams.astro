@@ -1,0 +1,31 @@
+---
+import Page from "../layouts/Page.astro";
+import { asset, day, link, time } from "../lib/i18n";
+import { news, otherTeams, state, teamFixtures, teams, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const photo = { women: 8185, men: 8200 } as Record<string, number>;
+const seniors = teams.map((t) => { const fs = teamFixtures(t.id), next = fs.find((f) => state(f) === "soon"), last = fs.filter((f) => f.score).at(-1)!; return { t, next, last, img: news.find((n) => n.id === photo[t.id])!.image! }; });
+const groups = [["women-youth", zh ? "女子青年隊" : "Women's youth teams"], ["men-youth", zh ? "男子青年隊" : "Men's youth teams"], ["futsal", zh ? "五人制代表隊" : "Futsal teams"]];
+---
+<Page lang={lang} path="teams" title={zh ? "國家代表隊 | CTFA" : "National teams | CTFA"} description={zh ? "11支國家代表隊的名單、賽程與賽果。" : "Squads, fixtures and results for all 11 national teams."}>
+  <section class="top dark"><div class="wrap"><h1>{zh ? "國家代表隊" : "National teams"}</h1></div></section>
+  <section class="seniors"><div class="wrap">{seniors.map(({ t, next, last, img }) => (
+    <a href={link(lang, `teams/${t.id}`)}><img src={asset(img)} alt="" width="1600" height="1067" /><div>
+      <h2>{t.name[lang]}</h2>
+      <p>{next ? <><b>{zh ? "下一場" : "Next"}</b>{`${next.home.name[lang]} ${zh ? "對" : "v"} ${next.away.name[lang]}${zh ? "，" : ", "}${day(lang, next.kickoff)} ${time(next.kickoff)}`}</> : <><b>{zh ? "上一場" : "Last"}</b>{`${last.home.name[lang]} ${last.score!.join("–")} ${last.away.name[lang]}`}</>}</p>
+    </div></a>))}</div></section>
+  {groups.map(([g, name]) => <section class="grp" id={g}><div class="wrap"><h2>{name}</h2><ul>{otherTeams.filter((t) => t.group === g).map((t) => (
+    <li><a href={link(lang, `teams/${t.id}`)}><h3>{t.name[lang]}</h3><p>{t.updates[0]!.title[lang]}</p></a></li>))}</ul></div></section>)}
+</Page>
+<style>
+  .top { padding-block: clamp(40px, 5vw, 72px) clamp(130px, 14vw, 210px); } h1 { font-size: var(--h1); }
+  .seniors { margin-top: calc(-1 * clamp(90px, 10vw, 150px)); } .seniors .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .seniors a { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--white); box-shadow: 0 14px 40px #06162e26; } .seniors a:hover h2 { color: var(--blue); }
+  .seniors img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; } .seniors a > div { padding: 24px 28px 30px; } .seniors h2 { margin-bottom: 10px; } .seniors p { line-height: 1.5; } .seniors b { margin-right: .6em; color: var(--blue); }
+  .grp { padding-top: 64px; scroll-margin-top: 60px; } .grp:last-of-type { padding-bottom: var(--section); } .grp h2 { font-size: 1.75rem; margin-bottom: 18px; } .grp ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .grp a { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: 34px; justify-content: space-between; height: 100%; min-height: 190px; padding: 24px; border-radius: var(--radius); background: var(--blue); color: var(--white); } .grp a:hover { background: var(--navy); }
+  .grp a::before { content: ""; position: absolute; z-index: -1; inset: 0 -30% 0 70%; background: #ffffff14; transform: skewX(calc(-1 * var(--slant))); } .grp h3 { font-size: 1.75rem; font-weight: 850; font-stretch: 112%; line-height: 1.15; } .grp p { font-size: .9375rem; line-height: 1.45; color: #d5e6fb; }
+  @media (max-width: 760px) { .seniors .wrap { grid-template-columns: minmax(0, 1fr); } .seniors a > div { padding: 20px 22px 24px; } }
+</style>

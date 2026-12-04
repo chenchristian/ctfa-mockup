@@ -1,0 +1,37 @@
+---
+import MatchCard from "./MatchCard.astro";
+import { link } from "../lib/i18n";
+import { fixtures, now, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const of = (g: string) => fixtures.filter((f) => f.group === g);
+const take = (g: string, past: number, soon: number) => [...of(g).filter((f) => f.score).slice(-past), ...of(g).filter((f) => !f.score && new Date(f.kickoff) > now).slice(0, soon)];
+const list = [...take("nat", 5, 2), ...take("men", 4, 8), ...take("mulan", 3, 6)].sort((a, b) => +new Date(a.kickoff) - +new Date(b.kickoff));
+const tabs = [["all", zh ? "全部" : "All"], ["nat", zh ? "國家代表隊" : "National teams"], ["men", zh ? "企業甲級" : "Premier League"], ["mulan", zh ? "木蘭聯賽" : "Mulan League"]];
+---
+<section class="strip" aria-label={zh ? "賽程與賽果" : "Fixtures and results"}>
+  <div class="wrap top">
+    <div class="tabs">{tabs.map(([k, n], i) => <button data-f={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
+    <a class="more" href={link(lang, "matches")}>{zh ? "所有賽程與賽果" : "All fixtures and results"}</a>
+  </div>
+  <ul class="rail" tabindex="0">{list.map((f) => <li data-k={f.group} data-up={f.score ? undefined : ""}><MatchCard lang={lang} f={f} /></li>)}</ul>
+</section>
+<script>
+  const rail = document.querySelector<HTMLElement>(".rail")!;
+  const items = [...rail.children] as HTMLElement[];
+  const toNext = () => { const n = items.find((i) => !i.hidden && "up" in i.dataset) ?? items.filter((i) => !i.hidden).at(-1); if (n) rail.scrollLeft = n.offsetLeft - parseFloat(getComputedStyle(rail).paddingLeft); };
+  const btns = document.querySelectorAll<HTMLButtonElement>(".strip .tabs button");
+  btns.forEach((b) => b.addEventListener("click", () => {
+    btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    items.forEach((i) => { i.hidden = b.dataset.f !== "all" && i.dataset.k !== b.dataset.f; });
+    toNext();
+  }));
+  toNext();
+</script>
+<style>
+  .strip { padding-block: 32px 8px; }
+  .top { display: flex; flex-wrap: wrap; gap: 14px 24px; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+  .rail { position: relative; display: flex; gap: 14px; overflow-x: auto; padding: 6px max(var(--gutter), (100vw - var(--page)) / 2) 22px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .rail li { flex: 0 0 252px; }
+</style>

@@ -1,0 +1,1425 @@
+{
+  "name": {
+    "en": "National Schoolchildren's Cup 2026",
+    "zh": "2026全國學童盃足球錦標賽"
+  },
+  "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8552-1118.html",
+  "divisions": [
+    {
+      "id": "s4",
+      "name": {
+        "en": "School boys, Grade 4",
+        "zh": "學校男子四年級組"
+      },
+      "groups": [
+        {
+          "name": "A",
+          "teams": [
+            {
+              "en": "Ximen",
+              "zh": "西門國小"
+            },
+            {
+              "en": "Guo’an",
+              "zh": "國安國小"
+            },
+            {
+              "en": "Wenshan",
+              "zh": "文山國小"
+            },
+            {
+              "en": "Minhe",
+              "zh": "民和國小"
+            }
+          ]
+        },
+        {
+          "name": "B",
+          "teams": [
+            {
+              "en": "Shun’an",
+              "zh": "順安國小"
+            },
+            {
+              "en": "Xitun",
+              "zh": "西屯國小"
+            },
+            {
+              "en": "Jiande",
+              "zh": "建德國小"
+            },
+            {
+              "en": "Zhongshan",
+              "zh": "中山國小"
+            }
+          ]
+        },
+        {
+          "name": "C",
+          "teams": [
+            {
+              "en": "Fengli",
+              "zh": "豐里國小"
+            },
+            {
+              "en": "Ruixing",
+              "zh": "瑞興國小"
+            },
+            {
+              "en": "Xiehe",
+              "zh": "協和國小"
+            },
+            {
+              "en": "Qingshui",
+              "zh": "清水國小"
+            }
+          ]
+        },
+        {
+          "name": "D",
+          "teams": [
+            {
+              "en": "Tianmu",
+              "zh": "天母國小"
+            },
+            {
+              "en": "Tong’an",
+              "zh": "同安國小"
+            },
+            {
+              "en": "Beicheng",
+              "zh": "北成國小"
+            },
+            {
+              "en": "Nanping",
+              "zh": "南屏國小"
+            }
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "no": 1,
+          "date": "2026-12-07",
+          "time": "08:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Ximen",
+            "zh": "西門國小"
+          },
+          "away": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          }
+        },
+        {
+          "no": 2,
+          "date": "2026-12-07",
+          "time": "08:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          },
+          "away": {
+            "en": "Minhe",
+            "zh": "民和國小"
+          }
+        },
+        {
+          "no": 3,
+          "date": "2026-12-07",
+          "time": "09:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Shun’an",
+            "zh": "順安國小"
+          },
+          "away": {
+            "en": "Xitun",
+            "zh": "西屯國小"
+          }
+        },
+        {
+          "no": 4,
+          "date": "2026-12-07",
+          "time": "09:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          },
+          "away": {
+            "en": "Zhongshan",
+            "zh": "中山國小"
+          }
+        },
+        {
+          "no": 5,
+          "date": "2026-12-07",
+          "time": "10:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Fengli",
+            "zh": "豐里國小"
+          },
+          "away": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          }
+        },
+        {
+          "no": 6,
+          "date": "2026-12-07",
+          "time": "10:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          },
+          "away": {
+            "en": "Qingshui",
+            "zh": "清水國小"
+          }
+        },
+        {
+          "no": 7,
+          "date": "2026-12-07",
+          "time": "11:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Tianmu",
+            "zh": "天母國小"
+          },
+          "away": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          }
+        },
+        {
+          "no": 8,
+          "date": "2026-12-07",
+          "time": "11:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          },
+          "away": {
+            "en": "Nanping",
+            "zh": "南屏國小"
+          }
+        },
+        {
+          "no": 9,
+          "date": "2026-12-08",
+          "time": "08:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          },
+          "away": {
+            "en": "Ximen",
+            "zh": "西門國小"
+          }
+        },
+        {
+          "no": 10,
+          "date": "2026-12-08",
+          "time": "08:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Minhe",
+            "zh": "民和國小"
+          },
+          "away": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          }
+        },
+        {
+          "no": 11,
+          "date": "2026-12-08",
+          "time": "09:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          },
+          "away": {
+            "en": "Shun’an",
+            "zh": "順安國小"
+          }
+        },
+        {
+          "no": 12,
+          "date": "2026-12-08",
+          "time": "09:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Zhongshan",
+            "zh": "中山國小"
+          },
+          "away": {
+            "en": "Xitun",
+            "zh": "西屯國小"
+          }
+        },
+        {
+          "no": 13,
+          "date": "2026-12-08",
+          "time": "10:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          },
+          "away": {
+            "en": "Fengli",
+            "zh": "豐里國小"
+          }
+        },
+        {
+          "no": 14,
+          "date": "2026-12-08",
+          "time": "10:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Qingshui",
+            "zh": "清水國小"
+          },
+          "away": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          }
+        },
+        {
+          "no": 15,
+          "date": "2026-12-08",
+          "time": "11:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          },
+          "away": {
+            "en": "Tianmu",
+            "zh": "天母國小"
+          }
+        },
+        {
+          "no": 16,
+          "date": "2026-12-08",
+          "time": "11:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Nanping",
+            "zh": "南屏國小"
+          },
+          "away": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          }
+        },
+        {
+          "no": 17,
+          "date": "2026-12-09",
+          "time": "08:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Ximen",
+            "zh": "西門國小"
+          },
+          "away": {
+            "en": "Minhe",
+            "zh": "民和國小"
+          }
+        },
+        {
+          "no": 18,
+          "date": "2026-12-09",
+          "time": "08:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          },
+          "away": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          }
+        },
+        {
+          "no": 19,
+          "date": "2026-12-09",
+          "time": "09:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Shun’an",
+            "zh": "順安國小"
+          },
+          "away": {
+            "en": "Zhongshan",
+            "zh": "中山國小"
+          }
+        },
+        {
+          "no": 20,
+          "date": "2026-12-09",
+          "time": "09:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Xitun",
+            "zh": "西屯國小"
+          },
+          "away": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          }
+        },
+        {
+          "no": 21,
+          "date": "2026-12-09",
+          "time": "10:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Fengli",
+            "zh": "豐里國小"
+          },
+          "away": {
+            "en": "Qingshui",
+            "zh": "清水國小"
+          }
+        },
+        {
+          "no": 22,
+          "date": "2026-12-09",
+          "time": "10:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          },
+          "away": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          }
+        },
+        {
+          "no": 23,
+          "date": "2026-12-09",
+          "time": "11:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Tianmu",
+            "zh": "天母國小"
+          },
+          "away": {
+            "en": "Nanping",
+            "zh": "南屏國小"
+          }
+        },
+        {
+          "no": 24,
+          "date": "2026-12-09",
+          "time": "11:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          },
+          "away": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          }
+        },
+        {
+          "no": 25,
+          "date": "2026-12-10",
+          "time": "09:30",
+          "pitch": "A",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group A winner",
+            "zh": "A組第一"
+          },
+          "away": {
+            "en": "Group D runner-up",
+            "zh": "D組第二"
+          }
+        },
+        {
+          "no": 26,
+          "date": "2026-12-10",
+          "time": "09:30",
+          "pitch": "B",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group B winner",
+            "zh": "B組第一"
+          },
+          "away": {
+            "en": "Group C runner-up",
+            "zh": "C組第二"
+          }
+        },
+        {
+          "no": 27,
+          "date": "2026-12-10",
+          "time": "10:30",
+          "pitch": "A",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group C winner",
+            "zh": "C組第一"
+          },
+          "away": {
+            "en": "Group B runner-up",
+            "zh": "B組第二"
+          }
+        },
+        {
+          "no": 28,
+          "date": "2026-12-10",
+          "time": "10:30",
+          "pitch": "B",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group D winner",
+            "zh": "D組第一"
+          },
+          "away": {
+            "en": "Group A runner-up",
+            "zh": "A組第二"
+          }
+        },
+        {
+          "no": 29,
+          "date": "2026-12-11",
+          "time": "09:30",
+          "pitch": "A",
+          "stage": "semi",
+          "group": null,
+          "home": {
+            "en": "Winner of match 25",
+            "zh": "第25場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 26",
+            "zh": "第26場勝隊"
+          }
+        },
+        {
+          "no": 30,
+          "date": "2026-12-11",
+          "time": "09:30",
+          "pitch": "B",
+          "stage": "semi",
+          "group": null,
+          "home": {
+            "en": "Winner of match 27",
+            "zh": "第27場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 28",
+            "zh": "第28場勝隊"
+          }
+        },
+        {
+          "no": 31,
+          "date": "2026-12-11",
+          "time": "13:30",
+          "pitch": "A",
+          "stage": "third",
+          "group": null,
+          "home": {
+            "en": "Loser of match 29",
+            "zh": "第29場敗隊"
+          },
+          "away": {
+            "en": "Loser of match 30",
+            "zh": "第30場敗隊"
+          }
+        },
+        {
+          "no": 32,
+          "date": "2026-12-11",
+          "time": "13:30",
+          "pitch": "B",
+          "stage": "final",
+          "group": null,
+          "home": {
+            "en": "Winner of match 30",
+            "zh": "第30場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 29",
+            "zh": "第29場勝隊"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": {
+        "en": "School boys, Grade 6",
+        "zh": "學校男子六年級組"
+      },
+      "groups": [
+        {
+          "name": "A",
+          "teams": [
+            {
+              "en": "Chenggong",
+              "zh": "成功國小"
+            },
+            {
+              "en": "Nanguo",
+              "zh": "南郭國小"
+            },
+            {
+              "en": "Jinhu",
+              "zh": "金湖國小"
+            },
+            {
+              "en": "Kaixuan",
+              "zh": "凱旋國小"
+            }
+          ]
+        },
+        {
+          "name": "B",
+          "teams": [
+            {
+              "en": "Wenshan",
+              "zh": "文山國小"
+            },
+            {
+              "en": "Guo’an",
+              "zh": "國安國小"
+            },
+            {
+              "en": "Beicheng",
+              "zh": "北成國小"
+            },
+            {
+              "en": "Xiehe",
+              "zh": "協和國小"
+            }
+          ]
+        },
+        {
+          "name": "C",
+          "teams": [
+            {
+              "en": "Jiande",
+              "zh": "建德國小"
+            },
+            {
+              "en": "Shidong Whirlwind",
+              "zh": "士東旋風"
+            },
+            {
+              "en": "Fengxiang",
+              "zh": "鳳翔國小"
+            },
+            {
+              "en": "Laicuo",
+              "zh": "賴厝國小"
+            }
+          ]
+        },
+        {
+          "name": "D",
+          "teams": [
+            {
+              "en": "Qiao’ai",
+              "zh": "僑愛國小"
+            },
+            {
+              "en": "Tong’an",
+              "zh": "同安國小"
+            },
+            {
+              "en": "Ruixing",
+              "zh": "瑞興國小"
+            },
+            {
+              "en": "Luzhou",
+              "zh": "蘆洲國小"
+            }
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "no": 1,
+          "date": "2026-12-07",
+          "time": "12:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Chenggong",
+            "zh": "成功國小"
+          },
+          "away": {
+            "en": "Nanguo",
+            "zh": "南郭國小"
+          }
+        },
+        {
+          "no": 2,
+          "date": "2026-12-07",
+          "time": "12:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Jinhu",
+            "zh": "金湖國小"
+          },
+          "away": {
+            "en": "Kaixuan",
+            "zh": "凱旋國小"
+          }
+        },
+        {
+          "no": 3,
+          "date": "2026-12-07",
+          "time": "13:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          },
+          "away": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          }
+        },
+        {
+          "no": 4,
+          "date": "2026-12-07",
+          "time": "13:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          },
+          "away": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          }
+        },
+        {
+          "no": 5,
+          "date": "2026-12-07",
+          "time": "14:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          },
+          "away": {
+            "en": "Shidong Whirlwind",
+            "zh": "士東旋風"
+          }
+        },
+        {
+          "no": 6,
+          "date": "2026-12-07",
+          "time": "14:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Fengxiang",
+            "zh": "鳳翔國小"
+          },
+          "away": {
+            "en": "Laicuo",
+            "zh": "賴厝國小"
+          }
+        },
+        {
+          "no": 7,
+          "date": "2026-12-07",
+          "time": "15:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Qiao’ai",
+            "zh": "僑愛國小"
+          },
+          "away": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          }
+        },
+        {
+          "no": 8,
+          "date": "2026-12-07",
+          "time": "15:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          },
+          "away": {
+            "en": "Luzhou",
+            "zh": "蘆洲國小"
+          }
+        },
+        {
+          "no": 9,
+          "date": "2026-12-08",
+          "time": "12:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Jinhu",
+            "zh": "金湖國小"
+          },
+          "away": {
+            "en": "Chenggong",
+            "zh": "成功國小"
+          }
+        },
+        {
+          "no": 10,
+          "date": "2026-12-08",
+          "time": "12:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Kaixuan",
+            "zh": "凱旋國小"
+          },
+          "away": {
+            "en": "Nanguo",
+            "zh": "南郭國小"
+          }
+        },
+        {
+          "no": 11,
+          "date": "2026-12-08",
+          "time": "13:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          },
+          "away": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          }
+        },
+        {
+          "no": 12,
+          "date": "2026-12-08",
+          "time": "13:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          },
+          "away": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          }
+        },
+        {
+          "no": 13,
+          "date": "2026-12-08",
+          "time": "14:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Fengxiang",
+            "zh": "鳳翔國小"
+          },
+          "away": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          }
+        },
+        {
+          "no": 14,
+          "date": "2026-12-08",
+          "time": "14:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Laicuo",
+            "zh": "賴厝國小"
+          },
+          "away": {
+            "en": "Shidong Whirlwind",
+            "zh": "士東旋風"
+          }
+        },
+        {
+          "no": 15,
+          "date": "2026-12-08",
+          "time": "15:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          },
+          "away": {
+            "en": "Qiao’ai",
+            "zh": "僑愛國小"
+          }
+        },
+        {
+          "no": 16,
+          "date": "2026-12-08",
+          "time": "15:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Luzhou",
+            "zh": "蘆洲國小"
+          },
+          "away": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          }
+        },
+        {
+          "no": 17,
+          "date": "2026-12-09",
+          "time": "12:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Chenggong",
+            "zh": "成功國小"
+          },
+          "away": {
+            "en": "Kaixuan",
+            "zh": "凱旋國小"
+          }
+        },
+        {
+          "no": 18,
+          "date": "2026-12-09",
+          "time": "12:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "A",
+          "home": {
+            "en": "Nanguo",
+            "zh": "南郭國小"
+          },
+          "away": {
+            "en": "Jinhu",
+            "zh": "金湖國小"
+          }
+        },
+        {
+          "no": 19,
+          "date": "2026-12-09",
+          "time": "13:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Wenshan",
+            "zh": "文山國小"
+          },
+          "away": {
+            "en": "Xiehe",
+            "zh": "協和國小"
+          }
+        },
+        {
+          "no": 20,
+          "date": "2026-12-09",
+          "time": "13:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "B",
+          "home": {
+            "en": "Guo’an",
+            "zh": "國安國小"
+          },
+          "away": {
+            "en": "Beicheng",
+            "zh": "北成國小"
+          }
+        },
+        {
+          "no": 21,
+          "date": "2026-12-09",
+          "time": "14:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Jiande",
+            "zh": "建德國小"
+          },
+          "away": {
+            "en": "Laicuo",
+            "zh": "賴厝國小"
+          }
+        },
+        {
+          "no": 22,
+          "date": "2026-12-09",
+          "time": "14:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "C",
+          "home": {
+            "en": "Shidong Whirlwind",
+            "zh": "士東旋風"
+          },
+          "away": {
+            "en": "Fengxiang",
+            "zh": "鳳翔國小"
+          }
+        },
+        {
+          "no": 23,
+          "date": "2026-12-09",
+          "time": "15:30",
+          "pitch": "A",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Qiao’ai",
+            "zh": "僑愛國小"
+          },
+          "away": {
+            "en": "Luzhou",
+            "zh": "蘆洲國小"
+          }
+        },
+        {
+          "no": 24,
+          "date": "2026-12-09",
+          "time": "15:30",
+          "pitch": "B",
+          "stage": "group",
+          "group": "D",
+          "home": {
+            "en": "Tong’an",
+            "zh": "同安國小"
+          },
+          "away": {
+            "en": "Ruixing",
+            "zh": "瑞興國小"
+          }
+        },
+        {
+          "no": 25,
+          "date": "2026-12-10",
+          "time": "13:30",
+          "pitch": "A",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group A winner",
+            "zh": "A組第一"
+          },
+          "away": {
+            "en": "Group D runner-up",
+            "zh": "D組第二"
+          }
+        },
+        {
+          "no": 26,
+          "date": "2026-12-10",
+          "time": "13:30",
+          "pitch": "B",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group B winner",
+            "zh": "B組第一"
+          },
+          "away": {
+            "en": "Group C runner-up",
+            "zh": "C組第二"
+          }
+        },
+        {
+          "no": 27,
+          "date": "2026-12-10",
+          "time": "14:30",
+          "pitch": "A",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group C winner",
+            "zh": "C組第一"
+          },
+          "away": {
+            "en": "Group B runner-up",
+            "zh": "B組第二"
+          }
+        },
+        {
+          "no": 28,
+          "date": "2026-12-10",
+          "time": "14:30",
+          "pitch": "B",
+          "stage": "quarter",
+          "group": null,
+          "home": {
+            "en": "Group D winner",
+            "zh": "D組第一"
+          },
+          "away": {
+            "en": "Group A runner-up",
+            "zh": "A組第二"
+          }
+        },
+        {
+          "no": 29,
+          "date": "2026-12-11",
+          "time": "10:30",
+          "pitch": "A",
+          "stage": "semi",
+          "group": null,
+          "home": {
+            "en": "Winner of match 25",
+            "zh": "第25場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 26",
+            "zh": "第26場勝隊"
+          }
+        },
+        {
+          "no": 30,
+          "date": "2026-12-11",
+          "time": "10:30",
+          "pitch": "B",
+          "stage": "semi",
+          "group": null,
+          "home": {
+            "en": "Winner of match 27",
+            "zh": "第27場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 28",
+            "zh": "第28場勝隊"
+          }
+        },
+        {
+          "no": 31,
+          "date": "2026-12-11",
+          "time": "14:30",
+          "pitch": "A",
+          "stage": "third",
+          "group": null,
+          "home": {
+            "en": "Loser of match 29",
+            "zh": "第29場敗隊"
+          },
+          "away": {
+            "en": "Loser of match 30",
+            "zh": "第30場敗隊"
+          }
+        },
+        {
+          "no": 32,
+          "date": "2026-12-11",
+          "time": "14:30",
+          "pitch": "B",
+          "stage": "final",
+          "group": null,
+          "home": {
+            "en": "Winner of match 30",
+            "zh": "第30場勝隊"
+          },
+          "away": {
+            "en": "Winner of match 29",
+            "zh": "第29場勝隊"
+          }
+        }
+      ]
+    }
+  ],
+  "venues": [
+    {
+      "name": {
+        "en": "Chiayi County Stadium",
+        "zh": "嘉義縣立田徑場"
+      },
+      "address": "嘉義縣朴子市朴子三路6號"
+    },
+    {
+      "name": {
+        "en": "Dongshi Junior High School",
+        "zh": "嘉義縣立東石國中"
+      },
+      "address": "嘉義縣朴子市安福里山通路6號"
+    },
+    {
+      "name": {
+        "en": "Fengshan Sports Ground, Kaohsiung",
+        "zh": "高雄市鳳山運動場"
+      },
+      "address": "高雄市鳳山區興中里立志街129號"
+    }
+  ],
+  "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "updates": [
+    {
+      "id": 8552,
+      "type": "schedule",
+      "title": {
+        "en": "National finals schedule",
+        "zh": "2026全國學童盃足球錦標賽總決賽賽程"
+      },
+      "date": "2026-11-26",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8552-1118.html"
+    },
+    {
+      "id": 8558,
+      "type": "draw",
+      "title": {
+        "en": "National finals grid and draw broadcast, open division",
+        "zh": "2026全國學童盃足球錦標賽總決賽數字賽程及競賽抽籤直播時程 公開組"
+      },
+      "date": "2026-11-24",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8558-1124c01.html"
+    },
+    {
+      "id": 8543,
+      "type": "schedule",
+      "title": {
+        "en": "Northern region open division: rearranged schedule",
+        "zh": "2026全國學童盃足球錦標賽-北區預賽 公開組延賽 賽程公告1119"
+      },
+      "date": "2026-11-19",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8543-2026-110901.html"
+    },
+    {
+      "id": 8553,
+      "type": "entries",
+      "title": {
+        "en": "Northern programme and list of teams for the other regions",
+        "zh": "2026全國學童盃足球錦標賽 北區秩序冊與中、南、東區參賽名錄"
+      },
+      "date": "2026-11-18",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8553-2026-1118.html"
+    },
+    {
+      "id": 8546,
+      "type": "draw",
+      "title": {
+        "en": "National finals grid and draw broadcast, school division",
+        "zh": "2026全國學童盃足球錦標賽總決賽數字賽程及競賽抽籤直播時程 學校組"
+      },
+      "date": "2026-11-17",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8546-1112.html"
+    },
+    {
+      "id": 8536,
+      "type": "change",
+      "title": {
+        "en": "Northern region open division: Taoyuan matches postponed",
+        "zh": "2026全國學童盃足球錦標賽-北區預賽 公開組桃園場地賽事延期公告"
+      },
+      "date": "2026-11-06",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8536-1106.html"
+    },
+    {
+      "id": 8534,
+      "type": "schedule",
+      "title": {
+        "en": "Northern region full schedule, updated 3 November",
+        "zh": "2026全國學童盃足球錦標賽北區預賽完整賽程更新1103"
+      },
+      "date": "2026-11-03",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8534-2026-1103.html"
+    },
+    {
+      "id": 8532,
+      "type": "change",
+      "title": {
+        "en": "Southern region school division postponement",
+        "zh": "2026全國學童盃足球錦標賽 南區預賽 學校組延賽公告"
+      },
+      "date": "2026-10-30",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8532-2026-1031.html"
+    },
+    {
+      "id": 8530,
+      "type": "schedule",
+      "title": {
+        "en": "Northern region full schedule and venue changes",
+        "zh": "2026全國學童盃足球錦標賽北區完整賽程及更改場地資訊"
+      },
+      "date": "2026-10-28",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8530-2026-102801.html"
+    },
+    {
+      "id": 8525,
+      "type": "draw",
+      "title": {
+        "en": "Northern region open division grid and draw",
+        "zh": "2026全國學童盃足球錦標賽北區公開組數字賽程及抽籤"
+      },
+      "date": "2026-10-27",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8525-2026-102701.html"
+    },
+    {
+      "id": 8522,
+      "type": "links",
+      "title": {
+        "en": "Central and southern region web links",
+        "zh": "2026全國學童盃足球錦標賽中區、南區網頁連結"
+      },
+      "date": "2026-10-22",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8522-2026-10.html"
+    },
+    {
+      "id": 8519,
+      "type": "rules",
+      "title": {
+        "en": "Places available in the national finals",
+        "zh": "2026全國學童盃足球錦標賽-晉級總決賽名額"
+      },
+      "date": "2026-10-21",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8519-2026-1021.html"
+    },
+    {
+      "id": 8502,
+      "type": "schedule",
+      "title": {
+        "en": "Regional schedules",
+        "zh": "2026全國學童盃足球錦標賽各分區賽程公告"
+      },
+      "date": "2026-10-16",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8502-2026-1012.html"
+    },
+    {
+      "id": 8500,
+      "type": "draw",
+      "title": {
+        "en": "Regional fixture grids and draw times",
+        "zh": "2026全國學童盃足球錦標賽各分區數字賽程暨抽籤時程公告"
+      },
+      "date": "2026-10-08",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8500-2026-1008.html"
+    },
+    {
+      "id": 8497,
+      "type": "entries",
+      "title": {
+        "en": "Number of teams entered, by region",
+        "zh": "2026全國學童盃足球錦標賽北、中、南、東報名隊伍數公告"
+      },
+      "date": "2026-10-07",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8497-2026.html"
+    },
+    {
+      "id": 8489,
+      "type": "rules",
+      "title": {
+        "en": "Competition rules and entry information",
+        "zh": "2026全國學童盃足球錦標賽競賽規程暨報名資訊公告"
+      },
+      "date": "2026-09-23",
+      "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8489-2026-facup0923.html"
+    }
+  ],
+  "status": "real"
+}

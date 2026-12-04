@@ -1,0 +1,58 @@
+[
+  {
+    "id": "schedule",
+    "name": {
+      "en": "Schedules and changes",
+      "zh": "賽程與異動"
+    }
+  },
+  {
+    "id": "cards",
+    "name": {
+      "en": "Cards and suspensions",
+      "zh": "紅黃牌與禁賽"
+    }
+  },
+  {
+    "id": "youth",
+    "name": {
+      "en": "Youth league",
+      "zh": "青年聯賽"
+    }
+  },
+  {
+    "id": "election",
+    "name": {
+      "en": "Elections",
+      "zh": "選舉公告"
+    }
+  },
+  {
+    "id": "tender",
+    "name": {
+      "en": "Tenders",
+      "zh": "採購公告"
+    }
+  },
+  {
+    "id": "jobs",
+    "name": {
+      "en": "Jobs and selection",
+      "zh": "徵才與遴選"
+    }
+  },
+  {
+    "id": "discipline",
+    "name": {
+      "en": "Disciplinary decisions",
+      "zh": "紀律處分"
+    }
+  },
+  {
+    "id": "general",
+    "name": {
+      "en": "General",
+      "zh": "一般公告"
+    }
+  }
+]

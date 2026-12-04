@@ -1,0 +1,119 @@
+---
+import Page from "../layouts/Page.astro";
+import MatchRow from "./MatchRow.astro";
+import StandingsTable from "./StandingsTable.astro";
+import Crest from "./Crest.astro";
+import Calendar from "./Calendar.astro";
+import { link } from "../lib/i18n";
+import { clubSide, clubs, competitions, fixtures, state, type Fixture, type Lang } from "../lib/data";
+import { teams } from "../lib/sample-match";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const dayKey = (f: Fixture) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(f.kickoff));
+const group = (list: Fixture[]) => Object.entries(list.reduce<Record<string, Fixture[]>>((o, f) => { (o[dayKey(f)] ??= []).push(f); return o; }, {}));
+const views = [["fixtures", group(fixtures.filter((f) => state(f) === "soon"))], ["results", group(fixtures.filter((f) => state(f) !== "soon").reverse())]] as const;
+const heading = (d: string) => new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { month: "long", day: "numeric", weekday: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d));
+const comps = [["all", zh ? "全部賽事" : "All matches"], ["nat", zh ? "國家代表隊" : "National teams"], ["men", zh ? "企業甲級" : "Premier League"], ["mulan", zh ? "木蘭聯賽" : "Mulan League"], ["second", zh ? "乙級聯賽" : "Second division"], ["youth", zh ? "青年與五人制" : "Youth and futsal"]];
+const [h, a] = [clubSide(teams[0]), clubSide(teams[1])];
+---
+<Page lang={lang} path="matches" title={zh ? "賽事中心 | CTFA" : "Match centre | CTFA"} description={zh ? "賽程、賽果、積分榜與即時比分。" : "Fixtures, results, tables and live scores."}>
+  <section class="top dark"><div class="wrap">
+    <h1>{zh ? "賽事中心" : "Match centre"}</h1>
+    <a class="now" href={link(lang, "matches/live")} data-lang={lang}>
+      <span class="lv"><b></b><span class="clock num">52'</span></span>
+      <span class="tm">{h.name[lang]}<Crest side={h} size={36} /></span><span class="sc num"><b>0</b>:<b>0</b></span><span class="tm"><Crest side={a} size={36} />{a.name[lang]}</span>
+      <span class="sample">{zh ? "示範比賽" : "Sample match"}</span>
+    </a>
+  </div></section>
+  <section class="centre"><div class="wrap">
+    <div class="views" role="group" aria-label={zh ? "檢視" : "View"}>{[["fixtures", zh ? "賽程" : "Fixtures"], ["results", zh ? "賽果" : "Results"], ["tables", zh ? "積分榜" : "Tables"], ["calendar", zh ? "行事曆" : "Calendar"]].map(([k, n], i) => <button data-view={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
+    <div class="filters">
+      <div class="tabs">{comps.map(([k, n], i) => <button data-comp={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
+      <label><span class="sr">{zh ? "球隊" : "Team"}</span><select class="field"><option value="">{zh ? "所有球隊" : "All teams"}</option>
+        <optgroup label={zh ? "國家代表隊" : "National teams"} data-g="nat"><option value="women">{zh ? "女子國家代表隊" : "Women"}</option><option value="men-team">{zh ? "男子國家代表隊" : "Men"}</option></optgroup>
+        {competitions.map((c) => <optgroup label={c.name[lang]} data-g={c.id}>{clubs.filter((x) => x.competition === c.id).map((x) => <option value={x.id}>{x.name[lang]}</option>)}</optgroup>)}
+      </select></label>
+    </div>
+    {views.map(([k, days], i) => (
+      <div class="list" data-list={k} hidden={i > 0}>{days.map(([d, fs]) => (
+        <section class="day" data-date={d}><h2>{heading(d)}</h2><ul>{fs.map((f) => <li data-comp={f.group} data-teams={f.group === "nat" ? (f.id.startsWith("women") ? "women" : "men-team") : `${f.homeId} ${f.awayId}`}><MatchRow lang={lang} f={f} /></li>)}</ul></section>))}</div>))}
+    <div class="list tables" data-list="tables" hidden>{competitions.map((c) => <section data-comp={c.id}><h2>{c.name[lang]} {c.season}</h2><StandingsTable lang={lang} comp={c.id} form /></section>)}</div>
+    <div class="list" data-list="calendar" hidden><Calendar lang={lang} /></div>
+    <p class="none" role="status" hidden data-soon={zh ? "此賽事的資料未納入概念展示，正式網站會使用相同的版面。" : "This competition isn't in the concept demo. On the finished site it would use this same layout."} data-nothing={zh ? "沒有符合條件的比賽。請試試其他賽事或球隊。" : "No matches fit those choices. Try another competition or team."} data-notable={zh ? "國家代表隊沒有聯賽積分榜。" : "National teams don't have a league table."}></p>
+    <button class="btn blue load" hidden>{zh ? "顯示更多比賽" : "Show more matches"}</button>
+  </div></section>
+</Page>
+<script>
+  import { liveClock } from "../lib/live";
+  const now = document.querySelector<HTMLElement>(".now")!, nums = now.querySelectorAll(".sc b");
+  liveClock(now, ({ min, full, score }) => { now.classList.toggle("full", full); now.querySelector(".clock")!.textContent = full ? (now.dataset.lang === "zh" ? "完賽" : "FT") : `${min}'`; score.forEach((v, i) => { nums[i]!.textContent = String(v); }); });
+
+  const $$ = <T extends HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
+  const sel = document.querySelector<HTMLSelectElement>(".filters select")!, none = document.querySelector<HTMLElement>(".none")!, load = document.querySelector<HTMLElement>(".load")!;
+  const STEP = 24, url = new URL(location.href);
+  const s = { view: url.searchParams.get("view") ?? "fixtures", comp: url.searchParams.get("comp") ?? "all", team: url.searchParams.get("team") ?? "" };
+  if (!document.querySelector(`[data-view="${CSS.escape(s.view)}"]`)) s.view = "fixtures";
+  if (!document.querySelector(`button[data-comp="${CSS.escape(s.comp)}"]`)) s.comp = "all";
+  let limit = STEP;
+  // Calendar: one month at a time; picking a day copies that day's matches out of the lists above.
+  const cal = document.querySelector<HTMLElement>(".cal")!, months = $$<HTMLElement>(".cal .month"), cells = $$<HTMLButtonElement>(".cal .cell"), fits = (comp: string, teams: string) => (s.comp === "all" || comp === s.comp) && (!s.team || teams.split(" ").includes(s.team));
+  let month = Math.max(0, months.findIndex((m) => m.dataset.month === cal.dataset.today!.slice(0, 7))), picked = cells.find((c) => c.dataset.date! >= cal.dataset.today! && c.querySelector("[data-comp]"))!.dataset.date!;
+  const drawCal = () => {
+    const extras = s.comp === "all" && !s.team;
+    months.forEach((m, i) => { m.hidden = i !== month; }); cal.querySelector("h2")!.textContent = months[month]!.dataset.name!;
+    cal.querySelectorAll<HTMLButtonElement>(".step").forEach((b) => { const n = month + Number(b.dataset.by); b.disabled = n < 0 || n >= months.length; });
+    cells.forEach((c) => { c.setAttribute("aria-pressed", String(c.dataset.date === picked)); c.querySelectorAll<HTMLElement>("[data-comp]").forEach((x) => { const n = x.dataset.m!.split("|").filter((t) => fits(x.dataset.comp!, t)).length; x.hidden = !n; x.querySelector("b")!.textContent = String(n); }); c.querySelectorAll<HTMLElement>("[data-extra]").forEach((x) => { x.hidden = !extras; }); });
+    const ms = cal.querySelector(".ms")!; cal.querySelector("h3")!.textContent = cells.find((c) => c.dataset.date === picked)!.dataset.name!;
+    ms.replaceChildren(...$$<HTMLElement>(`.day[data-date="${picked}"] li`).filter((i) => fits(i.dataset.comp!, i.dataset.teams!)).map((i) => { const c = i.cloneNode(true) as HTMLElement; c.hidden = false; return c; }));
+    let n = ms.children.length; cal.querySelectorAll<HTMLElement>(".ex li").forEach((x) => { x.hidden = !extras || x.dataset.on !== picked; if (!x.hidden) n++; }); cal.querySelector<HTMLElement>(".empty")!.hidden = n > 0;
+  };
+  cells.forEach((c) => c.addEventListener("click", () => { picked = c.dataset.date!; drawCal(); if (matchMedia("(max-width: 760px)").matches) cal.querySelector(".chosen")!.scrollIntoView({ block: "center" }); }));
+  cal.querySelectorAll<HTMLButtonElement>(".step").forEach((b) => b.addEventListener("click", () => { month += Number(b.dataset.by); drawCal(); }));
+  const apply = () => {
+    $$<HTMLElement>("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === s.view)));
+    $$<HTMLElement>("button[data-comp]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.comp === s.comp)));
+    const groups = [...sel.querySelectorAll("optgroup")];
+    groups.forEach((g) => { g.hidden = g.disabled = s.comp !== "all" && g.dataset.g !== s.comp; });
+    sel.value = s.team; if (sel.value !== s.team || sel.selectedOptions[0]?.parentElement?.hasAttribute("disabled")) sel.value = s.team = "";
+    sel.parentElement!.hidden = s.view === "tables" || ["second", "youth"].includes(s.comp);
+    let total = 0;
+    $$<HTMLElement>(".list").forEach((l) => {
+      l.hidden = l.dataset.list !== s.view || (s.view === "calendar" && ["second", "youth"].includes(s.comp)); if (l.hidden) return;
+      if (s.view === "calendar") { drawCal(); total = 1; return; }
+      if (s.view === "tables") { l.querySelectorAll<HTMLElement>("section").forEach((x) => { x.hidden = s.comp !== "all" && x.dataset.comp !== s.comp; if (!x.hidden) total++; }); return; }
+      l.querySelectorAll<HTMLElement>(".day").forEach((d) => {
+        let any = false;
+        d.querySelectorAll<HTMLElement>("li").forEach((i) => { const ok = (s.comp === "all" || i.dataset.comp === s.comp) && (!s.team || i.dataset.teams!.split(" ").includes(s.team)); if (ok) total++; i.hidden = !ok || total > limit; any ||= !i.hidden; });
+        d.hidden = !any;
+      });
+    });
+    none.hidden = total > 0; none.textContent = ["second", "youth"].includes(s.comp) ? none.dataset.soon! : s.view === "tables" ? none.dataset.notable! : none.dataset.nothing!;
+    load.hidden = ["tables", "calendar"].includes(s.view) || total <= limit;
+    const p = new URLSearchParams(); if (s.view !== "fixtures") p.set("view", s.view); if (s.comp !== "all") p.set("comp", s.comp); if (s.team) p.set("team", s.team);
+    const query = p.size ? `?${p}` : "";
+    history.replaceState(null, "", location.pathname + query);
+    // Keep the same view when the language changes.
+    $$<HTMLAnchorElement>(".lang a").forEach((x) => { x.href = x.href.split("?")[0] + query; });
+  };
+  $$<HTMLElement>("[data-view]").forEach((b) => b.addEventListener("click", () => { s.view = b.dataset.view!; limit = STEP; apply(); }));
+  $$<HTMLElement>("button[data-comp]").forEach((b) => b.addEventListener("click", () => { s.comp = b.dataset.comp!; limit = STEP; apply(); }));
+  sel.addEventListener("change", () => { s.team = sel.value; limit = STEP; apply(); });
+  load.addEventListener("click", () => { limit += STEP; apply(); });
+  apply();
+</script>
+<style>
+  .top { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 7vw, 96px); }
+  .top .wrap { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; }
+  h1 { font-size: var(--h1); }
+  .now { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 18px; padding: 16px 24px; border-radius: var(--radius); background: var(--navy); font-weight: 700; line-height: 1.3; }
+  .now:hover { box-shadow: 0 0 0 2px var(--beak); }
+  .lv { display: flex; align-items: center; gap: 8px; min-width: 3.6em; } .lv b { width: 10px; height: 10px; border-radius: 50%; background: var(--beak); animation: pulse 1.4s infinite; } .full .lv b { display: none; }
+  @keyframes pulse { 50% { opacity: .25; } }
+  .tm { display: flex; align-items: center; gap: 10px; } .sc { font-size: 1.75rem; font-weight: 850; line-height: 1; display: flex; gap: 6px; }
+  .centre { padding-bottom: var(--section); }
+  .filters { display: flex; flex-wrap: wrap; gap: 14px 24px; justify-content: space-between; align-items: center; margin-block: 28px 8px; }
+  .day h2, .tables h2 { font-size: 1.1875rem; font-stretch: 100%; margin: 36px 0 12px; } .day ul { border-radius: var(--radius); overflow: hidden; } .day li + li { border-top: 1px solid var(--line); }
+  .none { margin-top: 36px; padding: 40px; border-radius: var(--radius); background: var(--white); font-size: 1.125rem; } .load { margin-top: 32px; }
+  @media (max-width: 560px) { .now { width: 100%; padding: 14px 16px; display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px 10px; } .now .tm { font-size: .9375rem; gap: 8px; } .now .tm:nth-of-type(2) { justify-content: flex-end; text-align: right; } .now .lv { grid-column: 1 / 3; grid-row: 1; } .now .sample { grid-column: 3; grid-row: 1; justify-self: end; white-space: nowrap; } .now .sc { font-size: 1.5rem; } .filters label, select { width: 100%; } }
+</style>

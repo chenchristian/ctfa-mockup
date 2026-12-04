@@ -1,0 +1,531 @@
+[
+  {
+    "id": 8540,
+    "role": "referee",
+    "level": {
+      "en": "Grade D",
+      "zh": "D級"
+    },
+    "city": {
+      "en": "Taitung",
+      "zh": "台東縣"
+    },
+    "start": "2026-12-25",
+    "end": "2026-12-27",
+    "cancelled": false,
+    "title_zh": "115年D級裁判講習會實施計畫(台東縣)12/25-12/27",
+    "posted": "2026-11-09",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8540-202611091035.html",
+    "status": "real",
+    "seats": 18,
+    "deadline": "2026-11-30",
+    "fee": 2500,
+    "venue": {
+      "en": "Fengli Elementary School",
+      "zh": "豐里國小"
+    },
+    "who": {
+      "en": "Aged 15 to 17",
+      "zh": "年滿15歲、未滿18歲"
+    }
+  },
+  {
+    "id": 8539,
+    "role": "referee",
+    "level": {
+      "en": "Grade C",
+      "zh": "C級"
+    },
+    "city": {
+      "en": "Taitung",
+      "zh": "台東縣"
+    },
+    "start": "2026-12-25",
+    "end": "2026-12-27",
+    "cancelled": false,
+    "title_zh": "115年C級裁判講習會實施計畫(台東縣)12/25-12/27",
+    "posted": "2026-11-09",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8539-202611091015.html",
+    "status": "real",
+    "seats": 12,
+    "deadline": "2026-11-30",
+    "fee": 2500,
+    "venue": {
+      "en": "Fengli Elementary School",
+      "zh": "豐里國小"
+    },
+    "who": {
+      "en": "Aged 18 or over, high school graduate",
+      "zh": "年滿18歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8498,
+    "role": "referee",
+    "level": {
+      "en": "Grade B",
+      "zh": "B級"
+    },
+    "city": {
+      "en": "Yunlin",
+      "zh": "雲林縣"
+    },
+    "start": "2026-11-28",
+    "end": "2026-12-06",
+    "cancelled": false,
+    "title_zh": "115年B級裁判講習會實施計畫(雲林縣)11/28-11/29、12/5-12/6",
+    "posted": "2026-10-08",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8498-202610080910.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-11-13",
+    "fee": 0,
+    "venue": {
+      "en": "Huwei Agricultural and Industrial Vocational High School",
+      "zh": "虎尾農工"
+    },
+    "who": {
+      "en": "Grade C for at least two years",
+      "zh": "取得C級裁判證二年以上"
+    }
+  },
+  {
+    "id": 8516,
+    "role": "referee",
+    "level": {
+      "en": "Futsal Grade B",
+      "zh": "五人制B級"
+    },
+    "city": {
+      "en": "Yunlin",
+      "zh": "雲林縣"
+    },
+    "start": null,
+    "end": null,
+    "cancelled": true,
+    "title_zh": "115年FUTSAL B級裁判講習會實施計畫(雲林縣)-取消辦理",
+    "posted": "2026-10-19",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8516-202610191645.html",
+    "status": "real"
+  },
+  {
+    "id": 8490,
+    "role": "referee",
+    "level": {
+      "en": "Grade A",
+      "zh": "A級"
+    },
+    "city": {
+      "en": "New Taipei",
+      "zh": "新北市"
+    },
+    "start": "2026-10-31",
+    "end": "2026-11-08",
+    "cancelled": false,
+    "title_zh": "115年A級裁判講習會實施計畫(新北市)10/31-11/01、11/07-08",
+    "posted": "2026-09-24",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8490-202609241023.html",
+    "status": "real",
+    "seats": 15,
+    "deadline": "2026-10-08",
+    "fee": 4000,
+    "venue": {
+      "en": "CTFA and New Taipei Municipal New Taipei Senior High School",
+      "zh": "中華足協、新北高中"
+    },
+    "who": {
+      "en": "Grade B for at least three years",
+      "zh": "取得B級裁判證三年以上"
+    }
+  },
+  {
+    "id": 8433,
+    "role": "referee",
+    "level": {
+      "en": "Grade B",
+      "zh": "B級"
+    },
+    "city": {
+      "en": "Changhua",
+      "zh": "彰化縣"
+    },
+    "start": "2026-09-25",
+    "end": "2026-09-28",
+    "cancelled": false,
+    "title_zh": "中華民國足球協會 115 年 B 級裁判講習會實施計畫(彰化縣)",
+    "posted": "2026-08-25",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8433-1150825-01.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-09-11",
+    "fee": 0,
+    "venue": {
+      "en": "Lujiang International School",
+      "zh": "鹿江國際中小學"
+    },
+    "who": {
+      "en": "Grade C for at least two years",
+      "zh": "取得C級裁判證二年以上"
+    }
+  },
+  {
+    "id": 8424,
+    "role": "referee",
+    "level": {
+      "en": "Grade C",
+      "zh": "C級"
+    },
+    "city": {
+      "en": "Hualien",
+      "zh": "花蓮縣"
+    },
+    "start": "2026-10-24",
+    "end": "2026-10-26",
+    "cancelled": false,
+    "title_zh": "中華民國足球協會115年C級足球裁判講習實施計畫(花蓮)",
+    "posted": "2026-08-20",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8424-1150824-01.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-09-24",
+    "fee": 1500,
+    "venue": {
+      "en": "Meilun Junior High School",
+      "zh": "美崙國中"
+    },
+    "who": {
+      "en": "Aged 18 or over, high school graduate",
+      "zh": "年滿18歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8395,
+    "role": "referee",
+    "level": {
+      "en": "Futsal Grade D",
+      "zh": "五人制D級"
+    },
+    "city": {
+      "en": "Miaoli",
+      "zh": "苗栗縣"
+    },
+    "start": "2026-10-02",
+    "end": "2026-10-04",
+    "cancelled": false,
+    "title_zh": "115年Futsal D級裁判講習會實施計畫(苗栗縣)10/2-10/4",
+    "posted": "2026-08-03",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8395-1150803-04.html",
+    "status": "real",
+    "seats": 12,
+    "deadline": "2026-09-16",
+    "fee": 0,
+    "venue": {
+      "en": "Jinshui Elementary School",
+      "zh": "錦水國小"
+    },
+    "who": {
+      "en": "Aged 15 or over",
+      "zh": "年滿15歲"
+    }
+  },
+  {
+    "id": 8394,
+    "role": "referee",
+    "level": {
+      "en": "Futsal Grade C",
+      "zh": "五人制C級"
+    },
+    "city": {
+      "en": "Miaoli",
+      "zh": "苗栗縣"
+    },
+    "start": "2026-10-02",
+    "end": "2026-10-04",
+    "cancelled": false,
+    "title_zh": "115年Futsal C級裁判講習會實施計畫(苗栗縣)10/2-10/4",
+    "posted": "2026-08-03",
+    "source": "https://www.ctfa.com.tw/judge/judge-announce/8394-1150803-03.html",
+    "status": "real",
+    "seats": 18,
+    "deadline": "2026-09-16",
+    "fee": 0,
+    "venue": {
+      "en": "Jinshui Elementary School",
+      "zh": "錦水國小"
+    },
+    "who": {
+      "en": "Aged 18 or over, high school graduate",
+      "zh": "年滿18歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8457,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D Licence",
+      "zh": "CTFA D級"
+    },
+    "city": {
+      "en": "Pingtung",
+      "zh": "屏東縣"
+    },
+    "start": "2026-10-02",
+    "end": "2026-10-04",
+    "cancelled": false,
+    "title_zh": "屏東縣115年度中華民國足球協會 CTFA-D級足球教練講習會實施計畫",
+    "posted": "2026-09-08",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8457-20260908-1415.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-09-23",
+    "fee": 0,
+    "venue": {
+      "en": "Changzhi Junior High School",
+      "zh": "長治國中"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8416,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D Licence",
+      "zh": "CTFA D級"
+    },
+    "city": {
+      "en": "Hsinchu City",
+      "zh": "新竹市"
+    },
+    "start": "2026-09-11",
+    "end": "2026-09-13",
+    "cancelled": false,
+    "title_zh": "新竹市115年度中華民國足球協會CTFA D級足球教練講習會實施計畫",
+    "posted": "2026-08-17",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8416-20260817-2258.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-08-28",
+    "fee": 0,
+    "venue": {
+      "en": "Minfu Elementary School",
+      "zh": "民富國小"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8414,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D / National C Licence",
+      "zh": "D級暨國家C級"
+    },
+    "city": {
+      "en": "New Taipei",
+      "zh": "新北市"
+    },
+    "start": "2026-09-05",
+    "end": "2026-09-19",
+    "cancelled": false,
+    "title_zh": "新北市115年度中華民國足球協會D級暨國家C級足球教練講習會實施計畫",
+    "posted": "2026-08-17",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8414-20260817-1022.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-08-24",
+    "fee": 0,
+    "venue": {
+      "en": "New Taipei Senior High School and Luzhou Elementary School",
+      "zh": "新北高中、蘆洲國小"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8405,
+    "role": "coach",
+    "level": {
+      "en": "AFC Futsal Level 1",
+      "zh": "AFC五人制 Level 1"
+    },
+    "city": {
+      "en": "Taipei",
+      "zh": "臺北市"
+    },
+    "start": "2026-09-04",
+    "end": "2026-09-21",
+    "cancelled": false,
+    "title_zh": "中華民國五人制足球協會 2026 AFC Futsal Level 1教練講習會 實施計畫",
+    "posted": "2026-08-10",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8405-20260810-1628.html",
+    "status": "real",
+    "seats": 15,
+    "deadline": "2026-08-28",
+    "fee": 9000,
+    "venue": {
+      "en": "Taipei University of Marine Technology",
+      "zh": "台北海洋科技大學"
+    },
+    "who": {
+      "en": "Aged 18 or over, high school graduate",
+      "zh": "年滿18歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8402,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D / National C Licence",
+      "zh": "國家C級暨CTFA D級"
+    },
+    "city": {
+      "en": "Hualien",
+      "zh": "花蓮縣"
+    },
+    "start": "2026-09-18",
+    "end": "2026-09-20",
+    "cancelled": false,
+    "title_zh": "中華民國足球協會國家C級暨CTFA D級教練講習(花蓮) CTFA D LICENCE COACHING COURSE",
+    "posted": "2026-08-08",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8402-20260808-1821.html",
+    "status": "real",
+    "seats": 40,
+    "deadline": "2026-08-31",
+    "fee": 1500,
+    "venue": {
+      "en": "Meilun Junior High School",
+      "zh": "美崙國中"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8388,
+    "role": "coach",
+    "level": {
+      "en": "AFC C Licence, women's course",
+      "zh": "國家B級暨AFC C級女子專班"
+    },
+    "city": {
+      "en": "Chiayi County",
+      "zh": "嘉義縣"
+    },
+    "start": "2026-08-17",
+    "end": "2026-08-26",
+    "cancelled": false,
+    "title_zh": "中華民國足球協會 國家B級暨AFC C級女子足球教練講習專班實施計畫",
+    "posted": "2026-07-31",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8388-b-afc-c.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-08-10",
+    "fee": 0,
+    "venue": {
+      "en": "WuFeng University",
+      "zh": "吳鳳科技大學"
+    },
+    "who": {
+      "en": "Women holding a D licence for at least one year",
+      "zh": "持有D級教練證一年以上之女性"
+    }
+  },
+  {
+    "id": 8372,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D / National C Licence",
+      "zh": "國家C級(CTFA D)"
+    },
+    "city": {
+      "en": "Taichung",
+      "zh": "臺中市"
+    },
+    "start": "2026-08-22",
+    "end": "2026-08-24",
+    "cancelled": false,
+    "title_zh": "中華民國足球協會國家C級(CTFA D)足球教練講習(臺中市)",
+    "posted": "2026-07-22",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8372-c-ctfa-d.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-07-31",
+    "fee": 3600,
+    "venue": {
+      "en": "Yonglong Elementary School",
+      "zh": "永隆國小"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8331,
+    "role": "coach",
+    "level": {
+      "en": "CTFA D / National C Licence",
+      "zh": "國家C級(CTFA D)"
+    },
+    "city": {
+      "en": "Chiayi County",
+      "zh": "嘉義縣"
+    },
+    "start": "2026-08-05",
+    "end": "2026-08-07",
+    "cancelled": false,
+    "title_zh": "嘉義縣115年度國家C級(CTFA D)足球教練講習會",
+    "posted": "2026-07-01",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8331-115-c-ctfa-d.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-07-22",
+    "fee": 0,
+    "venue": {
+      "en": "Sanhe Elementary School",
+      "zh": "三和國小"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8317,
+    "role": "coach",
+    "level": {
+      "en": "AFC Futsal Level 2",
+      "zh": "AFC五人制 Level 2"
+    },
+    "city": {
+      "en": "Taipei",
+      "zh": "臺北市"
+    },
+    "start": "2026-07-11",
+    "end": "2026-07-19",
+    "cancelled": false,
+    "title_zh": "中華民國五人制足球協會 AFC Futsal Level 2教練講習會 (延長報名)",
+    "posted": "2026-06-15",
+    "source": "https://www.ctfa.com.tw/coach/coach-announce/8317-afc-futsal-level-2.html",
+    "status": "real",
+    "seats": 15,
+    "deadline": "2026-07-07",
+    "fee": 15000,
+    "venue": {
+      "en": "Taipei University of Marine Technology",
+      "zh": "台北海洋科技大學"
+    },
+    "who": {
+      "en": "Aged 20 or over, high school graduate",
+      "zh": "年滿20歲，高中以上畢業"
+    }
+  }
+]

@@ -1,0 +1,55 @@
+---
+import Wing from "./Wing.astro";
+import { day, link, time } from "../lib/i18n";
+import { fixtures, news, now, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const next = fixtures.find((f) => f.group === "nat" && new Date(f.kickoff) > now)!;
+const photo = news.find((n) => n.id === 8156)?.image ?? news.find((n) => n.image)!.image!;
+const units = zh ? ["天", "時", "分", "秒"] : ["days", "hours", "min", "sec"];
+---
+<section class="hero dark">
+  <Wing photo={photo} shift={-160} alt={zh ? "中華女足於女子亞洲盃與日本隊爭頂" : "Chinese Taipei’s goalkeeper punches clear against Japan at the Women’s Asian Cup"} />
+  <div class="wrap">
+    <div class="copy">
+      <p class="comp">{next.comp[lang]}</p>
+      <h1>{zh ? <>{next.home.name.zh}<br />對 {next.away.name.zh}</> : <>{next.home.name.en}<br />v {next.away.name.en}</>}</h1>
+      <p class="when">{day(lang, next.kickoff)} {time(next.kickoff)} {zh ? "台灣時間" : "Taiwan time"}<br />{next.place?.[lang]}</p>
+      <dl class="count num" data-kickoff={next.kickoff} data-now={now.toISOString()} aria-label={zh ? "距離開賽" : "Time to kick-off"}>
+        {units.map((u) => <div><dd>00</dd><dt>{u}</dt></div>)}
+      </dl>
+      <div class="acts"><a class="btn" href={link(lang, `matches/${next.id}`)}>{zh ? "賽事資訊" : "Match centre"}</a><a class="btn ghost" href={link(lang, "teams/women")}>{zh ? "球員名單" : "Meet the squad"}</a></div>
+    </div>
+  </div>
+</section>
+<script>
+  const el = document.querySelector<HTMLElement>(".count")!;
+  const cells = el.querySelectorAll("dd");
+  // The clock starts from the demo date each time the page opens.
+  const offset = +new Date(el.dataset.now!) - Date.now(), goal = +new Date(el.dataset.kickoff!);
+  const tick = () => {
+    const s = Math.max(0, Math.floor((goal - Date.now() - offset) / 1000));
+    [s / 86400, (s / 3600) % 24, (s / 60) % 60, s % 60].forEach((v, i) => { cells[i]!.textContent = String(Math.floor(v)).padStart(2, "0"); });
+  };
+  tick(); setInterval(tick, 1000);
+</script>
+<style>
+  .hero { position: relative; overflow: hidden; }
+  .wrap { position: relative; min-height: clamp(540px, 46vw, 680px); display: flex; align-items: center; padding-block: 48px; }
+  .copy { width: min(46%, 560px); }
+  .comp { font-weight: 650; color: var(--sky); font-size: 1.0625rem; line-height: 1.4; margin-bottom: 14px; }
+  h1 { font-size: var(--h1); }
+  .when { margin-top: 20px; font-size: 1.125rem; line-height: 1.5; }
+  .count { display: flex; gap: 10px; margin-block: 26px 30px; }
+  .count div { width: 76px; padding: 12px 0 10px; border-radius: 10px; background: var(--navy); text-align: center; }
+  .count dd { font-size: 1.875rem; font-weight: 800; line-height: 1; }
+  .count dt { font-size: .8125rem; color: var(--muted-dark); line-height: 1.3; margin-top: 6px; }
+  .count div { display: flex; flex-direction: column; }
+  .acts { display: flex; flex-wrap: wrap; gap: 12px; }
+  @media (max-width: 860px) {
+    .wrap { min-height: 0; padding-block: 24px 44px; }
+    .copy { width: 100%; }
+    .count div { flex: 1; }
+  }
+</style>

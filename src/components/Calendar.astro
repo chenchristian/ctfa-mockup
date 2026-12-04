@@ -1,0 +1,44 @@
+---
+/** Month grids for the season. The day's matches are copied from the fixture and result lists already on the page (see Matches.astro). */
+import { href } from "../lib/i18n";
+import { courses, cpd, fixtures, today, tournament, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const key = (d: string) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(d));
+const months = ["2026-09", "2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03", "2027-04", "2027-05"];
+const names: Record<string, string> = zh ? { nat: "代表隊", men: "企甲", mulan: "木蘭" } : { nat: "National", men: "Premier", mulan: "Mulan" };
+const span = (a: string, b: string) => { const out: string[] = []; for (let t = Date.parse(a); t <= Date.parse(b); t += 864e5) out.push(new Date(t).toISOString().slice(0, 10)); return out; };
+const extras: Record<string, { t: string; to: string; k: string }[]> = {};
+const add = (d: string, t: string, to: string, k: string) => { if (!(extras[d] ??= []).some((x) => x.t === t)) extras[d]!.push({ t, to, k }); };
+tournament.days.forEach((d) => add(d, zh ? "學童盃總決賽" : "Schoolchildren's Cup finals", "play/schoolchildrens-cup", "cup"));
+courses.filter((c) => c.start && !c.cancelled).forEach((c) => (c.start === c.end || Date.parse(c.end!) - Date.parse(c.start!) < 5 * 864e5 ? span(c.start!, c.end!) : [c.start!, c.end!]).forEach((d) => add(d, zh ? `${c.level.zh}${c.role === "referee" ? "裁判" : "教練"}講習，${c.city.zh}` : `${c.role === "referee" ? "Referee" : "Coach"} course, ${c.level.en}, ${c.city.en}`, "learn", "course")));
+cpd.forEach((c) => span(c.start!, c.end!).forEach((d) => add(d, `${c.title[lang]}${zh ? "，" : ", "}${c.city[lang]}`, "learn/?kind=cpd", "course")));
+const cells = (m: string) => { const [y, mo] = m.split("-").map(Number) as [number, number], lead = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, n = new Date(Date.UTC(y, mo, 0)).getUTCDate(); return [...Array(lead).fill(null), ...Array.from({ length: n }, (_, i) => `${m}-${String(i + 1).padStart(2, "0")}`)] as (string | null)[]; };
+const chips = (d: string) => Object.entries(Object.groupBy(fixtures.filter((f) => key(f.kickoff) === d), (f) => f.group));
+const teamsOf = (f: (typeof fixtures)[number]) => (f.group === "nat" ? (f.id.startsWith("women") ? "women" : "men-team") : `${f.homeId} ${f.awayId}`);
+const mName = (m: string) => new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${m}-01`));
+const dName = (d: string) => new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { month: "long", day: "numeric", weekday: "long", timeZone: "UTC" }).format(new Date(d));
+const week = zh ? ["一", "二", "三", "四", "五", "六", "日"] : ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+---
+<div class="cal" data-today={today()}>
+  <div class="bar"><button class="step" data-by="-1" aria-label={zh ? "上個月" : "Previous month"}>‹</button><h2 aria-live="polite"></h2><button class="step" data-by="1" aria-label={zh ? "下個月" : "Next month"}>›</button></div>
+  {months.map((m) => (
+    <div class="month" data-month={m} data-name={mName(m)} hidden>
+      <div class="week" aria-hidden="true">{week.map((w) => <span>{w}</span>)}</div>
+      <div class="grid">{cells(m).map((d) => d ? (
+        <button class:list={["cell", { now: d === today() }]} data-date={d} data-name={dName(d)} aria-pressed="false"><span class="n num">{Number(d.slice(8))}</span>
+          {chips(d).map(([g, fs]) => <span class={`chip ${g}`} data-comp={g} data-m={fs!.map(teamsOf).join("|")}><i>{names[g]}</i> <b class="num">{fs!.length}</b></span>)}
+          {(extras[d] ?? []).map((x) => <span class={`chip ${x.k}`} data-extra><i>{x.k === "cup" ? (zh ? "學童盃" : "School cup") : (zh ? "講習" : "Course")}</i></span>)}</button>) : <span class="gap"></span>)}</div>
+    </div>))}
+  <p class="key"><span class="chip nat">{zh ? "國家代表隊" : "National teams"}</span><span class="chip men">{zh ? "企業甲級" : "Premier League"}</span><span class="chip mulan">{zh ? "木蘭聯賽" : "Mulan League"}</span><span class="chip cup">{zh ? "學童盃總決賽" : "Schoolchildren's Cup finals"}</span><span class="chip course">{zh ? "講習" : "Courses"}</span></p>
+  <section class="chosen" aria-live="polite"><h3></h3><ul class="ms"></ul><ul class="ex">{Object.entries(extras).flatMap(([d, xs]) => xs.map((x) => <li data-on={d} hidden><a href={href(lang, x.to)}><span class={`chip ${x.k}`}>{x.k === "cup" ? (zh ? "賽事" : "Cup") : (zh ? "講習" : "Course")}</span><b>{x.t}</b></a></li>))}</ul><p class="empty" hidden>{zh ? "這天沒有符合條件的活動。" : "Nothing on this day for those choices."}</p></section>
+</div>
+<style>
+  .cal { margin-top: 24px; } .bar { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; } .bar h2 { min-width: 7.5em; font-size: 1.75rem; text-align: center; } .step { width: 46px; height: 46px; border: 0; border-radius: 50%; background: var(--white); font-size: 1.75rem; line-height: 1; color: var(--blue); } .step:hover:not(:disabled) { background: var(--blue); color: var(--white); } .step:disabled { opacity: .35; cursor: default; }
+  .week, .grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; } .week span { padding: 4px 10px 8px; font-size: .875rem; font-weight: 650; color: var(--muted); }
+  .cell { display: flex; flex-direction: column; align-items: stretch; gap: 4px; min-height: 112px; padding: 8px 8px 10px; border: 0; border-radius: 10px; background: var(--white); text-align: left; line-height: 1.25; } .cell:hover { box-shadow: 0 0 0 2px var(--blue); } .cell[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--beak); } .n { font-weight: 750; padding-inline: 4px; } .now .n { width: fit-content; min-width: 1.9em; padding: 2px 6px; border-radius: var(--pill); background: var(--beak); text-align: center; }
+  .chip { display: flex; gap: 6px; justify-content: space-between; padding: 3px 8px; border-radius: 6px; font-size: .8125rem; font-weight: 700; line-height: 1.35; } .chip i { font-style: normal; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .nat { background: var(--ink); color: var(--white); } .men { background: var(--blue); color: var(--white); } .mulan { background: #ffd7cc; } .cup { background: var(--sky); } .course { background: var(--line); }
+  .key { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 16px 36px; } .chosen h3 { font-size: 1.375rem; margin-bottom: 14px; } .ms { border-radius: var(--radius); overflow: hidden; } .ms :global(li + li) { border-top: 1px solid var(--line); } .ex { display: grid; gap: 10px; } .ms:not(:empty) + .ex { margin-top: 10px; } .ex a { display: flex; gap: 14px; align-items: center; padding: 15px 22px; border-radius: var(--radius); background: var(--white); line-height: 1.4; } .ex a:hover { background: #e3effd; } .empty { padding: 28px; border-radius: var(--radius); background: var(--white); }
+  @media (max-width: 760px) { .week, .grid { gap: 4px; } .week span { padding: 2px 0 6px; text-align: center; } .cell { min-height: 62px; padding: 6px 4px; align-items: center; } .now .n { min-width: 0; } .cell .chip { width: 80%; height: 6px; padding: 0; border-radius: 3px; overflow: hidden; } .cell .chip > * { opacity: 0; } .bar h2 { flex: 1; } }
+</style>

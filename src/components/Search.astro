@@ -1,0 +1,51 @@
+---
+import { asset, href } from "../lib/i18n";
+import type { Lang } from "../lib/data";
+import { places } from "../lib/pages";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const kinds = zh ? { page: "頁面", team: "球隊", player: "球員", news: "新聞", match: "比賽", course: "講習", doc: "文件", notice: "公告", local: "地方足球組織" } : { page: "Pages", team: "Teams", player: "Players", news: "News", match: "Matches", course: "Courses", doc: "Documents", notice: "Notices", local: "Local football bodies" };
+---
+<dialog class="search" aria-label={zh ? "搜尋網站" : "Search the site"} data-index={asset(`search-${lang}.json`)} data-kinds={JSON.stringify(kinds)} data-none={zh ? "找不到結果。請試試較短的關鍵字，中文或英文皆可。" : "Nothing found. Try a shorter word, in English or Chinese."} data-fail={zh ? "搜尋暫時無法使用，請重新整理頁面。" : "Search didn't load. Refresh the page and try again."} data-more={zh ? "還有 # 筆，請輸入更多字縮小範圍" : "# more. Type more to narrow it down"}>
+  <form><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM16 16l5 5" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" /></svg>
+    <input type="search" aria-label={zh ? "搜尋" : "Search"} placeholder={zh ? "搜尋球隊、比賽、講習、文件" : "Search teams, matches, courses, documents"} autocomplete="off" /><button type="button" class="close">{zh ? "關閉" : "Close"}</button></form>
+  <div class="scroll">
+    <div class="tasks"><h2>{zh ? "常用服務" : "Common tasks"}</h2><ul>{places.filter((p) => p.task).map((p) => <li><a href={href(lang, p.path)}>{p[lang]}</a></li>)}</ul></div>
+    <div class="hits" role="status"></div>
+  </div>
+</dialog>
+<script>
+  type Row = [string, string, string, string, string];
+  const d = document.querySelector<HTMLDialogElement>("dialog.search")!, box = d.querySelector("input")!, tasks = d.querySelector<HTMLElement>(".tasks")!, hits = d.querySelector<HTMLElement>(".hits")!;
+  const kinds: Record<string, string> = JSON.parse(d.dataset.kinds!); let rows: Row[] | null = null, failed = false;
+  const el = (tag: string, text = "", cls = "") => { const x = document.createElement(tag); x.textContent = text; x.className = cls; return x; };
+  const load = async () => { if (rows) return; try { const r = await fetch(d.dataset.index!); if (!r.ok) throw 0; rows = await r.json(); failed = false; } catch { failed = true; } draw(); };
+  const norm = (s: string) => s.toLowerCase().replaceAll("台", "臺").replace(/[’']/g, "");
+  const draw = () => {
+    const words = norm(box.value).split(/\s+/).filter(Boolean); tasks.hidden = words.length > 0; hits.replaceChildren();
+    if (!words.length) return; if (failed) { hits.append(el("p", d.dataset.fail, "msg")); return; } if (!rows) return;
+    const found = rows.map((r) => { const t = norm(r[1]), all = norm(r[4]); return { r, score: words.every((w) => all.includes(w)) ? (t === words.join(" ") ? 4 : r[0] !== "match" && t.startsWith(words[0]!) ? 3 : words.every((w) => t.includes(w)) ? 2 : 1) : 0 }; }).filter((x) => x.score);
+    if (!found.length) { hits.append(el("p", d.dataset.none, "msg")); return; }
+    const groups = Object.keys(kinds).map((k) => ({ k, list: found.filter((x) => x.r[0] === k).sort((a, b) => b.score - a.score) })).filter((g) => g.list.length).sort((a, b) => b.list[0]!.score - a.list[0]!.score);
+    groups.forEach((g) => {
+      const s = el("section"), ul = el("ul"); s.append(el("h2", kinds[g.k]));
+      g.list.slice(0, 5).forEach(({ r }) => { const li = el("li"), a = document.createElement("a"); a.href = r[3]; a.append(el("b", r[1])); if (r[2]) a.append(el("span", r[2])); li.append(a); ul.append(li); });
+      s.append(ul); if (g.list.length > 5) s.append(el("p", d.dataset.more!.replace("#", String(g.list.length - 5)), "rest")); hits.append(s);
+    });
+  };
+  const open = () => { if (d.open) return; d.showModal(); box.value = ""; draw(); box.focus(); load(); };
+  document.querySelectorAll("[data-search]").forEach((b) => b.addEventListener("click", open));
+  addEventListener("keydown", (e) => { if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test((e.target as HTMLElement).tagName)) { e.preventDefault(); open(); } });
+  box.addEventListener("input", draw);
+  d.querySelector("form")!.addEventListener("submit", (e) => { e.preventDefault(); hits.querySelector<HTMLAnchorElement>("a")?.click(); });
+  d.querySelector(".close")!.addEventListener("click", () => d.close());
+  d.addEventListener("click", (e) => { if (e.target === d || (e.target as HTMLElement).closest("a")) d.close(); });
+</script>
+<style>
+  .search { width: min(760px, 100vw); max-width: none; max-height: min(760px, 92dvh); margin: 4dvh auto auto; padding: 0; border: 0; border-radius: 20px; overflow: hidden; color: var(--ink); background: var(--white); } .search[open] { display: flex; flex-direction: column; } .search::backdrop { background: #06162ecc; }
+  form { display: flex; align-items: center; gap: 14px; padding: 12px 14px 12px 24px; border-bottom: 1px solid var(--line); } svg { flex: none; color: var(--blue); } input { flex: 1; min-width: 0; min-height: 52px; border: 0; background: none; font-size: 1.25rem; font-weight: 600; } input:focus-visible { outline: none; } form:focus-within { box-shadow: inset 0 -3px 0 var(--beak); } .close { min-height: 44px; padding: 8px 16px; border: 0; border-radius: var(--pill); background: var(--paper); font-weight: 650; }
+  .scroll { overflow: auto; overscroll-behavior: contain; padding: 22px 24px 28px; } .search :global(h2) { font-size: .9375rem; font-stretch: 100%; font-weight: 700; color: var(--muted); letter-spacing: 0; line-height: 1.4; } .tasks ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; } .tasks a { display: flex; align-items: center; height: 100%; min-height: 56px; padding: 12px 18px; border-radius: 12px; background: var(--paper); font-weight: 700; line-height: 1.35; } .tasks a:hover { background: var(--blue); color: var(--white); }
+  .hits :global(section + section) { margin-top: 22px; } .hits :global(ul) { margin: 6px -12px 0; } .hits :global(a) { display: flex; flex-wrap: wrap; gap: 0 14px; justify-content: space-between; padding: 10px 12px; border-radius: 10px; line-height: 1.4; } .hits :global(a:hover), .hits :global(a:focus-visible) { background: #e3effd; } .hits :global(a span) { color: var(--muted); font-size: .9375rem; } .hits :global(.rest) { font-size: .875rem; color: var(--muted); margin-top: 4px; } .hits :global(.msg) { padding: 16px 0; font-size: 1.0625rem; }
+  @media (max-width: 600px) { .search { width: 100vw; height: 100dvh; max-height: none; margin: 0; border-radius: 0; } form { padding: 8px 10px 8px 18px; gap: 10px; } input { font-size: 1.0625rem; } .scroll { padding: 20px 18px 40px; flex: 1; } .tasks ul { grid-template-columns: minmax(0, 1fr); } }
+</style>

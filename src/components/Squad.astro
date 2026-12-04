@@ -1,0 +1,33 @@
+---
+import PlayerCard from "./PlayerCard.astro";
+import { link } from "../lib/i18n";
+import { teams, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+---
+<section class="section squad" id="squad"><div class="wrap head">
+  <h2>{zh ? "認識國家隊" : "Meet the national teams"}</h2>
+  <div class="tabs sq">{teams.map((t, i) => <button data-t={t.id} aria-pressed={i === 0 ? "true" : "false"}>{t.name[lang]}</button>)}</div>
+</div>
+{teams.map((t, i) => (
+  <div class="team" data-t={t.id} hidden={i > 0}>
+    <p class="wrap info">{zh ? `總教練 ${t.coach}，${t.squad_note.zh}` : `Head coach ${t.coach}, ${t.squad_note.en}`}</p>
+    <ul class="rail" tabindex="0" aria-label={t.name[lang]}>{[...t.squad].sort((a, b) => (a.number ?? 99) - (b.number ?? 99)).map((p) => (
+      <li><PlayerCard lang={lang} p={p} /></li>))}</ul>
+  </div>))}
+<p class="wrap"><a class="btn blue" href={link(lang, "teams")}>{zh ? "所有國家代表隊" : "All national teams"}</a></p>
+</section>
+<script>
+  const btns = document.querySelectorAll<HTMLButtonElement>(".sq button");
+  btns.forEach((b) => b.addEventListener("click", () => {
+    btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    document.querySelectorAll<HTMLElement>(".squad .team").forEach((l) => { l.hidden = l.dataset.t !== b.dataset.t; });
+  }));
+</script>
+<style>
+  .squad { padding-top: 0; }
+  .info { margin-bottom: 18px; color: var(--muted); }
+  .rail { display: flex; gap: 14px; overflow-x: auto; padding: 0 max(var(--gutter), (100vw - var(--page)) / 2) 24px; margin-bottom: 12px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  li { flex: 0 0 204px; }
+</style>

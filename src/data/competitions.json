@@ -1,0 +1,20 @@
+[
+  {
+    "id": "men",
+    "name": {
+      "en": "Taiwan Football Premier League",
+      "zh": "台灣企業甲級足球聯賽"
+    },
+    "season": "2026/27",
+    "source": "https://www.ctfa.com.tw/2026-a"
+  },
+  {
+    "id": "mulan",
+    "name": {
+      "en": "Taiwan Mulan Football League",
+      "zh": "台灣木蘭足球聯賽"
+    },
+    "season": "2026/27",
+    "source": "https://www.ctfa.com.tw/2026mulan"
+  }
+]

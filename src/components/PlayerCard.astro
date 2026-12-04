@@ -1,0 +1,13 @@
+---
+import { clubs, type Lang, type Player } from "../lib/data";
+interface Props { lang: Lang; p: Player }
+const { lang, p } = Astro.props;
+const club = (p.club && clubs.find((c) => c.name.en === p.club)?.name[lang]) || p.club;
+---
+<div class="player"><b class="no num" aria-hidden={p.number ? undefined : "true"}>{p.number ?? "–"}</b><p class="name">{p.name[lang]}</p><p class="sub">{[p.position_name[lang], club].filter(Boolean).join(lang === "zh" ? "，" : ", ") || " "}</p></div>
+<style>
+  .player { position: relative; overflow: hidden; height: 100%; min-height: 270px; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px; border-radius: var(--radius); background: var(--blue); color: var(--white); line-height: 1.35; isolation: isolate; }
+  .player::before { content: ""; position: absolute; z-index: -1; inset: 0 -30% 0 62%; background: #ffffff14; transform: skewX(calc(-1 * var(--slant))); }
+  .no { position: absolute; top: 12px; left: 16px; font-size: 6.25rem; line-height: 1; font-weight: 850; font-stretch: 125%; letter-spacing: -.04em; }
+  .name { font-weight: 800; font-size: 1.25rem; } .sub { font-size: .875rem; color: #d5e6fb; min-height: 2.7em; }
+</style>

@@ -1,0 +1,557 @@
+[
+  {
+    "id": "women-2026-03-04",
+    "team": "women",
+    "kickoff": "2026-03-04T13:00+08:00",
+    "competition": {
+      "en": "AFC Women's Asian Cup",
+      "zh": "亞足聯女子亞洲盃"
+    },
+    "opponent": {
+      "name": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "flag": "jp"
+    },
+    "side": "away",
+    "score": [
+      0,
+      2
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Perth",
+      "zh": "伯斯"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-03-07",
+    "team": "women",
+    "kickoff": "2026-03-07T13:00+08:00",
+    "competition": {
+      "en": "AFC Women's Asian Cup",
+      "zh": "亞足聯女子亞洲盃"
+    },
+    "opponent": {
+      "name": {
+        "en": "Vietnam",
+        "zh": "越南"
+      },
+      "flag": "vn"
+    },
+    "side": "home",
+    "score": [
+      1,
+      0
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Perth",
+      "zh": "伯斯"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-03-10",
+    "team": "women",
+    "kickoff": "2026-03-10T20:00+11:00",
+    "competition": {
+      "en": "AFC Women's Asian Cup",
+      "zh": "亞足聯女子亞洲盃"
+    },
+    "opponent": {
+      "name": {
+        "en": "India",
+        "zh": "印度"
+      },
+      "flag": "in"
+    },
+    "side": "away",
+    "score": [
+      3,
+      1
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Sydney",
+      "zh": "雪梨"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-03-14",
+    "team": "women",
+    "kickoff": "2026-03-14T13:00+08:00",
+    "competition": {
+      "en": "AFC Women's Asian Cup",
+      "zh": "亞足聯女子亞洲盃"
+    },
+    "opponent": {
+      "name": {
+        "en": "China",
+        "zh": "中國"
+      },
+      "flag": "cn"
+    },
+    "side": "away",
+    "score": [
+      0,
+      2
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Perth",
+      "zh": "伯斯"
+    },
+    "note": "aet",
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-03-19",
+    "team": "women",
+    "kickoff": "2026-03-19T19:00+10:00",
+    "competition": {
+      "en": "AFC Women's Asian Cup",
+      "zh": "亞足聯女子亞洲盃"
+    },
+    "opponent": {
+      "name": {
+        "en": "North Korea",
+        "zh": "北韓"
+      },
+      "flag": "kp"
+    },
+    "side": "away",
+    "score": [
+      0,
+      4
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Gold Coast",
+      "zh": "黃金海岸"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-06-05",
+    "team": "women",
+    "kickoff": "2026-06-05T19:15+10:00",
+    "competition": {
+      "en": "EAFF E-1 preliminary round",
+      "zh": "東亞盃資格賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "Northern Mariana Islands",
+        "zh": "北馬里亞納群島"
+      },
+      "flag": "mp"
+    },
+    "side": "home",
+    "score": [
+      5,
+      0
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Dededo, Guam",
+      "zh": "關島"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-06-07",
+    "team": "women",
+    "kickoff": "2026-06-07T14:30+10:00",
+    "competition": {
+      "en": "EAFF E-1 preliminary round",
+      "zh": "東亞盃資格賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "Northern Mariana Islands",
+        "zh": "北馬里亞納群島"
+      },
+      "flag": "mp"
+    },
+    "side": "away",
+    "score": [
+      13,
+      0
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Dededo, Guam",
+      "zh": "關島"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-06-09",
+    "team": "women",
+    "kickoff": "2026-06-09T18:00+10:00",
+    "competition": {
+      "en": "EAFF E-1 preliminary round",
+      "zh": "東亞盃資格賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "South Korea",
+        "zh": "南韓"
+      },
+      "flag": "kr"
+    },
+    "side": "away",
+    "score": [
+      3,
+      5
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Dededo, Guam",
+      "zh": "關島"
+    },
+    "note": "aet",
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-09-14",
+    "team": "women",
+    "kickoff": "2026-09-14T16:00+09:00",
+    "competition": {
+      "en": "Asian Games",
+      "zh": "亞洲運動會"
+    },
+    "opponent": {
+      "name": {
+        "en": "Vietnam",
+        "zh": "越南"
+      },
+      "flag": "vn"
+    },
+    "side": "home",
+    "score": [
+      2,
+      1
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Fukuroi",
+      "zh": "日本袋井"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-09-17",
+    "team": "women",
+    "kickoff": "2026-09-17T16:00+09:00",
+    "competition": {
+      "en": "Asian Games",
+      "zh": "亞洲運動會"
+    },
+    "opponent": {
+      "name": {
+        "en": "Thailand",
+        "zh": "泰國"
+      },
+      "flag": "th"
+    },
+    "side": "away",
+    "score": [
+      1,
+      0
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Fukuroi",
+      "zh": "日本袋井"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-09-21",
+    "team": "women",
+    "kickoff": "2026-09-21T19:30+09:00",
+    "competition": {
+      "en": "Asian Games",
+      "zh": "亞洲運動會"
+    },
+    "opponent": {
+      "name": {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      "flag": "jp"
+    },
+    "side": "away",
+    "score": [
+      0,
+      4
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Fukuroi",
+      "zh": "日本袋井"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-09-25",
+    "team": "women",
+    "kickoff": "2026-09-25T15:00+09:00",
+    "competition": {
+      "en": "Asian Games",
+      "zh": "亞洲運動會"
+    },
+    "opponent": {
+      "name": {
+        "en": "North Korea",
+        "zh": "北韓"
+      },
+      "flag": "kp"
+    },
+    "side": "away",
+    "score": [
+      1,
+      5
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Fukuroi",
+      "zh": "日本袋井"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-11-28",
+    "team": "women",
+    "kickoff": "2026-11-28T14:00+00:00",
+    "competition": {
+      "en": "FIFA Women's World Cup play-off",
+      "zh": "FIFA女子世界盃洲際附加賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "South Africa",
+        "zh": "南非"
+      },
+      "flag": "za"
+    },
+    "side": "home",
+    "score": [
+      0,
+      1
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Salé, Morocco",
+      "zh": "摩洛哥薩累"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-12-01",
+    "team": "women",
+    "kickoff": "2026-12-01T14:00+00:00",
+    "competition": {
+      "en": "FIFA Women's World Cup play-off",
+      "zh": "FIFA女子世界盃洲際附加賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "Papua New Guinea",
+        "zh": "巴布亞紐幾內亞"
+      },
+      "flag": "pg"
+    },
+    "side": "away",
+    "score": [
+      5,
+      1
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Salé, Morocco",
+      "zh": "摩洛哥薩累"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "women-2026-12-05",
+    "team": "women",
+    "kickoff": "2026-12-05T17:00+00:00",
+    "competition": {
+      "en": "FIFA Women's World Cup play-off",
+      "zh": "FIFA女子世界盃洲際附加賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "Ecuador",
+        "zh": "厄瓜多"
+      },
+      "flag": "ec"
+    },
+    "side": "home",
+    "score": null,
+    "state": "scheduled",
+    "city": {
+      "en": "Salé, Morocco",
+      "zh": "摩洛哥薩累"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+    ]
+  },
+  {
+    "id": "men-2026-03-31",
+    "team": "men",
+    "kickoff": "2026-03-31T18:30+08:00",
+    "competition": {
+      "en": "AFC Asian Cup qualifying",
+      "zh": "亞洲盃資格賽"
+    },
+    "opponent": {
+      "name": {
+        "en": "Sri Lanka",
+        "zh": "斯里蘭卡"
+      },
+      "flag": "lk"
+    },
+    "side": "home",
+    "score": [
+      1,
+      3
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Taipei",
+      "zh": "臺北"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+    ]
+  },
+  {
+    "id": "men-2026-11-11",
+    "team": "men",
+    "kickoff": "2026-11-11T19:00+07:00",
+    "competition": {
+      "en": "Casper Cup",
+      "zh": "Casper Cup"
+    },
+    "opponent": {
+      "name": {
+        "en": "Vietnam",
+        "zh": "越南"
+      },
+      "flag": "vn"
+    },
+    "side": "away",
+    "score": [
+      0,
+      2
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Ninh Bình",
+      "zh": "越南寧平"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+    ]
+  },
+  {
+    "id": "men-2026-11-14",
+    "team": "men",
+    "kickoff": "2026-11-14T19:00+07:00",
+    "competition": {
+      "en": "Casper Cup",
+      "zh": "Casper Cup"
+    },
+    "opponent": {
+      "name": {
+        "en": "Kyrgyzstan",
+        "zh": "吉爾吉斯"
+      },
+      "flag": "kg"
+    },
+    "side": "home",
+    "score": [
+      0,
+      3
+    ],
+    "state": "finished",
+    "city": {
+      "en": "Ninh Bình",
+      "zh": "越南寧平"
+    },
+    "note": null,
+    "status": "real",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+    ]
+  }
+]

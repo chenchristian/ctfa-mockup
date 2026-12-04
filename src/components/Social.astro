@@ -1,0 +1,10 @@
+---
+import type { Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const at = [["Facebook", "https://www.facebook.com/ChineseTaipeiFootballAssociation/"], ["Instagram", "https://www.instagram.com/ctfa.football/"], ["YouTube", "https://www.youtube.com/channel/UCkwIUUfDMVdF2gkWzu8Ashw"]];
+---
+<ul class="social" aria-label={lang === "zh" ? "社群媒體" : "Social media"}>{at.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
+<style>
+  .social { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; } .social li { margin: 0; } a { display: inline-block; padding-block: 8px; font-weight: 650; color: var(--white); text-decoration: underline; text-underline-offset: 5px; } a:hover { color: var(--sky); }
+</style>

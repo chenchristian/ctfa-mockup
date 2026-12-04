@@ -1,0 +1,46 @@
+---
+import Page from "../layouts/Page.astro";
+import MatchCard from "./MatchCard.astro";
+import NewsCard from "./NewsCard.astro";
+import { asset, date, href } from "../lib/i18n";
+import { categories, fixtures, news, reportOf, type Lang, type News } from "../lib/data";
+interface Props { lang: Lang; n: News }
+const { lang, n } = Astro.props;
+const zh = lang === "zh";
+const cat = categories.find((c) => c.id === n.category)!, match = fixtures.find((f) => f.id === reportOf[n.id]);
+// Short lines without end punctuation are details such as "Kick-off: 18:30", not prose.
+const detail = (p: string) => zh && p.length < 60 && !/[。！？」…）]$/.test(p);
+const i = news.indexOf(n), more = [...news.filter((x) => x !== n && x.category === n.category).sort((a, b) => Math.abs(news.indexOf(a) - i) - Math.abs(news.indexOf(b) - i)), ...news.filter((x) => x.category !== n.category)].slice(0, 3);
+---
+<Page lang={lang} path={`news/${n.id}`} title={`${n.title[lang]} | CTFA`} description={n.body[lang][0]!.slice(0, 150)}>
+  <article>
+    <header class="dark"><div class="wrap">
+      <p class="meta"><a href={href(lang, `news/?topic=${n.category}`)}>{cat.name[lang]}</a><time datetime={n.date}>{date(lang, n.date)}</time></p>
+      <h1>{n.title[lang]}</h1>
+    </div></header>
+    {n.image && <div class="pic"><div class="wrap"><img src={asset(n.image)} width={n.width} height={n.height} alt="" class:list={{ tall: n.height! > n.width! }} /></div></div>}
+    <div class:list={["wrap", "cols", { plain: !n.image }]}>
+      <div class="text">{n.body[lang].map((p, k) => <p class:list={{ first: k === 0, detail: detail(p) }}>{p}</p>)}
+        {!zh && <p class="src">Condensed from CTFA's Chinese report. <a href={n.source}>Read the original</a></p>}</div>
+      <aside>{match && <div class="match"><h2>{zh ? "相關比賽" : "The match"}</h2><MatchCard lang={lang} f={match} /></div>}
+        <div class="share"><h2>{zh ? "分享" : "Share"}</h2><p><button class="btn blue copy" data-done={zh ? "已複製" : "Copied"}>{zh ? "複製連結" : "Copy link"}</button><a class="btn line" data-to="https://social-plugins.line.me/lineit/share?url=" href="https://line.me/">LINE</a><a class="btn fb" data-to="https://www.facebook.com/sharer/sharer.php?u=" href="https://www.facebook.com/">Facebook</a></p></div></aside>
+    </div>
+  </article>
+  <section class="more-news"><div class="wrap"><h2>{zh ? "更多新聞" : "More news"}</h2><ul>{more.map((x) => <li><NewsCard lang={lang} n={x} /></li>)}</ul></div></section>
+</Page>
+<script>
+  const here = location.origin + location.pathname;
+  document.querySelectorAll<HTMLAnchorElement>("[data-to]").forEach((a) => { a.href = a.dataset.to + encodeURIComponent(here); a.target = "_blank"; a.rel = "noopener"; });
+  const b = document.querySelector<HTMLButtonElement>(".copy")!, label = b.textContent!;
+  b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(here); b.textContent = b.dataset.done!; setTimeout(() => { b.textContent = label; }, 2000); } catch { prompt(label, here); } });
+</script>
+<style>
+  header { padding-block: clamp(36px, 5vw, 72px) clamp(40px, 5vw, 64px); } article:has(.pic) header { padding-bottom: clamp(120px, 16vw, 230px); }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 18px; color: var(--muted-dark); } .meta a { color: var(--sky); font-weight: 700; text-decoration: underline; text-underline-offset: 5px; } h1 { max-width: 19em; font-size: clamp(1.9rem, 1.2rem + 2.7vw, 3.6rem); line-height: 1.12; } :lang(zh) h1 { max-width: 22em; line-height: 1.32; }
+  .pic { margin-top: calc(-1 * clamp(80px, 12vw, 180px)); } .pic img { width: 100%; height: auto; max-height: 680px; object-fit: cover; border-radius: var(--radius); background: var(--navy); } .pic img.tall { object-fit: contain; }
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px clamp(32px, 6vw, 96px); padding-top: clamp(32px, 4vw, 56px); padding-bottom: 72px; }
+  .text { max-width: 44rem; font-size: 1.125rem; } .text p + p { margin-top: 1.15em; } .first { font-size: 1.3125rem; font-weight: 600; line-height: 1.6; } .text .detail { font-weight: 650; margin-top: .35em; } .text p:not(.detail) + .detail { margin-top: 1.4em; } .src { font-size: .9375rem; color: var(--muted); padding-top: 18px; border-top: 1px solid var(--line); } .src a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  aside { display: grid; gap: 32px; align-content: start; } aside h2 { font-size: 1.125rem; font-stretch: 100%; margin-bottom: 12px; } .match :global(.card) { height: auto; } .share p { display: flex; flex-wrap: wrap; gap: 8px; } .share .btn { min-height: 44px; padding: 8px 18px; font-size: .9375rem; } .line, .fb { background: var(--white); } .line:hover, .fb:hover { background: var(--ink); color: var(--white); }
+  .more-news { padding-bottom: var(--section); } .more-news h2 { margin-bottom: 24px; } .more-news ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr); } .more-news ul { grid-template-columns: minmax(0, 1fr); } }
+</style>

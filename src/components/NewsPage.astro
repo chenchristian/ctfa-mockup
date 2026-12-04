@@ -1,0 +1,65 @@
+---
+import Page from "../layouts/Page.astro";
+import NewsCard from "./NewsCard.astro";
+import { date } from "../lib/i18n";
+import { categories, news, notices, noticeTypes, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const typeName = Object.fromEntries(noticeTypes.map((x) => [x.id, x.name[lang]]));
+---
+<Page lang={lang} path="news" title={zh ? "新聞 | CTFA" : "News | CTFA"} description={zh ? "國家隊與聯賽新聞，以及官方公告。" : "National team and league stories, and official notices."}>
+  <section class="top dark"><div class="wrap"><h1>{zh ? "新聞" : "News"}</h1></div></section>
+  <section class="body"><div class="wrap">
+    <div class="views" role="group" aria-label={zh ? "檢視" : "View"}><button data-view="stories" aria-pressed="true">{zh ? "新聞報導" : "Stories"}</button><button data-view="notices" aria-pressed="false">{zh ? "官方公告" : "Official notices"}</button></div>
+    <div class="pane" data-pane="stories">
+      <div class="tabs cats"><button data-c="all" aria-pressed="true">{zh ? "全部" : "All"}</button>{categories.map((c) => <button data-c={c.id} aria-pressed="false">{c.name[lang]}</button>)}</div>
+      <ul class="cards">{news.map((n) => <li data-c={n.category}><NewsCard lang={lang} n={n} /></li>)}</ul>
+      <button class="btn blue load">{zh ? "顯示更多新聞" : "Show more stories"}</button>
+    </div>
+    <div class="pane" data-pane="notices" hidden>
+      <div class="filters"><label><span class="sr">{zh ? "公告類型" : "Type of notice"}</span><select class="field"><option value="">{zh ? "所有類型" : "All types"}</option>{noticeTypes.map((x) => <option value={x.id}>{x.name[lang]}</option>)}</select></label>
+        <label class="find"><span class="sr">{zh ? "搜尋公告" : "Search notices"}</span><input class="field" type="search" placeholder={zh ? "搜尋公告" : "Search notices"} /></label></div>
+      <ul class="notes">{notices.map((n) => { const inner = <><time datetime={n.date}>{date(lang, n.date)}</time><span class="ty">{typeName[n.type]}</span><b>{n.title[lang]}</b></>; return <li data-type={n.type} data-text={`${n.title.zh} ${n.title.en}`.toLowerCase()}>{n.source ? <a href={n.source}>{inner}</a> : <div>{inner}</div>}</li>; })}</ul>
+      <p class="none" role="status" hidden>{zh ? "找不到符合的公告。請試試其他關鍵字或類型。" : "No notices match. Try another word or type."}</p>
+      <p class="hint">{zh ? "點選公告會開啟足協現有網站的原文。紀律處分僅列出會議名稱，不連結個案內容。" : "Notices open the Chinese original on CTFA's current site. Disciplinary decisions show the meeting only, with no link to individual cases."}</p>
+    </div>
+    <aside id="media"><div><h2>{zh ? "媒體聯絡" : "Media contact"}</h2><p>{zh ? "採訪、授權照片與媒體證申請。" : "Interviews, photo licensing and accreditation."}</p></div><a class="btn" href="mailto:ctfa.pr@ctfa.com.tw">ctfa.pr@ctfa.com.tw</a></aside>
+  </div></section>
+</Page>
+<script>
+  const $$ = <T extends HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)], q = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const p = new URL(location.href).searchParams, STEP = 12;
+  const s = { view: p.get("view") === "notices" ? "notices" : "stories", c: p.get("topic") ?? "all", type: p.get("type") ?? "", text: "" };
+  if (!$$(`.cats [data-c="${CSS.escape(s.c)}"]`).length) s.c = "all";
+  const sel = q<HTMLSelectElement>(".filters select"), box = q<HTMLInputElement>(".filters input"), load = q(".load");
+  sel.value = s.type; if (sel.value !== s.type) sel.value = s.type = "";
+  let limit = STEP;
+  const apply = () => {
+    $$("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === s.view)));
+    $$(".pane").forEach((x) => { x.hidden = x.dataset.pane !== s.view; });
+    $$(".cats button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === s.c)));
+    let n = 0; $$(".cards > li").forEach((i) => { const ok = s.c === "all" || i.dataset.c === s.c; if (ok) n++; i.hidden = !ok || n > limit; }); load.hidden = n <= limit;
+    let m = 0; $$(".notes > li").forEach((i) => { const ok = (!s.type || i.dataset.type === s.type) && i.dataset.text!.includes(s.text); if (ok) m++; i.hidden = !ok; }); q(".none").hidden = m > 0;
+    const u = new URLSearchParams(); if (s.view === "notices") { u.set("view", "notices"); if (s.type) u.set("type", s.type); } else if (s.c !== "all") u.set("topic", s.c);
+    const query = u.size ? `?${u}` : ""; history.replaceState(null, "", location.pathname + query + location.hash);
+    $$<HTMLAnchorElement>(".lang a").forEach((x) => { x.href = x.href.split(/[?#]/)[0] + query; });
+  };
+  $$("[data-view]").forEach((b) => b.addEventListener("click", () => { s.view = b.dataset.view!; apply(); }));
+  $$(".cats button").forEach((b) => b.addEventListener("click", () => { s.c = b.dataset.c!; limit = STEP; apply(); }));
+  sel.addEventListener("change", () => { s.type = sel.value; apply(); });
+  box.addEventListener("input", () => { s.text = box.value.trim().toLowerCase(); apply(); });
+  load.addEventListener("click", () => { limit += STEP; apply(); });
+  apply();
+</script>
+<style>
+  .top { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 7vw, 96px); } h1 { font-size: var(--h1); } .body { padding-bottom: var(--section); }
+  .cats, .filters { margin-block: 28px 24px; } .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; } .load { margin-top: 32px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px; } .find { flex: 1; max-width: 420px; } .find input { width: 100%; }
+  .notes { border-radius: var(--radius); overflow: hidden; background: var(--white); } .notes li + li { border-top: 1px solid var(--line); }
+  .notes :is(a, div) { display: grid; grid-template-columns: 10.5em 13em 1fr; gap: 6px 20px; align-items: baseline; padding: 17px 24px; line-height: 1.45; } .notes a:hover { background: #e3effd; } .notes time { color: var(--muted); font-size: .9375rem; } .ty { color: var(--blue); font-weight: 700; font-size: .9375rem; } .notes b { font-weight: 700; }
+  .none { padding: 36px; border-radius: var(--radius); background: var(--white); } .hint { margin-top: 18px; color: var(--muted); max-width: 52em; }
+  aside { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; margin-top: 72px; padding: clamp(24px, 3.5vw, 44px); border-radius: var(--radius); background: var(--sky); } aside h2 { font-size: 1.75rem; margin-bottom: 6px; } aside .btn { background: var(--ink); color: var(--white); } aside .btn:hover { background: var(--blue); }
+  @media (max-width: 960px) { .cards { grid-template-columns: 1fr 1fr; } .notes :is(a, div) { grid-template-columns: auto 1fr; } .notes b { grid-column: 1 / -1; } }
+  @media (max-width: 600px) { .cards { grid-template-columns: minmax(0, 1fr); } .filters label, .filters select { width: 100%; max-width: none; } .notes :is(a, div) { padding: 16px 18px; } }
+</style>

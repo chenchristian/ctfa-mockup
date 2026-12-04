@@ -1,0 +1,94 @@
+---
+import Page from "../layouts/Page.astro";
+import Wing from "./Wing.astro";
+import Crest from "./Crest.astro";
+import { href, link } from "../lib/i18n";
+import { clubs, clubSide, committees, competitions, courses, courseState, cups, news, type Lang } from "../lib/data";
+import { REGIONS, TILES } from "../lib/taiwan";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const photo = news.find((n) => n.id === 8376)!.image!;
+const doors = [
+  { age: zh ? "3至6歲" : "Ages 3 to 6", name: zh ? "親子與幼兒" : "First touches", text: zh ? "足球節以遊戲帶孩子認識足球，爸媽也能一起下場。" : "Football festivals are all games, and parents can join in.", to: "play/#festivals", act: zh ? "看看足球節" : "See festivals" },
+  { age: zh ? "國小" : "Primary school", name: zh ? "學校與俱樂部" : "School and club teams", text: zh ? "加入學校或俱樂部球隊，目標全國學童盃。" : "Join a school or club team and aim for the Schoolchildren's Cup.", to: "play/schoolchildrens-cup", act: zh ? "認識學童盃" : "About the cup" },
+  { age: zh ? "國中與高中" : "Teenagers", name: zh ? "青年聯賽" : "The Youth League", text: zh ? "台灣青年足球聯賽設有U14、U16與U19三個組別。" : "Taiwan's Youth League has U14, U16 and U19 divisions.", to: "news/?view=notices&type=youth", act: zh ? "聯賽公告" : "League notices" },
+  { age: zh ? "成人" : "Adults", name: zh ? "踢球，或換個角色" : "Play, or try a new role", text: zh ? "找到當地球隊，或成為教練與裁判。" : "Find a local team, or become a coach or referee.", to: "learn", act: zh ? "查詢講習" : "Find a course" },
+];
+// Everything the finder shows for a county comes from the same data as the rest of the site.
+const info = Object.fromEntries(Object.entries(TILES).map(([id, t]) => {
+  const com = committees.find((c) => c.id === id);
+  const near = clubs.filter((c) => c.city.en === t.en.replace(/ (City|County)$/, "")).map((c) => ({ id: c.id, name: c.name[lang], league: competitions.find((x) => x.id === c.competition)!.name[lang] }));
+  const cs = courses.filter((c) => c.city.en === t.en && ["open", "closed", "running"].includes(courseState(c)));
+  return [id, { name: com?.city[lang] ?? t[lang], body: com?.name[lang] ?? null, region: REGIONS[t.region][lang], clubs: near, courses: cs.map((c) => c.level[lang]) }];
+}));
+---
+<Page lang={lang} path="play" title={zh ? "參與足球 | CTFA" : "Play | CTFA"} description={zh ? "找到附近的足球、學校賽事與足球節。" : "Find football near you, school tournaments and festivals."}>
+  <section class="hero dark">
+    <Wing photo={photo} shift={-80} alt={zh ? "中華女足賽後向看台球迷致意" : "The women’s team salute fans in the stand after a match"} />
+    <div class="wrap"><div class="copy"><h1>{zh ? "一起來踢球" : "Come and play"}</h1><p>{zh ? "第一次踢球也沒關係。選擇年齡，或找到你家附近的足球。" : "Never played before? That's fine. Start with your age, or find football near home."}</p><a class="btn" href="#finder">{zh ? "尋找附近的足球" : "Find football near you"}</a></div></div>
+  </section>
+  <section class="section doors"><div class="wrap"><h2>{zh ? "從哪裡開始" : "Where to start"}</h2><ul>{doors.map((d) => <li><a href={href(lang, d.to)}><span class="age">{d.age}</span><h3>{d.name}</h3><p>{d.text}</p><b>{d.act}</b></a></li>)}</ul></div></section>
+  <section class="finder" id="finder"><div class="wrap">
+    <div class="map" role="group" aria-label={zh ? "選擇縣市" : "Choose a county"}>{Object.entries(TILES).map(([id, t]) => <button data-id={id} aria-pressed="false" class:list={{ none: !committees.some((c) => c.id === id) }} style={`--c:${t.at[0]};--r:${t.at[1]}`}><span>{t[lang]}</span></button>)}</div>
+    <div class="panel">
+      <h2>{zh ? "你家附近的足球" : "Football near you"}</h2>
+      <label><span>{zh ? "點選地圖，或從清單選擇" : "Tap the map, or pick from the list"}</span><select class="field"><option value="">{zh ? "選擇縣市" : "Choose a county"}</option>{Object.entries(TILES).map(([id]) => <option value={id}>{info[id]!.name}</option>)}</select></label>
+      <div class="out" aria-live="polite"><p class="hint">{zh ? "選擇縣市後，這裡會顯示地方足球組織、頂級聯賽球隊與近期講習。" : "Choose a county to see who runs football there, its top-league clubs and any current courses."}</p></div>
+      <script type="application/json" class="info" set:html={JSON.stringify(info).replace(/</g, "\\u003c")} />
+      <div class="crests" hidden>{clubs.map((c) => <span data-club={c.id}><Crest side={clubSide(c.id)} size={36} /></span>)}</div>
+    </div>
+  </div></section>
+  <section class="section" id="cups"><div class="wrap">
+    <h2>{zh ? "學校與基層賽事" : "School and grassroots cups"}</h2>
+    <a class="cup" href={link(lang, "play/schoolchildrens-cup")}><div><span>U12</span><h3>{zh ? "2026全國學童盃" : "National Schoolchildren's Cup 2026"}</h3><p>{zh ? "總決賽12月7日開踢。賽程、分組、場地與最新消息，一頁看完。" : "The finals start on 7 December. Schedule, groups, venues and updates on one page."}</p></div><b class="btn">{zh ? "前往賽事頁" : "Open the tournament"}</b></a>
+    <ul class="cups">{cups.slice(1).map((c) => <li><a href={c.source}><span>{c.age === "5v5" ? (zh ? "五人制" : "Futsal") : c.age}</span><b>{c.name[lang]}</b></a></li>)}</ul>
+    <p class="small">{zh ? "其他賽事目前連結至足協現有網站，正式網站將使用與學童盃相同的版面。" : "The other cups link to CTFA's current site for now. On the finished site, each would get a page like the Schoolchildren's Cup."}</p>
+  </div></section>
+  <section class="fest" id="festivals"><div class="wrap">
+    <div><h2>{zh ? "足球節" : "Football festivals"}</h2><p>{zh ? "以遊戲、基本動作和小型比賽認識足球，由合格的草根教練帶領。不需要任何經驗。" : "Games, first skills and small matches, led by qualified grassroots coaches. No experience needed."}</p><p>{zh ? "目前沒有公告中的場次。" : "No upcoming festival has been announced."}</p></div>
+    <dl><h3>{zh ? "上一場：2025草根女子足球節，新竹" : "Last one: Girls' Festival, Hsinchu, 2025"}</h3>
+      <div><dt>{zh ? "時間" : "When"}</dt><dd>{zh ? "2025年10月18日 15:00至18:00" : "18 October 2025, 15:00 to 18:00"}</dd></div><div><dt>{zh ? "對象" : "Who"}</dt><dd>{zh ? "3至10歲女孩，依年齡分組" : "Girls aged 3 to 10, grouped by age"}</dd></div><div><dt>{zh ? "地點" : "Where"}</dt><dd>{zh ? "新竹縣立第二運動場" : "Hsinchu County Second Stadium"}</dd></div><div><dt>{zh ? "費用" : "Cost"}</dt><dd>{zh ? "免費" : "Free"}</dd></div></dl>
+  </div></section>
+</Page>
+<script>
+  type Info = Record<string, { name: string; body: string | null; region: string; clubs: { id: string; name: string; league: string }[]; courses: string[] }>;
+  const data: Info = JSON.parse(document.querySelector(".info")!.textContent!), zh = document.documentElement.lang.startsWith("zh");
+  const tiles = [...document.querySelectorAll<HTMLButtonElement>(".map button")], sel = document.querySelector<HTMLSelectElement>(".panel select")!, out = document.querySelector<HTMLElement>(".out")!, hint = out.innerHTML;
+  const el = (tag: string, text = "", cls = "") => { const x = document.createElement(tag); x.textContent = text; x.className = cls; return x; };
+  const base = document.querySelector<HTMLAnchorElement>("header .logo")!.pathname;
+  const show = (id: string) => {
+    const d = data[id]; sel.value = d ? id : ""; tiles.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
+    if (!d) { out.innerHTML = hint; return; }
+    out.replaceChildren(el("h3", d.name));
+    const row = (k: string, v: Node) => { const r = el("div", "", "row"); r.append(el("span", k), v); out.append(r); };
+    row(zh ? "地方足球組織" : "Local football body", el("b", d.body ?? (zh ? "足協名單中尚無資料" : "None listed by CTFA")));
+    row(zh ? "學童盃分區" : "Schoolchildren's Cup region", el("b", d.region));
+    if (d.clubs.length) { const ul = el("ul"); d.clubs.forEach((c) => { const li = el("li"), a = document.createElement("a"), w = el("div"); a.href = `${base}matches/?team=${c.id}`; a.append(document.querySelector(`[data-club="${c.id}"]`)!.firstElementChild!.cloneNode(true)); w.append(el("b", c.name), el("span", c.league)); a.append(w); li.append(a); ul.append(li); }); row(zh ? "頂級聯賽球隊" : "Top-league clubs", ul); }
+    if (d.courses.length) { const a = document.createElement("a"); a.href = `${base}learn/`; a.className = "more"; a.textContent = d.courses.join(zh ? "、" : ", "); row(zh ? "近期講習" : "Current courses", a); }
+  };
+  tiles.forEach((b) => b.addEventListener("click", () => {
+    show(b.dataset.id!);
+    // On phones the answer sits above the map, so bring it into view.
+    if (matchMedia("(max-width: 860px)").matches) document.querySelector("#finder")!.scrollIntoView();
+  }));
+  sel.addEventListener("change", () => show(sel.value));
+  const want = new URL(location.href).searchParams.get("county"); if (want && data[want]) show(want);
+</script>
+<style>
+  .hero { position: relative; overflow: hidden; } .hero .wrap { position: relative; min-height: clamp(460px, 38vw, 560px); display: flex; align-items: center; padding-block: 40px; } .copy { width: min(42%, 480px); } h1 { font-size: var(--h1); } .copy p { margin-block: 20px 28px; font-size: 1.1875rem; color: var(--muted-dark); }
+  .doors ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 28px; } .doors a { display: flex; flex-direction: column; height: 100%; padding: 26px; border-radius: var(--radius); background: var(--white); } .doors a:hover { box-shadow: 0 0 0 2px var(--blue); } .age { color: var(--blue); font-weight: 700; } .doors h3 { margin-block: 6px 10px; font-size: 1.4375rem; font-weight: 800; } .doors p { flex: 1; color: var(--muted); } .doors b { margin-top: 20px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: var(--beak); }
+  .finder { overflow-x: clip; background: var(--ink); color: var(--white); padding-block: clamp(48px, 6vw, 88px); scroll-margin-top: 60px; } .finder .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+  .map { display: grid; grid-template: repeat(8, minmax(52px, 1fr)) / repeat(5, 1fr); gap: 7px; aspect-ratio: 5 / 5.6; max-height: 660px; transform: skewX(calc(-1 * var(--slant) / 2)); padding-inline: 4%; }
+  .map span { display: block; transform: skewX(calc(var(--slant) / 2)); }
+  .map button { grid-area: var(--r) / var(--c); border: 0; border-radius: 9px; padding: 2px; background: var(--blue); color: var(--white); font-weight: 700; font-size: 1rem; line-height: 1.15; transition: background .15s; } :lang(en) .map button { font-size: .875rem; } .map button:hover { background: var(--sky); color: var(--ink); } .map button[aria-pressed="true"] { background: var(--beak); color: var(--ink); } .map .none { background: var(--navy); color: var(--muted-dark); }
+  .panel h2 { margin-bottom: 18px; } .panel label span { display: block; margin-bottom: 10px; color: var(--muted-dark); } .panel select { width: 100%; max-width: 360px; color: var(--ink); } .out { min-height: 350px; margin-top: 26px; } .hint { color: var(--muted-dark); max-width: 30em; }
+  .out :global(h3) { font-size: 2.25rem; font-weight: 850; font-stretch: 112%; margin-bottom: 8px; } .out :global(.row) { padding: 14px 0; border-top: 1px solid #ffffff25; line-height: 1.45; } .out :global(.row > span) { display: block; font-size: .9375rem; color: var(--muted-dark); } .out :global(.row > b) { font-size: 1.125rem; }
+  .out :global(ul) { display: grid; gap: 6px; margin-top: 8px; } .out :global(li a) { display: flex; gap: 14px; align-items: center; padding: 8px 12px; margin-inline: -12px; border-radius: 10px; } .out :global(li a:hover) { background: var(--navy); } .out :global(li div) { display: grid; } .out :global(li div span) { font-size: .875rem; color: var(--muted-dark); } .out :global(img) { width: 36px; height: 36px; object-fit: contain; } .out :global(.more) { color: var(--white); }
+  #cups, #festivals { scroll-margin-top: 60px; } .cup { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; margin-block: 28px 20px; padding: clamp(26px, 4vw, 52px); border-radius: var(--radius); background: var(--blue); color: var(--white); } .cup:hover { background: var(--ink); } .cup span { font-weight: 700; color: var(--sky); } .cup h3 { font-size: clamp(1.6rem, 1.1rem + 2vw, 2.75rem); font-weight: 850; font-stretch: 112%; line-height: 1.15; margin-block: 4px 12px; } .cup p { max-width: 36em; color: #d5e6fb; }
+  .cups { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; } .cups a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 20px; border-radius: var(--radius); background: var(--white); line-height: 1.35; } .cups a:hover { box-shadow: 0 0 0 2px var(--blue); } .cups span { color: var(--blue); font-weight: 700; } .small { margin-top: 16px; color: var(--muted); max-width: 52em; }
+  .fest { background: var(--sky); padding-block: clamp(48px, 6vw, 88px); } .fest .wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 32px clamp(32px, 6vw, 96px); align-items: center; } .fest p { margin-top: 14px; font-size: 1.0625rem; } dl { background: var(--white); border-radius: var(--radius); padding: clamp(22px, 3vw, 36px); } dl h3 { margin-bottom: 12px; } dl div { display: grid; grid-template-columns: 5em 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.45; } dt { color: var(--muted); } dd { font-weight: 700; }
+  @media (max-width: 1000px) { .doors ul { grid-template-columns: 1fr 1fr; } .cups { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 860px) { .hero .wrap { min-height: 0; padding-block: 20px 44px; } .copy { width: 100%; } .finder .wrap, .fest .wrap { grid-template-columns: minmax(0, 1fr); } .panel { order: -1; } .out { min-height: 0; } .map { max-height: none; aspect-ratio: auto; } }
+  @media (max-width: 560px) { .doors ul { grid-template-columns: minmax(0, 1fr); } :lang(en) .map button { font-size: .75rem; } .map button { font-size: .9375rem; } .map { gap: 5px; padding-inline: 8%; } }
+</style>

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "keelung",
+    "city": {
+      "en": "Keelung",
+      "zh": "基隆市"
+    },
+    "name": {
+      "en": "Keelung Football Committee",
+      "zh": "基隆市體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "taipei",
+    "city": {
+      "en": "Taipei",
+      "zh": "台北市"
+    },
+    "name": {
+      "en": "Taipei Football Association",
+      "zh": "台北市體育總會足球協會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "new-taipei",
+    "city": {
+      "en": "New Taipei",
+      "zh": "新北市"
+    },
+    "name": {
+      "en": "New Taipei Football Committee",
+      "zh": "新北市體育總會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "taoyuan",
+    "city": {
+      "en": "Taoyuan",
+      "zh": "桃園市"
+    },
+    "name": {
+      "en": "Taoyuan Football Committee",
+      "zh": "桃園市體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "hsinchu-county",
+    "city": {
+      "en": "Hsinchu County",
+      "zh": "新竹縣"
+    },
+    "name": {
+      "en": "Hsinchu County Football Committee",
+      "zh": "新竹縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "hsinchu-city",
+    "city": {
+      "en": "Hsinchu City",
+      "zh": "新竹市"
+    },
+    "name": {
+      "en": "Hsinchu City Football Committee",
+      "zh": "新竹市體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "miaoli",
+    "city": {
+      "en": "Miaoli",
+      "zh": "苗栗縣"
+    },
+    "name": {
+      "en": "Miaoli Football Committee",
+      "zh": "苗栗縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "taichung",
+    "city": {
+      "en": "Taichung",
+      "zh": "臺中市"
+    },
+    "name": {
+      "en": "Taichung Football Committee",
+      "zh": "臺中市體育總會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "changhua",
+    "city": {
+      "en": "Changhua",
+      "zh": "彰化縣"
+    },
+    "name": {
+      "en": "Changhua Football Committee",
+      "zh": "彰化縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "yunlin",
+    "city": {
+      "en": "Yunlin",
+      "zh": "雲林縣"
+    },
+    "name": {
+      "en": "Yunlin Football Committee",
+      "zh": "雲林縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "chiayi-county",
+    "city": {
+      "en": "Chiayi County",
+      "zh": "嘉義縣"
+    },
+    "name": {
+      "en": "Chiayi County Football Committee",
+      "zh": "嘉義縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "chiayi-city",
+    "city": {
+      "en": "Chiayi City",
+      "zh": "嘉義市"
+    },
+    "name": {
+      "en": "Chiayi City Football Committee",
+      "zh": "嘉義市體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "nantou",
+    "city": {
+      "en": "Nantou",
+      "zh": "南投縣"
+    },
+    "name": {
+      "en": "Nantou Football Committee",
+      "zh": "南投縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "tainan",
+    "city": {
+      "en": "Tainan",
+      "zh": "臺南市"
+    },
+    "name": {
+      "en": "Tainan Football Committee",
+      "zh": "臺南市體育總會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "kaohsiung",
+    "city": {
+      "en": "Kaohsiung",
+      "zh": "高雄市"
+    },
+    "name": {
+      "en": "Kaohsiung Football Committee",
+      "zh": "高雄市體育總會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "pingtung",
+    "city": {
+      "en": "Pingtung",
+      "zh": "屏東縣"
+    },
+    "name": {
+      "en": "Pingtung Football Committee",
+      "zh": "屏東縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "yilan",
+    "city": {
+      "en": "Yilan",
+      "zh": "宜蘭縣"
+    },
+    "name": {
+      "en": "Yilan Football Committee",
+      "zh": "宜蘭縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "hualien",
+    "city": {
+      "en": "Hualien",
+      "zh": "花蓮縣"
+    },
+    "name": {
+      "en": "Hualien Football Committee",
+      "zh": "花蓮縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "taitung",
+    "city": {
+      "en": "Taitung",
+      "zh": "臺東縣"
+    },
+    "name": {
+      "en": "Taitung Football Committee",
+      "zh": "臺東縣體育會足球委員會"
+    },
+    "status": "real"
+  },
+  {
+    "id": "penghu",
+    "city": {
+      "en": "Penghu",
+      "zh": "澎湖縣"
+    },
+    "name": {
+      "en": "Penghu Football Committee",
+      "zh": "澎湖縣體育會足球委員會"
+    },
+    "status": "real"
+  }
+]

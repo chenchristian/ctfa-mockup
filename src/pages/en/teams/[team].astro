@@ -1,0 +1,8 @@
+---
+import TeamPage from "../../../components/TeamPage.astro";
+import OtherTeamPage from "../../../components/OtherTeamPage.astro";
+import { otherTeams, teams } from "../../../lib/data";
+export const getStaticPaths = () => [...teams, ...otherTeams].map((t) => ({ params: { team: t.id } }));
+const senior = teams.find((t) => t.id === Astro.params.team), other = otherTeams.find((t) => t.id === Astro.params.team);
+---
+{senior ? <TeamPage lang="en" team={senior} /> : <OtherTeamPage lang="en" team={other!} />}

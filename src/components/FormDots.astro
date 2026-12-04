@@ -1,0 +1,13 @@
+---
+import type { Lang } from "../lib/data";
+import type { Result } from "../lib/form";
+interface Props { lang: Lang; results: Result[] }
+const { lang, results } = Astro.props;
+const letter = { W: lang === "zh" ? "勝" : "W", D: lang === "zh" ? "和" : "D", L: lang === "zh" ? "負" : "L" };
+---
+<span class="form">{results.map((r) => <i class={r}>{letter[r]}</i>)}</span>
+<style>
+  .form { display: inline-flex; gap: 4px; }
+  i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; font-style: normal; font-weight: 750; font-size: .8125rem; line-height: 1; }
+  .W { background: var(--blue); color: var(--white); } .D { background: var(--line); color: var(--ink); } .L { background: var(--white); color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--line); }
+</style>

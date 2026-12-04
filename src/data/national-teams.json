@@ -1,0 +1,727 @@
+[
+  {
+    "id": "women",
+    "name": {
+      "en": "Women's national team",
+      "zh": "女子國家代表隊"
+    },
+    "coach": "Patrick De Wilde",
+    "squad_note": {
+      "en": "2026 Asian Games squad",
+      "zh": "2026年亞運參賽名單"
+    },
+    "squad": [
+      {
+        "number": 1,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Wang Yu-ting",
+          "zh": "王郁婷"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 18,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Cheng Ssu-yu",
+          "zh": "程思瑜"
+        },
+        "zh_confirmed": true,
+        "club": "Taichung Sakura",
+        "status": "real"
+      },
+      {
+        "number": 23,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Liu Ying-chia",
+          "zh": "劉穎嘉"
+        },
+        "zh_confirmed": true,
+        "club": "Gardner-Webb University",
+        "status": "real"
+      },
+      {
+        "number": 2,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Chang Chi-lan",
+          "zh": "張季蘭"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": 5,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Liao Jie-ning",
+          "zh": "廖婕甯"
+        },
+        "zh_confirmed": true,
+        "club": null,
+        "status": "real"
+      },
+      {
+        "number": 13,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Pan Yen-hsin",
+          "zh": "潘彥昕"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 20,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Chen Ying-hui",
+          "zh": "陳英惠"
+        },
+        "zh_confirmed": true,
+        "club": "Taichung Blue Whale",
+        "status": "real"
+      },
+      {
+        "number": 22,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Huang Ke-sin",
+          "zh": "黃可欣"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": null,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Su Sin-yun",
+          "zh": "蘇芯芸"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 6,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Chuan Tzu-yu",
+          "zh": "全子宇"
+        },
+        "zh_confirmed": true,
+        "club": null,
+        "status": "real"
+      },
+      {
+        "number": 7,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Minori Wakabayashi",
+          "zh": "若林美里"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": 8,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Maho Tanaka",
+          "zh": "田中麻帆"
+        },
+        "zh_confirmed": true,
+        "club": "Taichung Blue Whale",
+        "status": "real"
+      },
+      {
+        "number": 9,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Hsu Yi-yun",
+          "zh": "許翊筠"
+        },
+        "zh_confirmed": true,
+        "club": "Sunny Bank AC Taipei",
+        "status": "real"
+      },
+      {
+        "number": 10,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Saki Matsunaga",
+          "zh": "松永早姬"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 14,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Wu Kai-ching",
+          "zh": "吳愷晴"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": 15,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Tseng Yun-ching",
+          "zh": "曾筠晴"
+        },
+        "zh_confirmed": true,
+        "club": "Sunny Bank AC Taipei",
+        "status": "real"
+      },
+      {
+        "number": 21,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Chen Yu-chin",
+          "zh": "陳昱嫀"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 11,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "He Jia-shiuan",
+          "zh": "何家瑄"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 12,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Lin Hsin-hui",
+          "zh": "林欣卉"
+        },
+        "zh_confirmed": true,
+        "club": "Guangxi Pingguo Beinong",
+        "status": "real"
+      },
+      {
+        "number": 16,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Liu Yu-chiao",
+          "zh": "劉于喬"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 17,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Chen Jin-wen",
+          "zh": "陳妗文"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": 19,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Su Yu-hsuan",
+          "zh": "蘇育萱"
+        },
+        "zh_confirmed": true,
+        "club": "Henan",
+        "status": "real"
+      },
+      {
+        "number": null,
+        "position": null,
+        "position_name": {
+          "en": null,
+          "zh": null
+        },
+        "name": {
+          "en": "Hsiao Ya-hsuan",
+          "zh": "蕭雅瑄"
+        },
+        "zh_confirmed": true,
+        "club": null,
+        "status": "real"
+      }
+    ],
+    "sources": [
+      "https://www.ctfa.com.tw/representative/women-national-team/8366-patrick-de-wilde-23.html",
+      "https://zh.wikipedia.org/zh-tw/中華台北女子足球代表隊"
+    ]
+  },
+  {
+    "id": "men",
+    "name": {
+      "en": "Men's national team",
+      "zh": "男子國家代表隊"
+    },
+    "coach": "Matt Ross",
+    "squad_note": {
+      "en": "November 2026 squad",
+      "zh": "2026年11月名單"
+    },
+    "squad": [
+      {
+        "number": 1,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Huang Chiu-lin",
+          "zh": "黃秋霖"
+        },
+        "zh_confirmed": true,
+        "club": "Taipower",
+        "status": "real"
+      },
+      {
+        "number": 12,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Odo Jacobs",
+          "zh": "亞歐都"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 22,
+        "position": "GK",
+        "position_name": {
+          "en": "Goalkeeper",
+          "zh": "門將"
+        },
+        "name": {
+          "en": "Tsai Shuo-che",
+          "zh": "蔡碩哲"
+        },
+        "zh_confirmed": true,
+        "club": null,
+        "status": "real"
+      },
+      {
+        "number": 2,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Christopher Tiao",
+          "zh": "刁天龍"
+        },
+        "zh_confirmed": true,
+        "club": "One Knoxville",
+        "status": "real"
+      },
+      {
+        "number": 5,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Wang Yi-you",
+          "zh": "Wang Yi-you"
+        },
+        "zh_confirmed": false,
+        "club": "Taichung Rock",
+        "status": "real"
+      },
+      {
+        "number": 13,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Kuo Po-wei",
+          "zh": "郭博瑋"
+        },
+        "zh_confirmed": true,
+        "club": "Tainan City TSG",
+        "status": "real"
+      },
+      {
+        "number": 16,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Huang Chun-lin",
+          "zh": "黃畯璘"
+        },
+        "zh_confirmed": true,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 21,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Martin Baudelet",
+          "zh": "簡柏庭"
+        },
+        "zh_confirmed": true,
+        "club": "Erie Commodores",
+        "status": "real"
+      },
+      {
+        "number": 25,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Martin Chen",
+          "zh": "Martin Chen"
+        },
+        "zh_confirmed": false,
+        "club": "Sunny Bank AC Taipei",
+        "status": "real"
+      },
+      {
+        "number": 29,
+        "position": "DF",
+        "position_name": {
+          "en": "Defender",
+          "zh": "後衛"
+        },
+        "name": {
+          "en": "Kao Ching-hang",
+          "zh": "Kao Ching-hang"
+        },
+        "zh_confirmed": false,
+        "club": "Tokai University",
+        "status": "real"
+      },
+      {
+        "number": 4,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Tu Shao-chieh",
+          "zh": "涂紹捷"
+        },
+        "zh_confirmed": true,
+        "club": "Taipower",
+        "status": "real"
+      },
+      {
+        "number": 6,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Tsai Meng-chen",
+          "zh": "蔡孟辰"
+        },
+        "zh_confirmed": true,
+        "club": "Sunny Bank AC Taipei",
+        "status": "real"
+      },
+      {
+        "number": 11,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Wu Chun-ching",
+          "zh": "吳俊青"
+        },
+        "zh_confirmed": true,
+        "club": "Tainan City TSG",
+        "status": "real"
+      },
+      {
+        "number": 17,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Chen Po-liang",
+          "zh": "陳柏良"
+        },
+        "zh_confirmed": true,
+        "club": "Jiangxi Dingnan United",
+        "status": "real"
+      },
+      {
+        "number": 18,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Lai Yi-chiao",
+          "zh": "Lai Yi-chiao"
+        },
+        "zh_confirmed": false,
+        "club": "Taichung Futuro",
+        "status": "real"
+      },
+      {
+        "number": 24,
+        "position": "MF",
+        "position_name": {
+          "en": "Midfielder",
+          "zh": "中場"
+        },
+        "name": {
+          "en": "Chang Ssu-yu",
+          "zh": "Chang Ssu-yu"
+        },
+        "zh_confirmed": false,
+        "club": "New Taipei Hang Yuan",
+        "status": "real"
+      },
+      {
+        "number": 7,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Chen Hao-wei",
+          "zh": "陳浩瑋"
+        },
+        "zh_confirmed": true,
+        "club": "Shijiazhuang Gongfu",
+        "status": "real"
+      },
+      {
+        "number": 9,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Yu Yao-hsing",
+          "zh": "游耀興"
+        },
+        "zh_confirmed": true,
+        "club": "Guangxi Hengchen",
+        "status": "real"
+      },
+      {
+        "number": 10,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Jhon Benchy",
+          "zh": "班奇"
+        },
+        "zh_confirmed": true,
+        "club": "Kaohsiung Attackers",
+        "status": "real"
+      },
+      {
+        "number": 14,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Chang Hsu-yang",
+          "zh": "Chang Hsu-yang"
+        },
+        "zh_confirmed": false,
+        "club": null,
+        "status": "real"
+      },
+      {
+        "number": 15,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Huang Wei-chieh",
+          "zh": "黃偉傑"
+        },
+        "zh_confirmed": true,
+        "club": "Sunny Bank AC Taipei",
+        "status": "real"
+      },
+      {
+        "number": 19,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Yang Chao-jing",
+          "zh": "楊朝景"
+        },
+        "zh_confirmed": true,
+        "club": "Taichung Rock",
+        "status": "real"
+      },
+      {
+        "number": 26,
+        "position": "FW",
+        "position_name": {
+          "en": "Forward",
+          "zh": "前鋒"
+        },
+        "name": {
+          "en": "Lai Wei",
+          "zh": "Lai Wei"
+        },
+        "zh_confirmed": false,
+        "club": "Taipower",
+        "status": "real"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+    ]
+  }
+]

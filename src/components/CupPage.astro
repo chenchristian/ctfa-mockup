@@ -1,0 +1,61 @@
+---
+import Page from "../layouts/Page.astro";
+import { date, day, link } from "../lib/i18n";
+import { documents, tournament as cup, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const stages: Record<string, string> = zh ? { quarter: "八強", semi: "四強", third: "季軍戰", final: "冠軍戰" } : { quarter: "Quarter-final", semi: "Semi-final", third: "Third place", final: "Final" };
+const steps = zh ? [["分區預賽", "學校與俱樂部依縣市參加北、中、南、東區預賽。"], ["全國總決賽", "每個組別16隊：各分區前三名，其餘4席依報名隊數分配。"], ["分組到決賽", "四隊一組，各組前兩名晉級八強。"]] : [["Regional rounds", "Schools and clubs enter the north, central, south or east by county."], ["National finals", "Sixteen teams in each division: the top three from every region, plus four places shared by number of entries."], ["Groups to final", "Groups of four, with the top two reaching the quarter-finals."]];
+const days = (d: (typeof cup.divisions)[number]) => [...new Set(d.matches.map((m) => m.date))];
+---
+<Page lang={lang} path="play/schoolchildrens-cup" title={`${cup.name[lang]} | CTFA`} description={zh ? "總決賽賽程、分組、場地與公告。" : "Finals schedule, groups, venues and updates."}>
+  <section class="top dark"><svg class="cut" viewBox="0 0 900 400" preserveAspectRatio="xMinYMax slice" aria-hidden="true"><path d="M245-200H1600V400H95zM158 60h56L129 400H73zM84 180h34L63 400H29z" /></svg><div class="wrap">
+    <a class="back" href={link(lang, "play")}>{zh ? "返回參與足球" : "Back to Play"}</a>
+    <h1>{cup.name[lang]}</h1><p>{zh ? "國小四至六年級，學校組與公開組" : "Grades 4 to 6, with school and open divisions"}</p>
+    <dl><div><dt>{zh ? "總決賽" : "Finals"}</dt><dd>{zh ? "12月7日至27日" : "7 to 27 December"}</dd></div><div><dt>{zh ? "地點" : "Where"}</dt><dd>{zh ? "嘉義縣、高雄市" : "Chiayi County and Kaohsiung"}</dd></div></dl>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="head"><h2>{zh ? "總決賽賽程" : "Finals schedule"}</h2><div class="tabs div">{cup.divisions.map((d, i) => <button data-d={d.id} aria-pressed={i === 0 ? "true" : "false"}>{d.name[lang]}</button>)}</div></div>
+    {cup.divisions.map((d, i) => (
+      <div class="division" data-d={d.id} hidden={i > 0}>
+        <ul class="groups">{d.groups.map((g) => <li><h3>{zh ? `${g.name}組` : `Group ${g.name}`}</h3>{g.teams.map((t) => <button data-team={t.zh} aria-pressed="false">{t[lang]}</button>)}</li>)}</ul>
+        <p class="tip">{zh ? "點選球隊，只看該隊的小組賽。" : "Tap a team to see only its group matches."}</p>
+        <div class="tabs dates">{days(d).map((x, k) => <button data-date={x} aria-pressed={k === 0 ? "true" : "false"}>{day(lang, `${x}T12:00:00+08:00`)}</button>)}</div>
+        <ol class="sched">{d.matches.map((m) => <li data-date={m.date} data-teams={`${m.home.zh}|${m.away.zh}`} hidden={m.date !== days(d)[0]}><time class="num">{m.time}</time><span class="dt">{day(lang, `${m.date}T12:00:00+08:00`)}</span><span class="st">{m.group ? (zh ? `${m.group}組` : `Group ${m.group}`) : stages[m.stage]}</span><b>{m.home[lang]}</b><i>{zh ? "對" : "v"}</i><b>{m.away[lang]}</b><span class="pt">{zh ? `田徑場${m.pitch}場地` : `Stadium, pitch ${m.pitch}`}</span></li>)}</ol>
+      </div>))}
+    <p class="small">{zh ? "概念展示收錄兩個組別的賽程，取自足協11月26日公告。" : "The demo includes two divisions, taken from CTFA's schedule of 26 November. English school names are ours, not official."} <a href={cup.source}>{zh ? "查看完整賽程公告" : "See the full schedule in Chinese"}</a></p>
+  </div></section>
+  <section class="how"><div class="wrap"><h2>{zh ? "比賽怎麼進行" : "How it works"}</h2><ol>{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol><a class="btn rules" href={documents.find((d) => d.id === "8489")!.source}>{zh ? "查看競賽規程" : "Competition rules (Chinese)"}</a></div></section>
+  <section class="section"><div class="wrap two">
+    <div><h2>{zh ? "場地" : "Venues"}</h2><ul class="ven">{cup.venues.map((v) => <li><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${v.name.zh} ${v.address}`)}`}><b>{v.name[lang]}</b><span lang="zh-Hant-TW">{v.address}</span><em>{zh ? "開啟地圖" : "Open map"}</em></a></li>)}</ul></div>
+    <div><h2>{zh ? "最新公告" : "Updates"}</h2><ul class="ups">{cup.updates.map((u, i) => <li hidden={i > 5}><a href={u.source}><time datetime={u.date}>{date(lang, u.date)}</time><b>{u.title[lang]}</b></a></li>)}</ul><button class="btn blue all">{zh ? "顯示全部公告" : "Show all updates"}</button></div>
+  </div></section>
+</Page>
+<script>
+  const $$ = <T extends HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
+  const tabs = $$<HTMLButtonElement>(".div button");
+  tabs.forEach((b) => b.addEventListener("click", () => { tabs.forEach((x) => x.setAttribute("aria-pressed", String(x === b))); $$(".division").forEach((d) => { d.hidden = d.dataset.d !== b.dataset.d; }); }));
+  $$(".division").forEach((d) => {
+    const rows = $$(".sched li", d), dates = $$<HTMLButtonElement>(".dates button", d), teams = $$<HTMLButtonElement>(".groups button", d); let team = "", on = dates[0]!.dataset.date!;
+    const apply = () => {
+      teams.forEach((t) => t.setAttribute("aria-pressed", String(t.dataset.team === team))); dates.forEach((t) => t.setAttribute("aria-pressed", String(!team && t.dataset.date === on)));
+      d.classList.toggle("by-team", !!team); rows.forEach((r) => { r.hidden = team ? !r.dataset.teams!.split("|").includes(team) : r.dataset.date !== on; });
+    };
+    teams.forEach((t) => t.addEventListener("click", () => { team = team === t.dataset.team ? "" : t.dataset.team!; apply(); }));
+    dates.forEach((t) => t.addEventListener("click", () => { team = ""; on = t.dataset.date!; apply(); }));
+  });
+  const all = document.querySelector<HTMLButtonElement>(".all")!; all.addEventListener("click", () => { $$(".ups li").forEach((x) => { x.hidden = false; }); all.hidden = true; });
+</script>
+<style>
+  .top { position: relative; overflow: hidden; padding-block: 28px clamp(44px, 6vw, 80px); } .top .wrap { position: relative; } .cut { position: absolute; inset: 0 0 0 58%; width: 42%; height: 100%; fill: var(--blue); } .back { display: inline-block; padding-block: 8px; font-weight: 650; color: var(--muted-dark); text-decoration: underline; text-underline-offset: 5px; } .back:hover { color: var(--white); }
+  h1 { max-width: 13em; font-size: clamp(2.1rem, 1.3rem + 3.4vw, 4.4rem); margin-block: 22px 14px; } .top p { font-size: 1.125rem; color: var(--muted-dark); } .top dl { display: flex; flex-wrap: wrap; gap: 16px 48px; margin-top: 30px; } dt { color: var(--sky); font-weight: 650; } dd { font-size: 1.25rem; font-weight: 800; }
+  .groups { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; } .groups li { padding: 20px; border-radius: var(--radius); background: var(--white); } .groups h3 { margin-bottom: 8px; color: var(--blue); } .groups button { display: block; width: 100%; min-height: 44px; padding: 8px 12px; border: 0; border-radius: 8px; background: none; text-align: left; font-weight: 700; } .groups button:hover { background: var(--paper); } .groups button[aria-pressed="true"] { background: var(--blue); color: var(--white); }
+  .tip { margin-block: 12px 24px; color: var(--muted); } .sched { margin-top: 16px; border-radius: var(--radius); overflow: hidden; background: var(--white); } .sched li { display: grid; grid-template-columns: 4em 9em 1fr 2em 1fr 12em; gap: 14px; align-items: center; padding: 15px 24px; border-bottom: 1px solid var(--line); line-height: 1.35; } .sched time { font-weight: 800; } .sched b:first-of-type { text-align: right; } .sched i { font-style: normal; text-align: center; color: var(--muted); } .st, .pt { color: var(--muted); font-size: .9375rem; } .pt { text-align: right; } .dt { display: none; } .by-team .sched li { grid-template-columns: 4em 8em 7em 1fr 2em 1fr 12em; } .by-team .dt { display: block; font-weight: 700; }
+  .small { margin-top: 18px; color: var(--muted); } .small a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .how { background: var(--ink); color: var(--white); padding-block: clamp(48px, 6vw, 80px); } .how ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 26px; counter-reset: s; } .how li { counter-increment: s; padding-top: 20px; border-top: 4px solid var(--beak); } .how li::before { content: counter(s); font-size: 2.75rem; font-weight: 850; font-stretch: 118%; line-height: 1; } .how h3 { margin-block: 12px 8px; } .how p { color: var(--muted-dark); } .rules { margin-top: 32px; }
+  .two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px 24px; align-items: start; } .two h2 { font-size: 1.75rem; margin-bottom: 18px; } .ven { display: grid; gap: 12px; } .ven a { display: grid; gap: 2px; padding: 20px 24px; border-radius: var(--radius); background: var(--white); line-height: 1.5; } .ven a:hover { box-shadow: 0 0 0 2px var(--blue); } .ven span { color: var(--muted); } .ven em { font-style: normal; font-weight: 700; color: var(--blue); margin-top: 6px; }
+  .ups { border-radius: var(--radius); overflow: hidden; background: var(--white); } .ups li + li { border-top: 1px solid var(--line); } .ups a { display: grid; padding: 15px 24px; line-height: 1.45; } .ups a:hover { background: #e3effd; } .ups time { font-size: .875rem; color: var(--muted); } .all { margin-top: 18px; }
+  @media (max-width: 960px) { .groups { grid-template-columns: 1fr 1fr; } .two, .how ol { grid-template-columns: minmax(0, 1fr); } .cut { left: 76%; width: 24%; } .sched li, .by-team .sched li { grid-template-columns: auto 1fr auto; gap: 4px 12px; padding: 14px 18px; } .sched b, .sched b:first-of-type { grid-column: 1 / -1; text-align: left; font-size: 1.0625rem; } .sched i { display: none; } .sched .pt { grid-column: 3; grid-row: 1; } .sched .st { grid-column: 2; grid-row: 1; } .by-team .sched .dt { grid-column: 1 / -1; grid-row: 2; } }
+  @media (max-width: 480px) { .groups { gap: 10px; } .groups li { padding: 14px 10px; } .groups button { padding-inline: 8px; font-size: .9375rem; } }
+</style>

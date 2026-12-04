@@ -1,0 +1,290 @@
+[
+ {
+  "id": "kaohsiung-attackers",
+  "competition": "men",
+  "name": {
+   "en": "Kaohsiung Attackers",
+   "zh": "高雄先鋒"
+  },
+  "short": {
+   "en": "Attackers",
+   "zh": "高雄先鋒"
+  },
+  "city": {
+   "en": "Kaohsiung",
+   "zh": "高雄市"
+  },
+  "crest": "crests/kaohsiung-attackers.webp",
+  "status": "real"
+ },
+ {
+  "id": "hang-yuan",
+  "competition": "men",
+  "name": {
+   "en": "New Taipei Hang Yuan",
+   "zh": "新北航源"
+  },
+  "short": {
+   "en": "Hang Yuan",
+   "zh": "新北航源"
+  },
+  "city": {
+   "en": "New Taipei",
+   "zh": "新北市"
+  },
+  "crest": "crests/hang-yuan.webp",
+  "status": "real"
+ },
+ {
+  "id": "ac-taipei",
+  "competition": "men",
+  "name": {
+   "en": "Sunny Bank AC Taipei",
+   "zh": "陽信北競"
+  },
+  "short": {
+   "en": "AC Taipei",
+   "zh": "陽信北競"
+  },
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北市"
+  },
+  "crest": "crests/ac-taipei.webp",
+  "status": "real"
+ },
+ {
+  "id": "tainan-tsg",
+  "competition": "men",
+  "name": {
+   "en": "Tainan City TSG",
+   "zh": "南市台鋼"
+  },
+  "short": {
+   "en": "Tainan TSG",
+   "zh": "南市台鋼"
+  },
+  "city": {
+   "en": "Tainan",
+   "zh": "臺南市"
+  },
+  "crest": "crests/tainan-tsg.webp",
+  "status": "real"
+ },
+ {
+  "id": "leopard-cat",
+  "competition": "men",
+  "name": {
+   "en": "Tatung Taiwan Leopard Cat",
+   "zh": "大同石虎"
+  },
+  "short": {
+   "en": "Leopard Cat",
+   "zh": "大同石虎"
+  },
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北市"
+  },
+  "crest": null,
+  "status": "real"
+ },
+ {
+  "id": "futuro",
+  "competition": "men",
+  "name": {
+   "en": "Taichung Futuro",
+   "zh": "台中FUTURO"
+  },
+  "short": {
+   "en": "Futuro",
+   "zh": "台中FUTURO"
+  },
+  "city": {
+   "en": "Taichung",
+   "zh": "臺中市"
+  },
+  "crest": "crests/futuro.webp",
+  "status": "real"
+ },
+ {
+  "id": "taipower",
+  "competition": "men",
+  "name": {
+   "en": "Taipower",
+   "zh": "台灣電力"
+  },
+  "short": {
+   "en": "Taipower",
+   "zh": "台灣電力"
+  },
+  "city": {
+   "en": "Kaohsiung",
+   "zh": "高雄市"
+  },
+  "crest": "crests/taipower.webp",
+  "status": "real"
+ },
+ {
+  "id": "taichung-rock",
+  "competition": "men",
+  "name": {
+   "en": "Taichung Rock",
+   "zh": "台中磐石"
+  },
+  "short": {
+   "en": "Rock",
+   "zh": "台中磐石"
+  },
+  "city": {
+   "en": "Taichung",
+   "zh": "臺中市"
+  },
+  "crest": "crests/taichung-rock.webp",
+  "status": "real"
+ },
+ {
+  "id": "hang-yuan-women",
+  "competition": "mulan",
+  "name": {
+   "en": "New Taipei Hang Yuan",
+   "zh": "新北航源"
+  },
+  "short": {
+   "en": "Hang Yuan",
+   "zh": "新北航源"
+  },
+  "city": {
+   "en": "New Taipei",
+   "zh": "新北市"
+  },
+  "crest": "crests/hang-yuan-women.webp",
+  "status": "real"
+ },
+ {
+  "id": "kaohsiung-attackers-women",
+  "competition": "mulan",
+  "name": {
+   "en": "Kaohsiung Attackers",
+   "zh": "高雄ATTACKERS"
+  },
+  "short": {
+   "en": "Attackers",
+   "zh": "高雄ATTACKERS"
+  },
+  "city": {
+   "en": "Kaohsiung",
+   "zh": "高雄市"
+  },
+  "crest": "crests/kaohsiung-attackers-women.webp",
+  "status": "real"
+ },
+ {
+  "id": "blue-whale",
+  "competition": "mulan",
+  "name": {
+   "en": "Taichung Blue Whale",
+   "zh": "台中藍鯨"
+  },
+  "short": {
+   "en": "Blue Whale",
+   "zh": "台中藍鯨"
+  },
+  "city": {
+   "en": "Taichung",
+   "zh": "臺中市"
+  },
+  "crest": "crests/blue-whale.webp",
+  "status": "real"
+ },
+ {
+  "id": "ac-taipei-women",
+  "competition": "mulan",
+  "name": {
+   "en": "Sunny Bank AC Taipei",
+   "zh": "陽信北競"
+  },
+  "short": {
+   "en": "AC Taipei",
+   "zh": "陽信北競"
+  },
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北市"
+  },
+  "crest": "crests/ac-taipei-women.webp",
+  "status": "real"
+ },
+ {
+  "id": "taichung-sakura",
+  "competition": "mulan",
+  "name": {
+   "en": "Taichung Sakura",
+   "zh": "臺中櫻花"
+  },
+  "short": {
+   "en": "Sakura",
+   "zh": "臺中櫻花"
+  },
+  "city": {
+   "en": "Taichung",
+   "zh": "臺中市"
+  },
+  "crest": "crests/taichung-sakura.webp",
+  "status": "real"
+ },
+ {
+  "id": "taipei-bravo",
+  "competition": "mulan",
+  "name": {
+   "en": "Taipei Bravo PlayOne",
+   "zh": "臺北熊讚"
+  },
+  "short": {
+   "en": "Bravo",
+   "zh": "臺北熊讚"
+  },
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北市"
+  },
+  "crest": "crests/taipei-bravo.webp",
+  "status": "real"
+ },
+ {
+  "id": "hualien",
+  "competition": "mulan",
+  "name": {
+   "en": "Hualien",
+   "zh": "花蓮女足"
+  },
+  "short": {
+   "en": "Hualien",
+   "zh": "花蓮女足"
+  },
+  "city": {
+   "en": "Hualien",
+   "zh": "花蓮縣"
+  },
+  "crest": "crests/hualien.webp",
+  "status": "real"
+ },
+ {
+  "id": "valkyrie",
+  "competition": "mulan",
+  "name": {
+   "en": "Valkyrie",
+   "zh": "女武神"
+  },
+  "short": {
+   "en": "Valkyrie",
+   "zh": "女武神"
+  },
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北市"
+  },
+  "crest": "crests/valkyrie.webp",
+  "status": "real"
+ }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "name": {
+      "en": "National Schoolchildren's Cup",
+      "zh": "全國學童盃"
+    },
+    "age": "U12",
+    "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup.html"
+  },
+  {
+    "name": {
+      "en": "National Juvenile Cup",
+      "zh": "全國少年盃"
+    },
+    "age": "U12",
+    "source": "https://www.ctfa.com.tw/tournament/u12-tournamnet/juvenile-cup.html"
+  },
+  {
+    "name": {
+      "en": "National Adolescent Cup",
+      "zh": "全國青少年盃"
+    },
+    "age": "U15",
+    "source": "https://www.ctfa.com.tw/tournament/u15-tournamnet/adolescent-cup.html"
+  },
+  {
+    "name": {
+      "en": "National Youth Cup",
+      "zh": "全國青年盃"
+    },
+    "age": "U18",
+    "source": "https://www.ctfa.com.tw/tournament/u18-tournamnet/youth-cup.html"
+  },
+  {
+    "name": {
+      "en": "Sports Ministry Cup, futsal",
+      "zh": "全國運動部盃"
+    },
+    "age": "5v5",
+    "source": "https://www.ctfa.com.tw/tournament/futsal-tournamnet/sports-cup.html"
+  },
+  {
+    "name": {
+      "en": "Association Cup, futsal",
+      "zh": "全國協會盃"
+    },
+    "age": "5v5",
+    "source": "https://www.ctfa.com.tw/tournament/futsal-tournamnet/association-cup.html"
+  }
+]

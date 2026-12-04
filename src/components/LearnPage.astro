@@ -1,0 +1,109 @@
+---
+import Page from "../layouts/Page.astro";
+import { date, day, href } from "../lib/i18n";
+import { courses, courseState, cpd, documents, docTypes, money, referees, type Course, type Cpd, type CourseState, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+// INVENTED, so the sign-up can be shown: every real licence course had stopped taking entries on the demo date.
+const sample: Course = { id: 0, role: "coach", level: { en: "CTFA D Licence", zh: "CTFA D級" }, city: { en: "New Taipei", zh: "新北市" }, start: "2027-01-15", end: "2027-01-17", cancelled: false, source: "", seats: 24, deadline: "2026-12-31", fee: 1500, venue: { en: "Sample venue", zh: "示範場地" }, who: { en: "Aged 20 or over, high school graduate", zh: "年滿20歲，高中以上畢業" } };
+const order: CourseState[] = ["open", "closed", "running", "finished", "cancelled"];
+type Row = Course | Cpd;
+const isCpd = (c: Row): c is Cpd => "title" in c;
+const list = [sample, ...courses, ...cpd].sort((a, b) => order.indexOf(courseState(a)) - order.indexOf(courseState(b)) || (b.start ?? "").localeCompare(a.start ?? ""));
+const label: Record<CourseState, string> = zh ? { open: "報名中", closed: "報名截止", running: "進行中", finished: "已結束", cancelled: "已取消" } : { open: "Open", closed: "Entries closed", running: "Under way", finished: "Finished", cancelled: "Cancelled" };
+const d = (x: string) => day(lang, `${x}T12:00:00+08:00`);
+const roleName = (c: Row) => (c.role === "referee" ? (zh ? "裁判" : "Referee") : zh ? "教練" : "Coach");
+const name = (c: Row) => isCpd(c) ? c.title[lang] : (zh ? `${c.level.zh}${c.role === "referee" ? "裁判" : "教練"}講習` : `${c.role === "referee" ? "Referee" : "Coach"}, ${c.level.en}`);
+const cities = [...new Map(list.filter((c) => c.city.en).map((c) => [c.city.en, c.city[lang]])).entries()];
+const coach = zh ? [["D級", "年滿20歲，高中以上畢業。3天課程。", "NT$300 (~US$10)"], ["C級", "持有D級滿一年。", "NT$1,000 (~US$32)"], ["B級", "", "NT$1,000 (~US$32)"], ["A級", "", "NT$1,000 (~US$32)"], ["Pro級", "", "NT$1,000 (~US$32)"]] : [["D Licence", "Aged 20 or over, high school graduate. A three-day course.", "NT$300 (~US$10)"], ["C Licence", "After holding a D Licence for a year.", "NT$1,000 (~US$32)"], ["B Licence", "", "NT$1,000 (~US$32)"], ["A Licence", "", "NT$1,000 (~US$32)"], ["Pro Licence", "", "NT$1,000 (~US$32)"]];
+const ref = zh ? [["D級", "15至17歲的入門級別。", "NT$300 (~US$10)"], ["C級", "年滿18歲，高中以上畢業。", "NT$500 (~US$16)"], ["B級", "持有C級滿兩年，並有執法經驗。", "NT$1,000 (~US$32)"], ["A級", "持有B級滿三年，並有執法經驗。", "NT$1,000 (~US$32)"]] : [["Grade D", "The starting point for ages 15 to 17.", "NT$300 (~US$10)"], ["Grade C", "Aged 18 or over, high school graduate.", "NT$500 (~US$16)"], ["Grade B", "After two years at Grade C, with match experience.", "NT$1,000 (~US$32)"], ["Grade A", "After three years at Grade B, with match experience.", "NT$1,000 (~US$32)"]];
+const ladders = [["coaches", zh ? "教練證照" : "Coach licences", coach], ["referees", zh ? "裁判級別" : "Referee grades", ref]] as const;
+const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find((t) => t.id === k)!.name[lang], docs: documents.filter((x) => x.type === k) }));
+---
+<Page lang={lang} path="learn" title={zh ? "教練與裁判 | CTFA" : "Coaches & Referees | CTFA"} description={zh ? "講習查詢、證照制度與資源下載。" : "Courses, licence pathways and resources."}>
+  <section class="top dark"><div class="wrap"><h1>{zh ? "教練與裁判" : "Coaches & Referees"}</h1></div></section>
+  <section class="body"><div class="wrap">
+    <div class="views" role="group" aria-label={zh ? "檢視" : "View"}>{[["courses", zh ? "講習查詢" : "Courses"], ["pathway", zh ? "證照制度" : "Pathway"], ["resources", zh ? "資源下載" : "Resources"]].map(([k, n], i) => <button data-view={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
+
+    <div data-pane="courses">
+      <div class="tabs kind" role="group" aria-label={zh ? "講習種類" : "Kind of course"}><button data-k="licence" aria-pressed="true">{zh ? "證照講習" : "Licence courses"}</button><button data-k="cpd" aria-pressed="false">{zh ? "增能與回流講習" : "Continuing education"}</button></div>
+      <p class="why" hidden>{zh ? "已持有證照？這些短期研習可累積換證所需時數。" : "Already hold a licence? These short sessions count towards the hours you need to keep it."}</p>
+      <div class="filters">
+        <div class="tabs role"><button data-r="" aria-pressed="true">{zh ? "全部" : "All"}</button><button data-r="coach" aria-pressed="false">{zh ? "教練" : "Coaches"}</button><button data-r="referee" aria-pressed="false">{zh ? "裁判" : "Referees"}</button></div>
+        <label><span class="sr">{zh ? "縣市" : "County"}</span><select class="field city"><option value="">{zh ? "所有縣市" : "All counties"}</option>{cities.map(([en, t]) => <option value={en!}>{t}</option>)}</select></label>
+        <label><span class="sr">{zh ? "狀態" : "Status"}</span><select class="field state"><option value="">{zh ? "所有狀態" : "Any status"}</option>{order.map((k) => <option value={k}>{label[k]}</option>)}</select></label>
+      </div>
+      <p class="count" role="status" data-one={zh ? "個講習" : "course"} data-many={zh ? "個講習" : "courses"}></p>
+      <ul class="courses">{list.map((c) => { const st = courseState(c); return (
+        <li data-k={isCpd(c) ? "cpd" : "licence"} data-r={c.role} data-city={c.city.en} data-state={st} class:list={[st]}>
+          <p class="line"><span class="st">{label[st]}</span><span>{roleName(c)}</span>{c.id === 0 && <span class="sample">{zh ? "示範講習" : "Sample course"}</span>}</p>
+          <h2>{name(c)}</h2>
+          <dl><div><dt>{zh ? "日期" : "Dates"}</dt><dd>{c.start ? (c.start === c.end ? d(c.start) : zh ? `${d(c.start)} 至 ${d(c.end!)}` : `${d(c.start)} to ${d(c.end!)}`) : zh ? "已取消" : "Cancelled"}</dd></div>
+            <div><dt>{zh ? "地點" : "Where"}</dt><dd>{[c.city[lang], c.venue?.[lang]].filter(Boolean).join(zh ? "，" : ", ")}</dd></div>
+            {c.who && <div><dt>{zh ? "資格" : "Who"}</dt><dd>{c.who[lang]}</dd></div>}
+            {isCpd(c) && c.hours && <div><dt>{zh ? "時數" : "Counts for"}</dt><dd>{zh ? `${c.hours}小時` : `${c.hours} ${c.hours === 1 ? "hour" : "hours"}`}</dd></div>}
+            {c.seats && <div><dt>{zh ? "名額" : "Places"}</dt><dd>{c.seats}</dd></div>}
+            {c.fee !== undefined && <div><dt>{zh ? "費用" : "Cost"}</dt><dd>{c.fee ? money(c.fee) : zh ? "免費" : "Free"}</dd></div>}
+            {c.deadline && <div><dt>{zh ? "報名截止" : "Enter by"}</dt><dd>{d(c.deadline)}</dd></div>}</dl>
+          {c.id === 0 ? <button class="btn join">{zh ? "報名" : "Sign up"}</button> : <a class="more" href={c.source}>{zh ? "實施計畫" : "Course notice (Chinese)"}</a>}
+        </li>); })}</ul>
+      <p class="none" hidden>{zh ? "沒有符合條件的講習。請試試其他縣市或狀態。" : "No courses match. Try another county or status."}</p>
+    </div>
+
+    <div data-pane="pathway" hidden>{ladders.map(([id, title, steps]) => (
+      <section class="ladder" id={id}><h2>{title}</h2><ol style={`--n:${steps.length}`}>{steps.map(([n, t, fee], i) => <li style={`--i:${i}`}><div><h3>{n}</h3>{t && <p>{t}</p>}<p class="fee"><span>{zh ? "註冊年費" : "Yearly registration"}</span>{fee}</p></div></li>)}</ol></section>))}
+      <div class="renew"><h2>{zh ? "延長你的裁判證" : "Keeping your referee licence"}</h2><p>{zh ? "四年內累積48小時以上的專業進修，且每年至少6小時。請在到期前3至6個月提出展延申請。" : "Complete at least 48 hours of continuing education over four years, with at least 6 hours each year. Apply to renew three to six months before your licence runs out."}</p><a class="btn blue" href={href(lang, "learn/?kind=cpd")}>{zh ? "查詢增能講習" : "Find a session"}</a></div>
+      <section class="intl" id="international"><h2>{zh ? "國際裁判" : "International referees"}</h2><p>{zh ? "2026年，台灣有15位裁判列入國際足總名單，可執法國際賽事。" : "Fifteen referees from Taiwan are on FIFA's 2026 list, which lets them take charge of international matches."}</p>
+        <dl>{referees.groups.map((g) => <div><dt>{g.name[lang]}</dt><dd>{g.people.map((p) => <span>{p[lang]}</span>)}</dd></div>)}</dl><a class="more" href={referees.source}>{zh ? "查看名單公告" : "See the official list"}</a></section>
+      <p class="hint">{zh ? "資格整理自足協2026年講習公告，年費取自註冊系統。B級以上教練的報名資格請洽足協教練組。" : "Entry rules come from CTFA's 2026 course notices, and fees from its registration system. For coaching licences from B upwards, ask CTFA's coaching team about entry rules."}</p>
+    </div>
+
+    <div data-pane="resources" hidden><div class="res">{groups.map((g) => <section><h2>{g.name}</h2><ul>{g.docs.map((x) => <li><a href={x.source}><b>{x.title[lang]}</b>{x.date && <time datetime={x.date}>{date(lang, x.date)}</time>}</a></li>)}</ul></section>)}</div><p class="hint">{zh ? "文件連結至足協現有網站。" : "Documents open on CTFA's current site and are in Chinese."}</p></div>
+  </div></section>
+
+  <dialog aria-labelledby="dlg"><form novalidate>
+    <div class="dh"><p><span class="sample">{zh ? "示範報名，不會儲存或傳送資料" : "Sample sign-up. Nothing is saved or sent"}</span></p><button type="button" class="x" aria-label={zh ? "關閉" : "Close"}>×</button></div>
+    <h2 id="dlg">{name(sample)}</h2><p class="dsub">{sample.city[lang]}{zh ? "，" : ", "}{d(sample.start!)}</p>
+    <ol class="prog"><li class="on">{zh ? "你的資料" : "Your details"}</li><li>{zh ? "資格確認" : "Eligibility"}</li><li>{zh ? "確認送出" : "Review"}</li></ol>
+    <fieldset data-s="0"><label>{zh ? "姓名" : "Full name"}<input name="n" required autocomplete="off" /></label><label>{zh ? "電子郵件" : "Email address"}<input name="e" type="email" required autocomplete="off" /></label></fieldset>
+    <fieldset data-s="1" hidden><label class="ck"><input type="checkbox" name="a" required />{zh ? "我已年滿20歲，並具高中以上學歷" : "I am 20 or over and have finished high school"}</label><label class="ck"><input type="checkbox" name="b" required />{zh ? "我會在報名截止前備妥所需證明文件" : "I will have the required certificates ready before entries close"}</label></fieldset>
+    <fieldset data-s="2" hidden><dl><div><dt>{zh ? "姓名" : "Name"}</dt><dd data-v="n"></dd></div><div><dt>{zh ? "電子郵件" : "Email"}</dt><dd data-v="e"></dd></div><div><dt>{zh ? "費用" : "Cost"}</dt><dd>{money(sample.fee!)}</dd></div></dl><p>{zh ? "正式網站會在這裡銜接註冊系統與繳費。" : "On the finished site, registration and payment would connect here."}</p></fieldset>
+    <fieldset data-s="3" hidden><h3>{zh ? "報名完成（示範）" : "You're signed up (sample)"}</h3><p>{zh ? "正式網站會寄送確認信，並在錄取名單公布時通知你。" : "The finished site would email a confirmation and let you know when places are confirmed."}</p></fieldset>
+    <p class="err" role="alert" data-m={zh ? "請完成上方欄位，並確認電子郵件格式正確。" : "Fill in everything above, and check the email address is complete."}></p>
+    <div class="df"><button type="button" class="btn ghost prev" hidden>{zh ? "上一步" : "Back"}</button><button class="btn next" data-n={zh ? "下一步" : "Continue"} data-c={zh ? "確認報名" : "Confirm"} data-z={zh ? "完成" : "Done"}>{zh ? "下一步" : "Continue"}</button></div>
+  </form></dialog>
+</Page>
+<script>
+  import { views } from "../lib/views";
+  let kind = new URL(location.href).searchParams.get("kind") === "cpd" ? "cpd" : "licence";
+  const show = views("courses", () => (kind === "cpd" ? "kind=cpd" : ""));
+  const $$ = <T extends HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)], q = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  let role = ""; const city = q<HTMLSelectElement>(".city"), st = q<HTMLSelectElement>(".state"), count = q(".count");
+  const apply = () => { let n = 0; $$(".courses > li").forEach((l) => { const ok = l.dataset.k === kind && (!role || l.dataset.r === role) && (!city.value || l.dataset.city === city.value) && (!st.value || l.dataset.state === st.value); l.hidden = !ok; if (ok) n++; }); $$(".kind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k === kind))); q(".why").hidden = kind !== "cpd"; $$(".role button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.r === role))); q(".none").hidden = n > 0; count.textContent = `${n} ${n === 1 ? count.dataset.one : count.dataset.many}`; };
+  $$(".kind button").forEach((b) => b.addEventListener("click", () => { kind = b.dataset.k!; city.value = st.value = role = ""; show("courses"); apply(); }));
+  $$(".role button").forEach((b) => b.addEventListener("click", () => { role = b.dataset.r!; apply(); })); city.addEventListener("change", apply); st.addEventListener("change", apply); apply();
+
+  const dlg = q<HTMLDialogElement>("dialog"), form = q<HTMLFormElement>("dialog form"), sets = $$<HTMLFieldSetElement>("dialog fieldset"), err = q(".err"), prev = q(".prev"), next = q(".next"); let step = 0;
+  const go = (n: number) => { step = n; sets.forEach((f, i) => { f.hidden = i !== n; }); $$(".prog li").forEach((l, i) => { l.classList.toggle("on", i <= n); }); prev.hidden = n === 0 || n === 3; next.textContent = n === 3 ? next.dataset.z! : n === 2 ? next.dataset.c! : next.dataset.n!; err.textContent = ""; if (n === 2) $$("[data-v]").forEach((d) => { d.textContent = form.querySelector<HTMLInputElement>(`[name="${d.dataset.v}"]`)!.value; }); };
+  q(".join").addEventListener("click", () => { form.reset(); go(0); dlg.showModal(); });
+  q(".x").addEventListener("click", () => dlg.close()); prev.addEventListener("click", () => go(step - 1));
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  form.addEventListener("submit", (e) => { e.preventDefault(); if (step === 3) { form.reset(); dlg.close(); return; } const bad = [...sets[step]!.querySelectorAll("input")].find((i) => !i.checkValidity()); if (bad) { err.textContent = err.dataset.m!; bad.focus(); return; } go(step + 1); });
+</script>
+<style>
+  .top { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 7vw, 96px); } h1 { font-size: var(--h1); } .body { padding-bottom: var(--section); }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-block: 28px 12px; } .role { margin-right: 12px; } .count { color: var(--muted); margin-bottom: 14px; }
+  .courses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; } .courses li { display: flex; flex-direction: column; padding: 24px; border-radius: var(--radius); background: var(--white); } .courses h2 { font-size: 1.375rem; font-stretch: 104%; line-height: 1.25; margin-block: 12px 14px; }
+  .line { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: .9375rem; line-height: 1.4; } .st { padding: 4px 12px; border-radius: var(--pill); background: var(--line); font-weight: 700; font-size: .875rem; } .open .st { background: var(--beak); } .running .st { background: var(--blue); color: var(--white); } .closed .st { background: var(--ink); color: var(--white); } .open { box-shadow: 0 0 0 2px var(--beak); } .cancelled h2 { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--muted); }
+  dl div { display: grid; grid-template-columns: 5.4em 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); line-height: 1.45; font-size: .9688rem; } dt { color: var(--muted); } dd { font-weight: 650; } .courses dl { flex: 1; margin-bottom: 18px; } .courses .more { align-self: flex-start; } .none { padding: 36px; border-radius: var(--radius); background: var(--white); }
+  .kind { margin-top: 28px; } .why { margin-top: 14px; max-width: 46em; } .kind ~ .filters { margin-top: 18px; }
+  .renew .btn { margin-top: 20px; } .intl { margin-top: 64px; scroll-margin-top: 110px; } .intl > p { margin-block: 10px 22px; max-width: 46em; } .intl dl { margin-bottom: 18px; padding: 6px clamp(20px, 3vw, 36px); border-radius: var(--radius); background: var(--white); } .intl dl div { grid-template-columns: 15em 1fr; padding: 16px 0; font-size: 1rem; } .intl dl div:first-child { border: 0; } .intl dd { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+  .ladder { padding-top: 48px; scroll-margin-top: 40px; } .ladder ol { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 12px; align-items: end; margin-top: 24px; } .ladder li { padding: 22px; border-radius: var(--radius); min-height: calc(190px + var(--i) * 34px); background: var(--blue); color: var(--white); } #referees li { background: var(--ink); } .ladder h3 { font-size: 1.625rem; font-weight: 850; font-stretch: 112%; line-height: 1.15; } .ladder p { margin-top: 10px; line-height: 1.5; } .fee { font-weight: 700; } .fee span { display: block; font-weight: 400; font-size: .875rem; color: #d5e6fb; }
+  .renew { margin-top: 56px; padding: clamp(24px, 3.5vw, 44px); border-radius: var(--radius); background: var(--sky); } .renew h2 { font-size: 1.75rem; margin-bottom: 10px; } .renew p { max-width: 44em; } .hint { margin-top: 20px; color: var(--muted); max-width: 52em; }
+  .res { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; align-items: start; } .res h2 { font-size: 1.5rem; margin-bottom: 14px; } .res ul { border-radius: var(--radius); overflow: hidden; background: var(--white); } .res li + li { border-top: 1px solid var(--line); } .res a { display: grid; gap: 2px; padding: 16px 20px; line-height: 1.45; } .res a:hover { background: #e3effd; } .res time { font-size: .875rem; color: var(--muted); }
+  dialog { width: min(560px, calc(100vw - 28px)); max-height: calc(100dvh - 28px); border: 0; border-radius: 20px; padding: clamp(22px, 4vw, 36px); color: var(--ink); } dialog::backdrop { background: #06162ecc; } .dh { display: flex; justify-content: space-between; align-items: center; gap: 12px; } .x { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--paper); font-size: 1.5rem; line-height: 1; } dialog h2 { font-size: 1.75rem; margin-top: 14px; } .dsub { color: var(--muted); margin-top: 4px; }
+  .prog { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-block: 22px; } .prog li { padding-top: 8px; border-top: 4px solid var(--line); font-size: .9375rem; font-weight: 650; color: var(--muted); } .prog .on { border-color: var(--beak); color: var(--ink); } fieldset { border: 0; margin: 0; padding: 0; min-height: 190px; } fieldset label { display: block; font-weight: 650; margin-bottom: 16px; } fieldset input:not([type="checkbox"]) { display: block; width: 100%; min-height: 50px; margin-top: 6px; padding: 10px 16px; border: 1.5px solid var(--muted); border-radius: 10px; } .ck { display: flex !important; gap: 12px; align-items: start; line-height: 1.5; } .ck input { width: 22px; height: 22px; flex: none; margin-top: 2px; accent-color: var(--blue); } fieldset p { margin-top: 14px; } fieldset h3 { font-size: 1.5rem; } .err { min-height: 1.7em; color: #b3260c; font-weight: 650; } .df { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; } .df .ghost:hover { background: var(--ink); color: var(--white); } .df .next:hover { background: var(--ink); color: var(--white); }
+  @media (max-width: 1000px) { .courses, .res { grid-template-columns: 1fr 1fr; } .ladder ol { grid-template-columns: minmax(0, 1fr); } .ladder li { min-height: 0; } }
+  @media (max-width: 660px) { .courses, .res { grid-template-columns: minmax(0, 1fr); } .role { margin: 0; } .intl dl div { grid-template-columns: minmax(0, 1fr); gap: 4px; } .filters label { flex: 1; } .filters select { width: 100%; } }
+</style>

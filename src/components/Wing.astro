@@ -1,0 +1,15 @@
+---
+/** A photo seen through slanted feathers, filling the right side of a dark hero. */
+import { asset } from "../lib/i18n";
+interface Props { photo: string; alt: string; /** Slide the photo left (negative) or right to frame the subject. Spare width is 160. */ shift?: number }
+const { photo, alt, shift = -80 } = Astro.props;
+---
+<svg class="wing" viewBox="0 0 900 620" preserveAspectRatio="xMaxYMid slice" role="img" aria-label={alt}>
+  <clipPath id="feathers"><path d="M370 0H900V620H215z" /><path d="M262 60h84L206 620h-84z" /><path d="M172 160h54L111 620H57z" /><path d="M96 285h30L42 620H12z" /></clipPath>
+  <g clip-path="url(#feathers)"><image href={asset(photo)} x={shift} y="-20" width="1060" height="680" preserveAspectRatio="xMidYMid slice" /></g>
+</svg>
+<style>
+  .wing { position: absolute; right: 0; top: 0; height: 100%; width: min(64%, 1060px); }
+  @media (prefers-reduced-motion: no-preference) { .wing { animation: glide .8s cubic-bezier(.2,.8,.2,1); } @keyframes glide { from { transform: translateX(7%); } } }
+  @media (max-width: 860px) { .wing { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 900 / 600; } }
+</style>

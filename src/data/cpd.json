@@ -1,0 +1,401 @@
+[
+  {
+    "id": 8571,
+    "role": "referee",
+    "title": {
+      "en": "Match management and the 2026/27 law changes",
+      "zh": "球賽管理與2026-27新修訂足球規則"
+    },
+    "city": {
+      "en": "Taichung",
+      "zh": "臺中市"
+    },
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/judge/2020-01-10-02-13-27/8571-202612031020.html",
+    "status": "real",
+    "seats": 50,
+    "deadline": "2026-12-11",
+    "fee": 600,
+    "venue": {
+      "en": "DiveCube, meeting room",
+      "zh": "台中潛立方（室內會議室）"
+    },
+    "who": {
+      "en": "Anyone with a CTFA referee licence",
+      "zh": "持有足協各級裁判證者"
+    }
+  },
+  {
+    "id": 8456,
+    "role": "coach",
+    "title": {
+      "en": "Coaching young children",
+      "zh": "少年及幼兒足球教練增能"
+    },
+    "city": {
+      "en": "Hsinchu City",
+      "zh": "新竹市"
+    },
+    "start": "2026-09-17",
+    "end": "2026-09-18",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8456-20260908-0955.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-09-10",
+    "venue": {
+      "en": "Minfu Elementary School",
+      "zh": "民富國小"
+    },
+    "hours": 16
+  },
+  {
+    "id": 8359,
+    "role": "coach",
+    "title": {
+      "en": "Coach refresher",
+      "zh": "足球教練回流講習"
+    },
+    "city": {
+      "en": "Hualien",
+      "zh": "花蓮縣"
+    },
+    "start": "2026-08-22",
+    "end": "2026-08-23",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8359-1150716-02.html",
+    "status": "real",
+    "seats": 40,
+    "deadline": "2026-07-24",
+    "fee": 1500,
+    "venue": {
+      "en": "Meilun Junior High School",
+      "zh": "美崙國中"
+    },
+    "hours": 16,
+    "who": {
+      "en": "Anyone with a CTFA coach or referee licence",
+      "zh": "持有足協教練或裁判證照者"
+    }
+  },
+  {
+    "id": 8358,
+    "role": "referee",
+    "title": {
+      "en": "Referee refresher",
+      "zh": "足球裁判回流講習"
+    },
+    "city": {
+      "en": "Hualien",
+      "zh": "花蓮縣"
+    },
+    "start": "2026-08-22",
+    "end": "2026-08-23",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/judge/2020-01-10-02-13-27/8358-1150716-01.html",
+    "status": "real",
+    "seats": 40,
+    "deadline": "2026-07-24",
+    "fee": 1500,
+    "venue": {
+      "en": "Meilun Junior High School",
+      "zh": "美崙國中"
+    },
+    "hours": 16,
+    "who": {
+      "en": "Anyone with a CTFA coach or referee licence",
+      "zh": "持有足協教練或裁判證照者"
+    }
+  },
+  {
+    "id": 8360,
+    "role": "coach",
+    "title": {
+      "en": "Teacher and coach refresher",
+      "zh": "教師、教練進修增能研習"
+    },
+    "city": {
+      "en": "New Taipei",
+      "zh": "新北市"
+    },
+    "start": "2026-07-24",
+    "end": "2026-07-31",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8360-1150707-02.html",
+    "status": "real",
+    "deadline": "2026-07-15",
+    "fee": 0,
+    "venue": {
+      "en": "New Taipei Senior High School",
+      "zh": "新北高中"
+    },
+    "hours": 12
+  },
+  {
+    "id": 8344,
+    "role": "referee",
+    "title": {
+      "en": "Teacher and referee refresher",
+      "zh": "教師、裁判進修增能研習"
+    },
+    "city": {
+      "en": "New Taipei",
+      "zh": "新北市"
+    },
+    "start": "2026-07-24",
+    "end": "2026-07-31",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/judge/2020-01-10-02-13-27/8344-1150707-01.html",
+    "status": "real",
+    "deadline": "2026-07-15",
+    "fee": 0,
+    "venue": {
+      "en": "New Taipei Senior High School",
+      "zh": "新北高中"
+    },
+    "hours": 12
+  },
+  {
+    "id": 8320,
+    "role": "coach",
+    "title": {
+      "en": "Football and physical conditioning",
+      "zh": "足球與專項體能"
+    },
+    "city": {
+      "en": "Kaohsiung",
+      "zh": "高雄市"
+    },
+    "start": "2026-07-17",
+    "end": "2026-07-18",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8320-2026-06-17-06-12-18.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-06-25",
+    "fee": 0,
+    "venue": {
+      "en": "Fengshan Sports Park",
+      "zh": "鳳山運動園區"
+    },
+    "who": {
+      "en": "Aged 18 or over, high school graduate",
+      "zh": "年滿18歲，高中以上畢業"
+    }
+  },
+  {
+    "id": 8286,
+    "role": "coach",
+    "title": {
+      "en": "Coach refresher",
+      "zh": "足球教練回流講習"
+    },
+    "city": {
+      "en": "Tainan",
+      "zh": "臺南市"
+    },
+    "start": "2026-06-27",
+    "end": "2026-06-28",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8286-20260528-1125.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-06-15",
+    "fee": 0,
+    "venue": {
+      "en": "Daqiao Elementary School",
+      "zh": "大橋國小"
+    }
+  },
+  {
+    "id": 8251,
+    "role": "coach",
+    "title": {
+      "en": "Sports science and FIFA training methods",
+      "zh": "足球運動科學應用與FIFA實務訓練"
+    },
+    "city": {
+      "en": "Taoyuan",
+      "zh": "桃園市"
+    },
+    "start": "2026-06-14",
+    "end": "2026-06-14",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8251-20260504-taoyuan-city-coach-refreshment-course-20260614.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-06-01",
+    "fee": 0,
+    "venue": {
+      "en": "Qingpu Football Stadium",
+      "zh": "青埔足球場"
+    },
+    "hours": 8
+  },
+  {
+    "id": 8250,
+    "role": "coach",
+    "title": {
+      "en": "Preventing and treating sports injuries",
+      "zh": "運動傷害防護與徒手操作"
+    },
+    "city": {
+      "en": "Taoyuan",
+      "zh": "桃園市"
+    },
+    "start": "2026-06-13",
+    "end": "2026-06-13",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8250-20260504-taoyuan-city-coach-refreshment-course-20260613.html",
+    "status": "real",
+    "seats": 24,
+    "deadline": "2026-06-01",
+    "fee": 0,
+    "venue": {
+      "en": "Qingpu Football Stadium",
+      "zh": "青埔足球場"
+    },
+    "hours": 8
+  },
+  {
+    "id": 8252,
+    "role": "coach",
+    "title": {
+      "en": "Football fitness training",
+      "zh": "足球體能訓練"
+    },
+    "city": {
+      "en": "Taoyuan",
+      "zh": "桃園市"
+    },
+    "start": "2026-06-06",
+    "end": "2026-06-06",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8252-20260504-taoyuan-city-coach-refreshment-course-20260606.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-06-01",
+    "fee": 0,
+    "venue": {
+      "en": "Kuaiji Elementary School",
+      "zh": "會稽國小"
+    },
+    "hours": 8
+  },
+  {
+    "id": 8147,
+    "role": "referee",
+    "title": {
+      "en": "Referee refresher",
+      "zh": "裁判回流進修課程"
+    },
+    "city": {
+      "en": "Chiayi City",
+      "zh": "嘉義市"
+    },
+    "start": "2026-05-15",
+    "end": "2026-05-16",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/judge/2020-01-10-02-13-27/8147-202603021444.html",
+    "status": "real",
+    "seats": 40,
+    "deadline": "2026-04-30",
+    "who": {
+      "en": "Anyone with a CTFA referee licence",
+      "zh": "持有足協各級裁判證者"
+    }
+  },
+  {
+    "id": 8227,
+    "role": "coach",
+    "title": {
+      "en": "Coach and teacher refresher",
+      "zh": "足球教練（教師）回流增能"
+    },
+    "city": {
+      "en": "Keelung",
+      "zh": "基隆市"
+    },
+    "start": "2026-05-01",
+    "end": "2026-05-02",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8227-202604211230-keelung-refreshment.html",
+    "status": "real",
+    "seats": 30,
+    "fee": 500,
+    "venue": {
+      "en": "National Taiwan Ocean University",
+      "zh": "國立臺灣海洋大學"
+    }
+  },
+  {
+    "id": 8151,
+    "role": "referee",
+    "title": {
+      "en": "Referee refresher",
+      "zh": "裁判回流進修課程"
+    },
+    "city": {
+      "en": "Tainan",
+      "zh": "臺南市"
+    },
+    "start": "2026-04-25",
+    "end": "2026-04-26",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/judge/2020-01-10-02-13-27/8151-202603030923.html",
+    "status": "real",
+    "seats": 30,
+    "deadline": "2026-04-08",
+    "who": {
+      "en": "Anyone with a CTFA referee licence",
+      "zh": "持有足協各級裁判證者"
+    }
+  },
+  {
+    "id": 8173,
+    "role": "coach",
+    "title": {
+      "en": "Coach refresher",
+      "zh": "足球教練回流教育"
+    },
+    "city": {
+      "en": "Hsinchu County",
+      "zh": "新竹縣"
+    },
+    "start": "2026-03-28",
+    "end": "2026-03-29",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8173-20260317-2315.html",
+    "status": "real",
+    "seats": 20,
+    "deadline": "2026-03-25",
+    "fee": 1600,
+    "venue": {
+      "en": "Hsinchu County Second Stadium",
+      "zh": "新竹縣第二體育場"
+    },
+    "hours": 16
+  },
+  {
+    "id": 8059,
+    "role": "coach",
+    "title": {
+      "en": "Sports medicine: news from the AFC conference",
+      "zh": "亞足聯運動醫療年會回國分享會"
+    },
+    "city": {
+      "en": "Online",
+      "zh": "線上"
+    },
+    "start": "2025-11-07",
+    "end": "2025-11-07",
+    "cancelled": false,
+    "source": "https://www.ctfa.com.tw/coach/old-workshop/8059-2025-11-05-02-16-38.html",
+    "status": "real",
+    "deadline": "2025-11-06",
+    "fee": 300,
+    "hours": 1
+  }
+]

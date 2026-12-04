@@ -1,0 +1,7 @@
+---
+import Article from "../../components/Article.astro";
+import { news } from "../../lib/data";
+export const getStaticPaths = () => news.map((n) => ({ params: { id: String(n.id) }, props: { n } }));
+const { n } = Astro.props;
+---
+<Article lang="zh" n={n} />

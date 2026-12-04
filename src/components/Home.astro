@@ -1,0 +1,17 @@
+---
+import Page from "../layouts/Page.astro";
+import Hero from "./Hero.astro";
+import MatchStrip from "./MatchStrip.astro";
+import NewsGrid from "./NewsGrid.astro";
+import LiveSample from "./LiveSample.astro";
+import Leagues from "./Leagues.astro";
+import Squad from "./Squad.astro";
+import Play from "./Play.astro";
+import type { Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+---
+<Page lang={lang} title={zh ? "中華民國足球協會 概念設計" : "Chinese Taipei Football Association, concept design"} description={zh ? "國家代表隊、聯賽即時比分、新聞與足球參與。" : "National teams, live league scores, news and ways to play."}>
+  <Hero lang={lang} /><MatchStrip lang={lang} /><NewsGrid lang={lang} /><LiveSample lang={lang} /><Leagues lang={lang} /><Squad lang={lang} /><Play lang={lang} />
+</Page>

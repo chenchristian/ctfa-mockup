@@ -1,0 +1,30 @@
+---
+import Crest from "./Crest.astro";
+import { club, clubSide, competitions, standings, type Lang } from "../lib/data";
+import { played, result } from "../lib/form";
+import FormDots from "./FormDots.astro";
+interface Props { lang: Lang; comp: string; mark?: string[]; form?: boolean }
+const { lang, comp, mark = [], form = false } = Astro.props;
+const zh = lang === "zh";
+const c = competitions.find((x) => x.id === comp)!;
+const cols = zh ? [["賽", "已賽"], ["勝", "勝"], ["和", "和"], ["負", "負"], ["+/−", "得失球差"], ["分", "積分"]] : [["P", "Played"], ["W", "Won"], ["D", "Drawn"], ["L", "Lost"], ["GD", "Goal difference"], ["Pts", "Points"]];
+---
+<div class="box"><table>
+  <caption class="sr">{c.name[lang]} {c.season}</caption>
+  <thead><tr><th scope="col"><span class="sr">{zh ? "名次" : "Position"}</span></th><th scope="col" class="team">{zh ? "球隊" : "Team"}</th>{cols.map(([s, f], k) => <th scope="col" class:list={{ hide: k > 0 && k < 4 }}><abbr title={f}>{s}</abbr></th>)}{form && <th scope="col" class="wide">{zh ? "近五場" : "Last five"}</th>}</tr></thead>
+  <tbody>{standings.filter((s) => s.competition === comp).map((s) => (
+    <tr class:list={{ mark: mark.includes(s.club) }}><td class="num pos">{s.position}</td><th scope="row" class="team"><span><Crest side={clubSide(s.club)} size={30} />{club(s.club).name[lang]}</span></th>
+      {[s.played, s.won, s.drawn, s.lost, s.gd > 0 ? `+${s.gd}` : String(s.gd).replace("-", "−"), s.points].map((v, k) => <td class:list={["num", { hide: k > 0 && k < 4, pts: k === 5 }]}>{v}</td>)}
+      {form && <td class="wide"><FormDots lang={lang} results={played(s.club, "2100-01-01").slice(0, 5).reverse().map((f) => result(f, s.club))} /></td>}</tr>))}</tbody>
+</table></div>
+<style>
+  .box { background: var(--white); border-radius: var(--radius); padding: clamp(14px, 2vw, 28px); }
+  table { width: 100%; border-collapse: collapse; line-height: 1.3; }
+  th, td { padding: 11px 6px; text-align: center; border-bottom: 1px solid var(--line); }
+  tbody tr:last-child > * { border: 0; }
+  thead th { color: var(--muted); font-weight: 650; font-size: .875rem; } abbr { text-decoration: none; }
+  .team { text-align: left; font-weight: 700; } .team span { display: flex; align-items: center; gap: 12px; } .pos { width: 34px; font-weight: 700; color: var(--muted); }
+  .pts { font-weight: 850; font-size: 1.125rem; } .mark > * { background: #e3effd; } .wide { width: 172px; }
+  @media (max-width: 760px) { .wide { display: none; } }
+  @media (max-width: 560px) { .hide { display: none; } }
+</style>

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "nanzih",
+    "name": {
+      "en": "Nanzih Football Stadium",
+      "zh": "楠梓足球場"
+    }
+  },
+  {
+    "id": "fu-jen",
+    "name": {
+      "en": "Fu Jen University Football Field",
+      "zh": "輔仁大學足球場"
+    }
+  },
+  {
+    "id": "xitun",
+    "name": {
+      "en": "Taichung Xitun Football Field",
+      "zh": "台中西屯足球場"
+    }
+  },
+  {
+    "id": "tainan",
+    "name": {
+      "en": "Tainan Municipal Football Field",
+      "zh": "台南市立足球場"
+    }
+  },
+  {
+    "id": "taipei",
+    "name": {
+      "en": "Taipei Municipal Stadium",
+      "zh": "臺北田徑場"
+    }
+  },
+  {
+    "id": "taiyuan",
+    "name": {
+      "en": "Taichung Taiyuan Football Field",
+      "zh": "太原足球場"
+    }
+  },
+  {
+    "id": "xizhi",
+    "name": {
+      "en": "Xizhi Sports Field",
+      "zh": "汐止綜合運動場"
+    }
+  },
+  {
+    "id": "ntsu",
+    "name": {
+      "en": "National Taiwan Sport University Stadium",
+      "zh": "國體大田徑場"
+    }
+  },
+  {
+    "id": "hsinchu-2",
+    "name": {
+      "en": "Hsinchu County Second Stadium",
+      "zh": "新竹縣第二運動場"
+    }
+  },
+  {
+    "id": "nantun",
+    "name": {
+      "en": "Nantun Artificial Turf Pitch",
+      "zh": "南屯人工草皮練習場"
+    }
+  },
+  {
+    "id": "chiayi",
+    "name": {
+      "en": "Chiayi County Stadium",
+      "zh": "嘉義縣立田徑場"
+    }
+  },
+  {
+    "id": "banqiao",
+    "name": {
+      "en": "Banqiao First Stadium",
+      "zh": "板橋第一運動場"
+    }
+  },
+  {
+    "id": "hualien",
+    "name": {
+      "en": "Hualien Stadium",
+      "zh": "花蓮田徑場"
+    }
+  },
+  {
+    "id": "ming-chuan",
+    "name": {
+      "en": "Ming Chuan University Football Field",
+      "zh": "銘傳大學人工草皮足球場"
+    }
+  }
+]

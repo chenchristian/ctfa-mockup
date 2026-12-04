@@ -1,0 +1,461 @@
+[
+  {
+    "id": "women-u20",
+    "group": "women-youth",
+    "name": {
+      "en": "Women's U20",
+      "zh": "女子U20"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-03-30",
+        "title": {
+          "en": "Squad named for the 2026 AFC U20 Women's Asian Cup",
+          "zh": "2026 AFC U20女子亞洲盃決賽圈 出賽名單公布"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-20/8194-2026-afc-u20-afc-u20-women-s-asian-cup-thailand-2026.html"
+      },
+      {
+        "date": "2026-03-22",
+        "title": {
+          "en": "Training camp, 24 to 29 March",
+          "zh": "3/24至3/29集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-20/8186-115-wu20-3-24-3-29.html"
+      },
+      {
+        "date": "2026-03-17",
+        "title": {
+          "en": "Training camp, 17 to 21 March",
+          "zh": "3/17至3/21集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-20/8172-115-wu20-3-17-3-21.html"
+      }
+    ],
+    "results": []
+  },
+  {
+    "id": "women-u17",
+    "group": "women-youth",
+    "name": {
+      "en": "Women's U17",
+      "zh": "女子U17"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-10-11",
+        "title": {
+          "en": "U17 women beat hosts Laos 6–0 and finish with 18 goals in two wins",
+          "zh": "中華U17女足火力全開！6:0完封地主寮國 兩戰狂轟18球全勝收官"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-17/8513-20261011.html"
+      },
+      {
+        "date": "2026-10-05",
+        "title": {
+          "en": "12–0 win over Cambodia to open Asian Cup qualifying",
+          "zh": "亞洲盃資格賽12:0完封柬埔寨"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-17/8499-20261005.html"
+      },
+      {
+        "date": "2026-07-29",
+        "title": {
+          "en": "Training camp, 2 to 7 August",
+          "zh": "8/2至8/7集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu-17/8383-0802-0807.html"
+      }
+    ],
+    "results": [
+      {
+        "month": "2026-10",
+        "competition": {
+          "en": "AFC U17 Women's Asian Cup qualifying",
+          "zh": "亞足聯U17女子亞洲盃資格賽"
+        },
+        "opponent": {
+          "en": "Laos",
+          "zh": "寮國"
+        },
+        "score": [
+          6,
+          0
+        ]
+      },
+      {
+        "month": "2026-10",
+        "competition": {
+          "en": "AFC U17 Women's Asian Cup qualifying",
+          "zh": "亞足聯U17女子亞洲盃資格賽"
+        },
+        "opponent": {
+          "en": "Cambodia",
+          "zh": "柬埔寨"
+        },
+        "score": [
+          12,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women-u15",
+    "group": "women-youth",
+    "name": {
+      "en": "Women's U15",
+      "zh": "女子U15"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-11-26",
+        "title": {
+          "en": "November and December training camp and matches",
+          "zh": "11月至12月集訓暨參賽"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu15/8562-115-wu15-11-12.html"
+      },
+      {
+        "date": "2026-09-16",
+        "title": {
+          "en": "U15 women's team looking for talented players",
+          "zh": "U15女子代表隊徵選優秀女子足球選手"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu15/8477-u15.html"
+      },
+      {
+        "date": "2026-09-29",
+        "title": {
+          "en": "Training camp, 2 to 5 October",
+          "zh": "10/2至10/5集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/wu15/8493-10021005.html"
+      }
+    ],
+    "results": []
+  },
+  {
+    "id": "men-u23",
+    "group": "men-youth",
+    "name": {
+      "en": "Men's U23",
+      "zh": "男子U23"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2025-10-01",
+        "title": {
+          "en": "Selection plan for the 2026 Asian Games men's team",
+          "zh": "2026年名古屋亞運男子足球代表隊遴選辦法"
+        },
+        "source": "https://www.ctfa.com.tw/representative/men-u-23/8007-114-u23.html"
+      },
+      {
+        "date": "2025-05-22",
+        "title": {
+          "en": "Draw for 2026 AFC U23 Asian Cup qualifying",
+          "zh": "2026 AFC U23亞洲盃資格賽抽籤儀式"
+        },
+        "source": "https://www.ctfa.com.tw/representative/men-u-23/7665-2026-afc-u23-afc-u23-asian-cup-saudi-arabia-2026-qualifiers-draw.html"
+      }
+    ],
+    "results": []
+  },
+  {
+    "id": "men-u20",
+    "group": "men-youth",
+    "name": {
+      "en": "Men's U20",
+      "zh": "男子U20"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-09-07",
+        "title": {
+          "en": "U20s return home unbeaten and promoted to the next Asian Cup qualifiers",
+          "zh": "U20男足三戰全勝凱旋返臺 成功升上下一屆U20亞洲盃資格賽"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-20/8454-u20-u20.html"
+      },
+      {
+        "date": "2026-09-06",
+        "title": {
+          "en": "Three wins from three as Singapore are shut out",
+          "zh": "中華隊完封新加坡豪取三連勝"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-20/8452-u20.html"
+      },
+      {
+        "date": "2026-09-03",
+        "title": {
+          "en": "Late winner beats hosts Bhutan 2–1",
+          "zh": "中華隊2比1力克地主不丹喜迎二連勝"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-20/8451-20-2-1.html"
+      }
+    ],
+    "results": [
+      {
+        "month": "2026-09",
+        "competition": {
+          "en": "AFC U20 Asian Cup qualifying, development phase",
+          "zh": "亞足聯U20亞洲盃資格賽發展組"
+        },
+        "opponent": {
+          "en": "Singapore",
+          "zh": "新加坡"
+        },
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "month": "2026-09",
+        "competition": {
+          "en": "AFC U20 Asian Cup qualifying, development phase",
+          "zh": "亞足聯U20亞洲盃資格賽發展組"
+        },
+        "opponent": {
+          "en": "Bhutan",
+          "zh": "不丹"
+        },
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "month": "2026-08",
+        "competition": {
+          "en": "AFC U20 Asian Cup qualifying, development phase",
+          "zh": "亞足聯U20亞洲盃資格賽發展組"
+        },
+        "opponent": {
+          "en": "Macau",
+          "zh": "澳門"
+        },
+        "score": [
+          5,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "men-u17",
+    "group": "men-youth",
+    "name": {
+      "en": "Men's U17",
+      "zh": "男子U17"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-10-13",
+        "title": {
+          "en": "Training camp, 19 to 23 October",
+          "zh": "10/19至10/23集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-17/8506-20261013-1147.html"
+      },
+      {
+        "date": "2026-09-07",
+        "title": {
+          "en": "Training camp, 7 to 12 September",
+          "zh": "9/7至9/12集訓"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-17/8473-20260901-1400.html"
+      },
+      {
+        "date": "2025-08-07",
+        "title": {
+          "en": "Drawn in Group D for 2026 AFC U17 Asian Cup qualifying",
+          "zh": "2026 AFC U17亞洲盃資格賽抽籤結果 中華男足落位D組"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-17/7861-d-2026-afc-u17-afc-u17-asian-cup-saudi-arabia-2026.html"
+      }
+    ],
+    "results": []
+  },
+  {
+    "id": "men-u15",
+    "group": "men-youth",
+    "name": {
+      "en": "Men's U15",
+      "zh": "男子U15"
+    },
+    "coach": {
+      "en": "Makoto Kametani",
+      "zh": "龜谷誠"
+    },
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-08-19",
+        "title": {
+          "en": "More than 400 sign up for nationwide U15 trials",
+          "zh": "U15國家代表隊選拔逾400人報名 全台分區展開潛力新秀測試"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-15/8420-u15-400.html"
+      },
+      {
+        "date": "2026-08-14",
+        "title": {
+          "en": "Makoto Kametani takes charge of the U15s ahead of the first U15 World Cup",
+          "zh": "龜谷誠接掌U15男足 銜接FIFA TDS深化青年人才培育 拼首屆世界盃"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-15/8412-u15-fifa-tds.html"
+      },
+      {
+        "date": "2026-07-16",
+        "title": {
+          "en": "FIFA to stage its first U15 World Cup, and CTFA plans to send a team",
+          "zh": "FIFA首辦U-15世界盃 中華足協規劃代表團參賽"
+        },
+        "source": "https://www.ctfa.com.tw/representative/u-15/8355-555555555555555.html"
+      }
+    ],
+    "results": []
+  },
+  {
+    "id": "women-futsal",
+    "group": "futsal",
+    "name": {
+      "en": "Women's futsal",
+      "zh": "女子五人制"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2026-09-04",
+        "title": {
+          "en": "Open trials produce a 27-player group for the Asian Indoor Games",
+          "zh": "亞洲室內運動會女子五人制公開遴選 產生27人培訓大名單"
+        },
+        "source": "https://www.ctfa.com.tw/representative/women-futsal-national-team/8447-27.html"
+      },
+      {
+        "date": "2026-08-24",
+        "title": {
+          "en": "Sign-ups open for the Asian Indoor Games women's futsal trials",
+          "zh": "亞洲室內運動會女子五人制代表隊選拔報名中"
+        },
+        "source": "https://www.ctfa.com.tw/representative/women-futsal-national-team/8432-u15.html"
+      },
+      {
+        "date": "2025-05-13",
+        "title": {
+          "en": "Asian Cup run ends in the last eight with a 3–1 defeat by Iran",
+          "zh": "2025亞足聯女子五人制亞洲盃止步八強 中華台北1比3惜敗伊朗"
+        },
+        "source": "https://www.ctfa.com.tw/representative/women-futsal-national-team/7644-2025-1-3.html"
+      }
+    ],
+    "results": [
+      {
+        "month": "2025-05",
+        "competition": {
+          "en": "AFC Women's Futsal Asian Cup",
+          "zh": "亞足聯女子五人制亞洲盃"
+        },
+        "opponent": {
+          "en": "Iran",
+          "zh": "伊朗"
+        },
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "month": "2025-05",
+        "competition": {
+          "en": "AFC Women's Futsal Asian Cup",
+          "zh": "亞足聯女子五人制亞洲盃"
+        },
+        "opponent": {
+          "en": "China",
+          "zh": "中國"
+        },
+        "score": [
+          3,
+          5
+        ]
+      },
+      {
+        "month": "2025-05",
+        "competition": {
+          "en": "AFC Women's Futsal Asian Cup",
+          "zh": "亞足聯女子五人制亞洲盃"
+        },
+        "opponent": {
+          "en": "Uzbekistan",
+          "zh": "烏茲別克"
+        },
+        "score": [
+          6,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "men-futsal",
+    "group": "futsal",
+    "name": {
+      "en": "Men's futsal",
+      "zh": "男子五人制"
+    },
+    "coach": null,
+    "status": "real",
+    "updates": [
+      {
+        "date": "2025-10-17",
+        "title": {
+          "en": "Squad named for 2026 AFC Futsal Asian Cup qualifying",
+          "zh": "2026 AFC男子五人制亞洲盃資格賽名冊公布"
+        },
+        "source": "https://www.ctfa.com.tw/representative/futsal-national-team/8033-2026-afc.html"
+      },
+      {
+        "date": "2023-10-11",
+        "title": {
+          "en": "0–3 defeat by Japan ends qualifying campaign",
+          "zh": "中華隊0:3不敵日本，資格賽止步"
+        },
+        "source": "https://www.ctfa.com.tw/representative/futsal-national-team/6793-20231019-1625.html"
+      }
+    ],
+    "results": [
+      {
+        "month": "2023-10",
+        "competition": {
+          "en": "AFC Futsal Asian Cup qualifying",
+          "zh": "亞足聯五人制亞洲盃資格賽"
+        },
+        "opponent": {
+          "en": "Japan",
+          "zh": "日本"
+        },
+        "score": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+]

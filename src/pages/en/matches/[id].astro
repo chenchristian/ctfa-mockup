@@ -1,0 +1,7 @@
+---
+import MatchPage from "../../../components/MatchPage.astro";
+import { fixtures } from "../../../lib/data";
+export const getStaticPaths = () => fixtures.map((f) => ({ params: { id: f.id }, props: { f } }));
+const { f } = Astro.props;
+---
+<MatchPage lang="en" f={f} />

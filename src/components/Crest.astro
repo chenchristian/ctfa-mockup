@@ -1,0 +1,16 @@
+---
+import { asset } from "../lib/i18n";
+import type { Side } from "../lib/data";
+interface Props { side: Side; size?: number }
+const { side, size = 36 } = Astro.props;
+---
+{side.crest
+  ? <img src={asset(side.crest)} alt="" width={size} height={size} loading="lazy" />
+  : <span class:list={["code", { tpe: side.code === "TPE" }]} style={`--s:${size}px`} aria-hidden="true">{side.code}</span>}
+<style>
+  img { object-fit: contain; flex: none; }
+  .code { flex: none; display: grid; place-items: center; width: var(--s); height: var(--s); border-radius: 22% 22% 50% 50%; background: var(--navy); color: var(--white); font-weight: 800; font-size: calc(var(--s) * .3); line-height: 1; letter-spacing: 0; }
+  .code.tpe { background: var(--blue); }
+  :global(.card.nat) .code.tpe { background: var(--white); color: var(--blue); }
+  :global(.dark) .code { box-shadow: inset 0 0 0 1.5px #ffffff30; }
+</style>

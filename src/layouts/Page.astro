@@ -1,0 +1,37 @@
+---
+import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource-variable/noto-sans-tc/wght.css";
+import "../styles/theme.css";
+import "../styles/base.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { asset, link } from "../lib/i18n";
+import type { Lang } from "../lib/data";
+interface Props { lang: Lang; path?: string; title: string; description: string }
+const { lang, path = "", title, description } = Astro.props;
+const abs = (u: string) => new URL(u, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang === "zh" ? "zh-Hant-TW" : "en"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#06162e" />
+    <link rel="icon" href={asset("favicon.svg")} type="image/svg+xml" />
+    <link rel="alternate" hreflang="zh-Hant-TW" href={abs(link("zh", path))} />
+    <link rel="alternate" hreflang="en" href={abs(link("en", path))} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{lang === "zh" ? "跳至主要內容" : "Skip to content"}</a>
+    <Header lang={lang} path={path} />
+    <main id="main"><slot /></main>
+    <Footer lang={lang} />
+  </body>
+</html>
+<style>
+  .skip { position: absolute; left: 16px; top: -80px; z-index: 30; background: var(--white); padding: 12px 18px; border-radius: 8px; }
+  .skip:focus { top: 12px; }
+</style>

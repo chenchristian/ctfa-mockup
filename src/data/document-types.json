@@ -1,0 +1,58 @@
+[
+  {
+    "id": "finance",
+    "name": {
+      "en": "Finance",
+      "zh": "財務"
+    }
+  },
+  {
+    "id": "minutes",
+    "name": {
+      "en": "Minutes",
+      "zh": "會議紀錄"
+    }
+  },
+  {
+    "id": "laws",
+    "name": {
+      "en": "Laws of the Game",
+      "zh": "足球規則"
+    }
+  },
+  {
+    "id": "referees",
+    "name": {
+      "en": "Referees",
+      "zh": "裁判"
+    }
+  },
+  {
+    "id": "coaches",
+    "name": {
+      "en": "Coaches",
+      "zh": "教練"
+    }
+  },
+  {
+    "id": "statutes",
+    "name": {
+      "en": "Statutes and codes",
+      "zh": "章程規章"
+    }
+  },
+  {
+    "id": "competition",
+    "name": {
+      "en": "Competition rules",
+      "zh": "賽事規章"
+    }
+  },
+  {
+    "id": "fifa",
+    "name": {
+      "en": "FIFA and AFC",
+      "zh": "FIFA與亞足聯"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+/* THE LOOK LIVES HERE. Change a value and every page follows. */
+:root {
+  /* Colour */
+  --ink: #06162e;        /* darkest background, main text */
+  --navy: #0b2850;       /* raised panels on dark */
+  --blue: #004ea2;       /* CTFA blue */
+  --sky: #8cc4ff;        /* quiet accent on dark */
+  --beak: #ff5a36;       /* buttons, live, highlights */
+  --paper: #f2f5f9;      /* page background */
+  --white: #ffffff;
+  --line: #d3dce8;
+  --muted: #50627d;      /* secondary text on light */
+  --muted-dark: #a9bcd6; /* secondary text on dark */
+
+  /* Type */
+  --font: "Archivo Variable", "Noto Sans TC Variable", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --display-width: 118%; /* 100% normal, 125% widest */
+  --display-weight: 800;
+  --h1: clamp(2.5rem, 1.4rem + 3.9vw, 5.1rem);
+  --h2: clamp(1.8rem, 1.35rem + 1.6vw, 2.9rem);
+  --h3: 1.25rem;
+
+  /* Shape and space */
+  --radius: 14px;
+  --pill: 999px;
+  --page: 1320px;
+  --gutter: clamp(18px, 4vw, 56px);
+  --section: clamp(64px, 8vw, 120px);
+  --slant: 14deg;        /* angle of the feather cuts */
+}
+/* Chinese has no capitals and denser characters, so it gets its own rhythm. */
+:root:lang(zh) {
+  --display-weight: 900;
+  --h1: clamp(2.6rem, 1.5rem + 3.9vw, 5.2rem);
+  --h2: clamp(1.75rem, 1.3rem + 1.5vw, 2.75rem);
+}

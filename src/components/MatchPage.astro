@@ -1,0 +1,65 @@
+---
+import Page from "../layouts/Page.astro";
+import Crest from "./Crest.astro";
+import FormDots from "./FormDots.astro";
+import MatchRow from "./MatchRow.astro";
+import StandingsTable from "./StandingsTable.astro";
+import { asset, href, link, time } from "../lib/i18n";
+import { fixtures, news, reportOf, site, state, type Fixture, type Lang } from "../lib/data";
+import { goals, meetings, played, result, standing } from "../lib/form";
+interface Props { lang: Lang; f: Fixture }
+const { lang, f } = Astro.props;
+const zh = lang === "zh", st = state(f), league = f.group !== "nat";
+const report = news.find((n) => reportOf[n.id] === f.id && f.score && n.date >= f.kickoff.slice(0, 10));
+const full = new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { year: "numeric", month: "long", day: "numeric", weekday: "long", timeZone: "Asia/Taipei" }).format(new Date(f.kickoff));
+const ids = [f.homeId, f.awayId];
+const sides = [f.home, f.away];
+const before = meetings(f);
+const natTeam = f.homeId ?? f.awayId!;
+const recent = league ? [] : played(natTeam, f.kickoff).slice(0, 5);
+const dayOf = (x: Fixture) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(x.kickoff));
+const same = league ? fixtures.filter((x) => x !== f && x.group === f.group && dayOf(x) === dayOf(f)) : [];
+const rows = league ? [
+  [zh ? "目前名次" : "League position", ...ids.map((i) => standing(i!)!.position)], [zh ? "積分" : "Points", ...ids.map((i) => standing(i!)!.points)],
+  [zh ? "進球" : "Goals scored", ...ids.map((i) => goals(i!)[0])], [zh ? "失球" : "Goals conceded", ...ids.map((i) => goals(i!)[1])]] : [];
+const title = zh ? `${f.home.name.zh} 對 ${f.away.name.zh}` : `${f.home.name.en} v ${f.away.name.en}`;
+---
+<Page lang={lang} path={`matches/${f.id}`} title={`${title} | CTFA`} description={`${f.comp[lang]}, ${full}`}>
+  <section class="top dark"><div class="wrap">
+    <a class="back" href={href(lang, `matches/?comp=${f.group}`)}>{zh ? "返回賽事中心" : "Back to match centre"}</a>
+    <h1 class="sr">{title}</h1>
+    <p class="comp">{f.comp[lang]}</p>
+    <div class="vs">{sides.map((s, i) => <p class:list={["team", `s${i}`]}><Crest side={s} size={104} /><span>{s.name[lang]}</span></p>)}
+      <p class="mid num">{f.score ? <><b>{f.score[0]}</b><i>:</i><b>{f.score[1]}</b></> : <b class="ko">{st === "soon" ? time(f.kickoff) : (zh ? "比分待公布" : "Awaiting score")}</b>}</p></div>
+    <p class="when">{f.score ? `${zh ? "完賽" : "Full time"}${zh ? "，" : ", "}` : ""}{full}{f.score ? "" : ` ${time(f.kickoff)} ${zh ? "台灣時間" : "Taiwan time"}`}<br />{f.place?.[lang]}</p>
+    {report && <div class="acts"><a class="btn" href={link(lang, `news/${report.id}`)}>{zh ? "閱讀賽後報導" : "Read the match report"}</a></div>}
+    {st === "soon" && <div class="acts">{league && <a class="btn" href={site.links.tickets}>{zh ? "購票資訊" : "Ticket information"}</a>}<a class:list={["btn", { ghost: league }]} href={asset(`calendar/${f.id}-${lang}.ics`)} download>{zh ? "加入行事曆" : "Add to calendar"}</a></div>}
+  </div></section>
+  <section class="section"><div class="wrap body">
+    {league && <div class="cmp"><h2>{zh ? "本季對比" : "Season so far"}</h2>
+      <table><caption class="sr">{title}</caption><thead class="sr"><tr><td></td>{sides.map((s) => <th scope="col">{s.name[lang]}</th>)}</tr></thead>
+        <tbody>{rows.map(([n, x, y]) => <tr><td class="num">{x}</td><th scope="row">{n}</th><td class="num">{y}</td></tr>)}
+        <tr>{[0, 1].map((i) => <>{i === 1 && <th scope="row">{zh ? "賽前近況" : "Form before this match"}</th>}<td>{played(ids[i]!, f.kickoff).length ? <FormDots lang={lang} results={played(ids[i]!, f.kickoff).slice(0, 4).reverse().map((x) => result(x, ids[i]!))} /> : "–"}</td></>)}</tr></tbody></table></div>}
+    {league && <div class="tbl"><h2>{zh ? "積分榜" : "League table"}</h2><StandingsTable lang={lang} comp={f.group} mark={ids as string[]} /></div>}
+    {before.length > 0 && <div class="full"><h2>{zh ? "本季其他交手" : "Their other meetings this season"}</h2><ul class="rows">{before.map((x) => <li><p>{new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { month: "long", day: "numeric", year: "numeric", timeZone: "Asia/Taipei" }).format(new Date(x.kickoff))}</p><MatchRow lang={lang} f={x} /></li>)}</ul></div>}
+    {recent.length > 0 && <div class="full"><h2>{zh ? "中華台北近期賽果" : "Chinese Taipei's recent results"}</h2><ul class="rows">{recent.map((x) => <li><p>{new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { month: "long", day: "numeric", year: "numeric", timeZone: "Asia/Taipei" }).format(new Date(x.kickoff))}</p><MatchRow lang={lang} f={x} /></li>)}</ul></div>}
+    {same.length > 0 && <div class="full"><h2>{zh ? "同日其他比賽" : "Also on this day"}</h2><ul class="rows">{same.map((x) => <li><MatchRow lang={lang} f={x} /></li>)}</ul></div>}
+    <aside class="full demo"><div><h2>{zh ? "比賽日會是這個樣子" : "What match day would look like"}</h2><p>{zh ? "足協目前的資料只有比分。示範比賽呈現加入先發陣容、文字轉播與數據後的頁面。" : "CTFA's current data stops at the score. The sample match shows this page with line-ups, commentary and stats added."}</p></div><a class="btn" href={link(lang, "matches/live")}>{zh ? "觀看示範比賽" : "See the sample match"}</a></aside>
+  </div></section>
+</Page>
+<style>
+  .top { padding-block: 24px clamp(48px, 6vw, 80px); text-align: center; }
+  .back { display: block; width: fit-content; padding-block: 8px; font-weight: 650; color: var(--muted-dark); text-decoration: underline; text-underline-offset: 5px; } .back:hover { color: var(--white); }
+  .comp { color: var(--sky); font-weight: 650; margin-block: 20px 28px; font-size: 1.0625rem; }
+  .vs { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px clamp(12px, 4vw, 56px); align-items: center; }
+  .team { display: grid; justify-items: center; gap: 18px; font-weight: 800; font-size: clamp(1.125rem, .8rem + 1.5vw, 2rem); line-height: 1.2; } .s0 { grid-column: 1; } .s1 { grid-column: 3; } .team, .mid { grid-row: 1; }
+  .mid { grid-column: 2; display: flex; justify-content: center; gap: .14em; font-size: clamp(3.5rem, 1.8rem + 7vw, 8rem); font-stretch: 118%; line-height: 1; } .mid b { font-weight: 850; } .mid i { font-style: normal; opacity: .4; } .ko { font-size: clamp(1.5rem, 1rem + 3vw, 4rem); max-width: 4em; line-height: 1.1; }
+  .when { margin-top: 28px; line-height: 1.6; color: var(--muted-dark); font-size: 1.0625rem; } .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+  .body { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px 24px; align-items: start; } .full { grid-column: 1 / -1; } .body h2 { font-size: 1.625rem; margin-bottom: 18px; }
+  .cmp table { width: 100%; background: var(--white); border-radius: var(--radius); border-collapse: collapse; line-height: 1.35; } .cmp :is(td, th) { padding: 19px 12px; border-bottom: 1px solid var(--line); text-align: center; } .cmp tr:last-child > * { border: 0; } .cmp tbody td { width: 34%; font-weight: 850; font-size: 1.5rem; } .cmp tbody th { font-weight: 550; color: var(--muted); }
+  .rows { display: grid; gap: 12px; } .rows li { border-radius: var(--radius); overflow: hidden; background: var(--white); } .rows li > p { padding: 12px 22px 0; font-size: .875rem; font-weight: 700; }
+  .demo { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; background: var(--sky); border-radius: var(--radius); padding: clamp(24px, 3.5vw, 44px); } .demo h2 { margin-bottom: 8px; } .demo div { max-width: 46em; }
+  .demo .btn { background: var(--ink); color: var(--white); } .demo .btn:hover { background: var(--blue); }
+  @media (max-width: 960px) { .body { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
+  @media (max-width: 560px) { .team :global(img) { width: 68px; height: 68px; } .team :global(.code) { --s: 68px !important; } .cmp tbody td { padding-inline: 4px; } }
+</style>

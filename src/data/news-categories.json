@@ -1,0 +1,44 @@
+[
+  {
+    "id": "women",
+    "name": {
+      "en": "Women's national team",
+      "zh": "女子代表隊"
+    }
+  },
+  {
+    "id": "men",
+    "name": {
+      "en": "Men's national team",
+      "zh": "男子代表隊"
+    }
+  },
+  {
+    "id": "youth",
+    "name": {
+      "en": "Youth teams",
+      "zh": "青年代表隊"
+    }
+  },
+  {
+    "id": "leagues",
+    "name": {
+      "en": "Leagues",
+      "zh": "聯賽"
+    }
+  },
+  {
+    "id": "development",
+    "name": {
+      "en": "Development",
+      "zh": "足球發展"
+    }
+  },
+  {
+    "id": "association",
+    "name": {
+      "en": "Association",
+      "zh": "協會"
+    }
+  }
+]

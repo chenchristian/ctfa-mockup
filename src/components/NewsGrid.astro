@@ -1,0 +1,52 @@
+---
+import NewsCard from "./NewsCard.astro";
+import { link } from "../lib/i18n";
+import { categories, news, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const used = 8156; // the hero photo, so the grid does not repeat it
+const pool = news.filter((n) => n.id !== used);
+const lead = pool.find((n) => n.image)!;
+// Stories with photos come first on the homepage.
+const others = pool.filter((n) => n !== lead);
+const rest = [...others.filter((n) => n.image).slice(0, 4), ...others.filter((n) => !n.image || others.filter((x) => x.image).indexOf(n) > 3)];
+---
+<section class="section"><div class="wrap">
+  <div class="head"><h2>{zh ? "最新消息" : "Latest news"}</h2>
+    <div class="tabs news-tabs"><button data-c="all" aria-pressed="true">{zh ? "全部" : "All"}</button>{categories.map((c) => <button data-c={c.id} aria-pressed="false">{c.name[lang]}</button>)}</div>
+  </div>
+  <ul class="grid">{[lead, ...rest].map((n, i) => <li data-c={n.category} class:list={{ lead: i === 0 }} hidden={i > 4}><NewsCard lang={lang} n={n} big={i === 0} /></li>)}</ul>
+  <p class="end"><a class="btn blue" href={link(lang, "news")}>{zh ? "所有新聞" : "All news"}</a></p>
+</div></section>
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>(".grid > li")];
+  const btns = document.querySelectorAll<HTMLButtonElement>(".news-tabs button");
+  btns.forEach((b) => b.addEventListener("click", () => {
+    btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const all = b.dataset.c === "all", grid = document.querySelector(".grid")!;
+    grid.classList.toggle("flat", !all);
+    let n = 0;
+    items.forEach((i) => { i.hidden = !(all || i.dataset.c === b.dataset.c) || ++n > (all ? 5 : 4); });
+  }));
+</script>
+<style>
+  .grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px 20px; }
+  .lead { grid-row: span 4; }
+  .flat { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .flat .lead { grid-row: auto; }
+  .flat .lead :global(.card) { background: var(--white); color: var(--ink); }
+  .flat .lead :global(:is(img, .plate)) { flex: none; min-height: 0; height: auto; aspect-ratio: 3 / 2; }
+  .flat .lead :global(.card > div) { padding: 20px 22px 24px; }
+  .flat .lead :global(h3) { font-size: var(--h3); font-weight: 700; color: inherit; }
+  .flat .lead :global(.meta) { color: var(--muted); } .flat .lead :global(.meta span) { color: var(--blue); }
+  /* Beside the lead story, cards lie on their side. */
+  .grid:not(.flat) > li:not(.lead) :global(.card) { flex-direction: row; align-items: stretch; }
+  .grid:not(.flat) > li:not(.lead) :global(:is(img, .plate)) { width: 34%; flex: none; aspect-ratio: auto; min-height: 136px; height: auto; }
+  .grid:not(.flat) > li:not(.lead) :global(img) { height: 100%; }
+  .grid:not(.flat) > li:not(.lead) :global(.card > div) { padding: 16px 18px; align-self: center; }
+  .grid:not(.flat) > li:not(.lead) :global(h3) { font-size: 1.0625rem; }
+  .end { margin-top: 32px; }
+  @media (max-width: 1000px) { .grid { grid-template-columns: 1fr; } .flat { grid-template-columns: 1fr 1fr; } .lead { grid-row: auto; } .grid:not(.flat) .lead { aspect-ratio: 5 / 4; } }
+  @media (max-width: 600px) { .flat { grid-template-columns: 1fr; } .grid:not(.flat) .lead { aspect-ratio: auto; min-height: 430px; display: grid; } }
+</style>

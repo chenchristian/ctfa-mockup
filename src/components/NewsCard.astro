@@ -1,0 +1,30 @@
+---
+import { asset, date, link } from "../lib/i18n";
+import { categories, fixtures, reportOf, type Lang, type News } from "../lib/data";
+interface Props { lang: Lang; n: News; big?: boolean }
+const { lang, n, big = false } = Astro.props;
+const match = fixtures.find((f) => f.id === reportOf[n.id] && f.score);
+const cat = categories.find((c) => c.id === n.category)!.name[lang];
+---
+<a class:list={["card", { big }]} href={link(lang, `news/${n.id}`)}>
+  {n.image ? <img src={asset(n.image)} width={n.width} height={n.height} alt="" loading={big ? "eager" : "lazy"} /> : <span class="plate" aria-hidden="true"><i></i><i></i><i></i>{match && <span class="sc num"><em>{match.home.code}</em><b>{match.score!.join(":")}</b><em>{match.away.code}</em></span>}</span>}
+  <div><p class="meta"><span>{cat}</span><time datetime={n.date}>{date(lang, n.date)}</time></p><h3>{n.title[lang]}</h3></div>
+</a>
+<style>
+  .card { display: flex; flex-direction: column; height: 100%; background: var(--white); border-radius: var(--radius); overflow: hidden; }
+  img, .plate { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+  .card > div { padding: 20px 22px 24px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-bottom: 8px; font-size: .875rem; line-height: 1.4; color: var(--muted); }
+  .meta span { color: var(--blue); font-weight: 700; }
+  .card:hover h3 { color: var(--blue); }
+  .big { position: relative; color: var(--white); background: var(--ink); }
+  .big img, .big .plate { flex: 1; min-height: 260px; aspect-ratio: auto; height: 0; }
+  .big > div { padding: 26px 30px 32px; }
+  .big h3 { font-size: clamp(1.4rem, 1.1rem + 1.1vw, 2rem); font-weight: 800; line-height: 1.25; }
+  .big:hover h3 { color: var(--sky); }
+  .big .meta { color: var(--muted-dark); } .big .meta span { color: var(--sky); }
+  .plate { position: relative; overflow: hidden; background: var(--blue); display: flex; gap: 14px; justify-content: flex-end; padding-right: 12%; }
+  .sc { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .5em; font-size: clamp(1rem, 11cqw, 2.75rem); line-height: 1; } .sc b { font-size: 1.6em; font-weight: 850; font-stretch: 118%; } .sc em { font-style: normal; font-weight: 750; font-size: .62em; } .plate { container-type: inline-size; color: var(--white); }
+  .plate i { width: 15%; height: 130%; background: #ffffff1c; transform: skewX(calc(-1 * var(--slant))); transform-origin: bottom; }
+  .plate i:nth-child(1) { width: 5%; margin-top: 34%; } .plate i:nth-child(2) { width: 9%; margin-top: 17%; }
+</style>

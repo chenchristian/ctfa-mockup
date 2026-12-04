@@ -1,0 +1,19 @@
+{
+  "snapshot": "2026-12-03",
+  "demo_now": "2026-12-04T12:00+08:00",
+  "name": {
+    "en": "Chinese Taipei Football Association",
+    "zh": "中華民國足球協會"
+  },
+  "short": "CTFA",
+  "contact": {
+    "address_zh": "242030 新北市新莊區中央路730號2樓",
+    "phone": "02-2596-1185",
+    "email": "info@ctfa.com.tw"
+  },
+  "links": {
+    "registration": "https://ctfaid.ctfa.com.tw/",
+    "tickets": "https://ctfa.kktix.cc/",
+    "facebook": "https://www.facebook.com/ChineseTaipeiFootballAssociation/"
+  }
+}

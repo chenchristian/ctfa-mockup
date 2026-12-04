@@ -1,0 +1,332 @@
+[
+  {
+    "id": 8570,
+    "type": "general",
+    "title": {
+      "en": "About the annual fee message sent by the registration system",
+      "zh": "「系統通知信-年費通知」說明"
+    },
+    "date": "2026-12-02",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8570-20261202-2052.html",
+    "status": "real"
+  },
+  {
+    "id": 8567,
+    "type": "cards",
+    "title": {
+      "en": "Premier League: suspensions for 6 December",
+      "zh": "2026/27台灣企業甲級足球聯賽12月6日比賽日禁賽公告"
+    },
+    "date": "2026-11-30",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-07-53-40/8567-2026271206001.html",
+    "status": "real"
+  },
+  {
+    "id": 8566,
+    "type": "cards",
+    "title": {
+      "en": "Premier League: cards shown on 29 November",
+      "zh": "2026/27台灣企業甲級足球聯賽 11月29日紅黃牌統計公告"
+    },
+    "date": "2026-11-30",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-07-53-40/8566-2026271129002.html",
+    "status": "real"
+  },
+  {
+    "id": 8565,
+    "type": "cards",
+    "title": {
+      "en": "Premier League: suspensions for 29 November",
+      "zh": "2026/27台灣企業甲級足球聯賽11月29日比賽日禁賽公告"
+    },
+    "date": "2026-11-28",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-07-53-40/8565-2026271129001.html",
+    "status": "real"
+  },
+  {
+    "id": 8563,
+    "type": "general",
+    "title": {
+      "en": "IOC Olympian Artists programme",
+      "zh": "[轉發] 國際奧會奧運運動員藝術家計劃"
+    },
+    "date": "2026-11-27",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8563-20261127-1747.html",
+    "status": "real"
+  },
+  {
+    "id": 8557,
+    "type": "schedule",
+    "title": {
+      "en": "Second division: schedule changes, 24 November",
+      "zh": "2026/27台灣乙級足球聯賽賽程異動公告1124"
+    },
+    "date": "2026-11-24",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tfl-2nd-division-announcement/8557-2627tfl2ref007.html",
+    "status": "real"
+  },
+  {
+    "id": 8423,
+    "type": "schedule",
+    "title": {
+      "en": "Premier League 2026/27 schedule, updated 21 November",
+      "zh": "2026/27台灣企業甲級足球聯賽賽程1121"
+    },
+    "date": "2026-11-21",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-07-53-40/8423-2026270820001.html",
+    "status": "real"
+  },
+  {
+    "id": 8550,
+    "type": "general",
+    "title": {
+      "en": "Competition rules for the 2027 National Games",
+      "zh": "轉知屏東縣政府「116年全國運動會」競賽規程"
+    },
+    "date": "2026-11-17",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8550-20261117001.html",
+    "status": "real"
+  },
+  {
+    "id": 8478,
+    "type": "schedule",
+    "title": {
+      "en": "Mulan League 2026/27 schedule, updated 16 November",
+      "zh": "2026/27台灣木蘭足球聯賽賽程1116更新"
+    },
+    "date": "2026-11-16",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-08-07-29/8478-0917.html",
+    "status": "real"
+  },
+  {
+    "id": 8549,
+    "type": "schedule",
+    "title": {
+      "en": "Mulan League: new date for match 12",
+      "zh": "202627台灣木蘭足球聯賽第12場次補賽公告"
+    },
+    "date": "2026-11-16",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-08-07-29/8549-2026271116001.html",
+    "status": "real"
+  },
+  {
+    "id": 8544,
+    "type": "schedule",
+    "title": {
+      "en": "Mulan League: changes to matches 21, 25 and 37",
+      "zh": "2026/27台灣木蘭足球聯賽第21、25、37場次異動公告"
+    },
+    "date": "2026-11-10",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-08-07-29/8544-2026271110001.html",
+    "status": "real"
+  },
+  {
+    "id": 8535,
+    "type": "schedule",
+    "title": {
+      "en": "Mulan League: 7 November match postponed",
+      "zh": "2026/27台灣木蘭足球聯賽11月7日賽事延期公告"
+    },
+    "date": "2026-11-05",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-08-07-29/8535-20261105-match-postponed.html",
+    "status": "real"
+  },
+  {
+    "id": 8533,
+    "type": "cards",
+    "title": {
+      "en": "Mulan League: cards shown on 31 October",
+      "zh": "2026/27台灣木蘭足球聯賽 10月31日紅黃牌統計公告"
+    },
+    "date": "2026-11-02",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/2021-03-31-08-07-29/8533-2026271031002.html",
+    "status": "real"
+  },
+  {
+    "id": 8526,
+    "type": "youth",
+    "title": {
+      "en": "Youth League 2026/27 results",
+      "zh": "2026/27台灣青年足球聯賽 賽事成績公告"
+    },
+    "date": "2026-10-26",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8526-2026-27-1027.html",
+    "status": "real"
+  },
+  {
+    "id": 8524,
+    "type": "schedule",
+    "title": {
+      "en": "Second division: new dates for matches 13 and 14",
+      "zh": "2026/27台灣乙級足球聯賽第13、14場次補賽公告"
+    },
+    "date": "2026-10-24",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tfl-2nd-division-announcement/8524-2026271024001.html",
+    "status": "real"
+  },
+  {
+    "id": 8501,
+    "type": "election",
+    "title": {
+      "en": "Election bulletin: 14th-term executive committee and supervisors",
+      "zh": "中華民國足球協會第十四屆理監事選舉公報"
+    },
+    "date": "2026-10-09",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8501-1151009-1.html",
+    "status": "real"
+  },
+  {
+    "id": 8460,
+    "type": "election",
+    "title": {
+      "en": "Notice of election: 14th-term executive committee and supervisors",
+      "zh": "中華民國足球協會第十四屆理監事會選舉公告"
+    },
+    "date": "2026-09-09",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8460-1150909.html",
+    "status": "real"
+  },
+  {
+    "id": 8446,
+    "type": "schedule",
+    "title": {
+      "en": "Second division 2026/27 schedule",
+      "zh": "2026/27台灣乙級足球聯賽賽程"
+    },
+    "date": "2026-09-03",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tfl-2nd-division-announcement/8446-2627tfl2ref005.html",
+    "status": "real"
+  },
+  {
+    "id": 8353,
+    "type": "youth",
+    "title": {
+      "en": "Youth League 2026/27: information for teams",
+      "zh": "2026/27台灣青年足球聯賽 參賽注意事項公告"
+    },
+    "date": "2026-09-03",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8353-2026-27-1.html",
+    "status": "real"
+  },
+  {
+    "id": 8438,
+    "type": "youth",
+    "title": {
+      "en": "Youth League 2026/27: competition format",
+      "zh": "2026/27台灣青年足球聯賽 賽制說明"
+    },
+    "date": "2026-08-31",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8438-2026-27-12.html",
+    "status": "real"
+  },
+  {
+    "id": 8411,
+    "type": "youth",
+    "title": {
+      "en": "Youth League 2026/27: entries, fixture grid and draw",
+      "zh": "2026/27 台灣青年足球聯賽 報名隊伍統計、數字賽程暨抽籤資訊公告"
+    },
+    "date": "2026-08-31",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8411-0814.html",
+    "status": "real"
+  },
+  {
+    "id": 8406,
+    "type": "tender",
+    "title": {
+      "en": "Contract awarded: flights for the women's EAFF E-1 qualifiers",
+      "zh": "決標公告 115年度「2026名古屋亞洲運動會女子足球培訓隊」參加2026女子EAFF E-1東亞足球錦標賽資格賽機票採購案"
+    },
+    "date": "2026-07-30",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8406-115-8-2.html",
+    "status": "real"
+  },
+  {
+    "id": 8316,
+    "type": "jobs",
+    "title": {
+      "en": "Head coach wanted: women's U20 development team",
+      "zh": "2026年潛力女子培訓隊U20總教練"
+    },
+    "date": "2026-06-15",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8316-2026-u20.html",
+    "status": "real"
+  },
+  {
+    "id": 8315,
+    "type": "jobs",
+    "title": {
+      "en": "Assistant coaches wanted: women's national team",
+      "zh": "國家女子足球代表隊助理教練（長期／短期）甄選資格條件"
+    },
+    "date": "2026-06-15",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8315-2026-06-15-07-49-06.html",
+    "status": "real"
+  },
+  {
+    "id": 8265,
+    "type": "tender",
+    "title": {
+      "en": "Tender: flights for the women's EAFF E-1 qualifiers",
+      "zh": "「2026名古屋亞洲運動會女子足球培訓隊」參加2026女子EAFF E-1東亞足球錦標賽資格賽機票採購案"
+    },
+    "date": "2026-05-14",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8265-115-05-14.html",
+    "status": "real"
+  },
+  {
+    "id": 8232,
+    "type": "discipline",
+    "title": {
+      "en": "Appeals Committee decision, 9th meeting of the 13th term",
+      "zh": "第13屆第9次申訴委員會決議公告"
+    },
+    "date": "2026-04-23",
+    "source": null,
+    "status": "real"
+  },
+  {
+    "id": 8217,
+    "type": "tender",
+    "title": {
+      "en": "Tender: flights for the women's U17 team's China training camp and Asian Cup",
+      "zh": "招標公告2026年WU17女子潛力代表隊中國移訓暨參賽亞洲盃機票採購案"
+    },
+    "date": "2026-04-16",
+    "source": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8217-115-7.html",
+    "status": "real"
+  },
+  {
+    "id": 8202,
+    "type": "discipline",
+    "title": {
+      "en": "Disciplinary Committee decision, 18th meeting of the 13th term",
+      "zh": "中華民國足球協會 第13屆第18次紀律委員會處罰決議公告"
+    },
+    "date": "2026-04-09",
+    "source": null,
+    "status": "real"
+  },
+  {
+    "id": 8102,
+    "type": "discipline",
+    "title": {
+      "en": "Disciplinary Committee decision, 17th meeting of the 13th term",
+      "zh": "中華民國足球協會 第13屆第17次紀律委員會處罰決議公告"
+    },
+    "date": "2025-12-26",
+    "source": null,
+    "status": "real"
+  },
+  {
+    "id": 8091,
+    "type": "discipline",
+    "title": {
+      "en": "Appeals Committee decision, 8th meeting of the 13th term",
+      "zh": "中華民國足球協會 第13屆第8次申訴委員會決議公告"
+    },
+    "date": "2025-12-01",
+    "source": null,
+    "status": "real"
+  }
+]

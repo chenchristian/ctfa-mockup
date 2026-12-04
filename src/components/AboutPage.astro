@@ -1,0 +1,106 @@
+---
+import Page from "../layouts/Page.astro";
+import { date } from "../lib/i18n";
+import { committees, documents, docTypes, leaders, money, safety, site, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === "zh";
+const story = zh ? [["1924", "協會成立"], ["1954", "加入FIFA，並參與創立亞洲足球聯盟"], ["1977至1981", "女子代表隊連續三屆奪得亞洲盃冠軍，永久保留冠軍獎盃"], ["1991", "女子代表隊在首屆女子世界盃闖進八強"]] : [["1924", "The association is founded"], ["1954", "Joins FIFA and helps create the Asian Football Confederation"], ["1977 to 1981", "The women win three Asian Cups in a row and keep the trophy for good"], ["1991", "The women reach the quarter-finals of the first Women's World Cup"]];
+const [president, ...rest] = leaders;
+const years = [...new Set(documents.map((d) => d.date?.slice(0, 4)).filter(Boolean))].sort().reverse() as string[];
+const typeName = Object.fromEntries(docTypes.map((t) => [t.id, t.name[lang]]));
+const byId = (...ids: number[]) => ids.map((i) => safety.find((s) => s.id === i)!);
+const B = "https://www.ctfa.com.tw/";
+// From CTFA's own reporting chart, published in April 2021.
+const steps = zh ? [["遭受性侵害", "向各縣市家庭暴力暨性侵害防治中心通報，或使用衛生福利部線上求助平台。足協可協助通知所屬單位或報警。"], ["遭受性騷擾或性霸凌", "由當事人所屬的學校、球隊或工作單位依法受理。足協會視需要協助。"], ["足協接獲通報後", "24小時內完成通報，並提供當事人所需的專業協助。"]] : [["Sexual assault", "Report it to your county's domestic violence and sexual assault prevention centre, or through the Ministry of Health and Welfare's online service. CTFA can help tell the school or club, or the police."], ["Sexual harassment or bullying", "By law, the school, team or employer involved handles the report. CTFA helps where needed."], ["Once CTFA knows", "It reports the case within 24 hours and arranges professional help for the person harmed."]];
+const doping = zh ? [["用藥前先詢問", "向中華運動禁藥防制基金會諮詢藥品或營養補充品。", "https://www.antidoping.org.tw/consult/"], ["因病需要用藥", "了解如何申請治療用途豁免。", "https://www.antidoping.org.tw/tue/"], ["線上課程", "國際足總的反運動禁藥課程，需登入。", "https://antidoping.fifa.com/"]] : [["Ask before you take it", "Check a medicine or supplement with Taiwan's anti-doping foundation.", "https://www.antidoping.org.tw/consult/"], ["If you need a banned medicine", "How to apply for a therapeutic use exemption.", "https://www.antidoping.org.tw/tue/"], ["Online course", "FIFA's anti-doping course. You need to sign in.", "https://antidoping.fifa.com/"]];
+const certs = zh ? ["補發獎狀", "參賽證明或秩序冊", "外籍人士簽證推薦證明", "補發球隊收據", "個人註冊證明", "其他文件"] : ["Replacement award certificate", "Proof of participation or match programme", "Visa recommendation for a foreign national", "Replacement team receipt", "Personal registration certificate", "Something else"];
+const jumps = [["children", zh ? "兒少保護" : "Child protection"], ["harassment", zh ? "性騷擾與性侵害" : "Harassment and assault"], ["doping", zh ? "運動禁藥防制" : "Anti-doping"], ["medical", zh ? "醫療協助" : "Medical support"]];
+---
+<Page lang={lang} path="about" title={zh ? "關於足協 | CTFA" : "About | CTFA"} description={zh ? "協會簡介、公開文件、安全與健康、聯絡與申請。" : "Who runs the association, public documents, safety and wellbeing, and contact details."}>
+  <section class="top dark"><div class="wrap"><h1>{zh ? "關於足協" : "About CTFA"}</h1></div></section>
+  <section class="body"><div class="wrap">
+    <div class="views" role="group" aria-label={zh ? "檢視" : "View"}>{[["us", zh ? "足協簡介" : "Who we are"], ["documents", zh ? "文件" : "Documents"], ["safety", zh ? "安全與健康" : "Safety & wellbeing"], ["contact", zh ? "聯絡與申請" : "Contact & services"]].map(([k, n], i) => <button data-view={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
+
+    <div data-pane="us">
+      <p class="intro">{zh ? "中華民國足球協會負責台灣的足球：從國家代表隊與聯賽，到學校賽事、教練與裁判培育。" : "The Chinese Taipei Football Association runs football in Taiwan, from the national teams and leagues to school cups and the training of coaches and referees."}</p>
+      <ol class="story">{story.map(([y, t]) => <li><b>{y}</b><p>{t}</p></li>)}</ol>
+      <section class="lead"><div class="pres"><p>{president!.role[lang]}</p><h2 lang="zh-Hant-TW">{president!.names[0]}</h2><p>{zh ? "2026年11月當選" : "Elected in November 2026"}</p></div>
+        <dl>{rest.map((g) => <div><dt>{g.role[lang]}</dt><dd lang="zh-Hant-TW">{g.names.map((n) => <span>{n}</span>)}</dd></div>)}</dl></section>
+      <section class="local"><h2>{zh ? "地方足球組織" : "Local football bodies"}</h2><ul>{committees.map((c) => <li><b>{c.city[lang]}</b><span>{c.name[lang]}</span></li>)}</ul></section>
+    </div>
+
+    <div data-pane="documents" hidden>
+      <div class="filters"><label class="find"><span class="sr">{zh ? "搜尋文件" : "Search documents"}</span><input class="field" type="search" placeholder={zh ? "搜尋文件" : "Search documents"} /></label>
+        <label><span class="sr">{zh ? "類型" : "Type"}</span><select class="field type"><option value="">{zh ? "所有類型" : "All types"}</option>{docTypes.map((t) => <option value={t.id}>{t.name[lang]}</option>)}</select></label>
+        <label><span class="sr">{zh ? "年份" : "Year"}</span><select class="field year"><option value="">{zh ? "所有年份" : "All years"}</option>{years.map((y) => <option>{y}</option>)}</select></label></div>
+      <ul class="docs">{documents.map((x) => <li data-type={x.type} data-year={x.date?.slice(0, 4) ?? ""} data-text={`${x.title.zh} ${x.title.en}`.toLowerCase()}><a href={x.source}><span class="ty">{typeName[x.type]}</span><b>{x.title[lang]}</b>{x.date ? <time datetime={x.date}>{date(lang, x.date)}</time> : <span class="cur">{zh ? "現行版本" : "Current version"}</span>}</a></li>)}</ul>
+      <p class="none" role="status" hidden>{zh ? "找不到符合的文件。請試試其他關鍵字、類型或年份。" : "No documents match. Try another word, type or year."}</p>
+      <p class="hint">{zh ? `概念展示收錄${documents.length}份文件，連結至足協現有網站。正式網站可收錄全部財報與會議紀錄。` : `The demo holds ${documents.length} documents, which open on CTFA's current site, mostly in Chinese. The finished library could hold every report and set of minutes.`}</p>
+    </div>
+
+    <div data-pane="safety" hidden>
+      <div class="help"><h2>{zh ? "有人有立即危險嗎？" : "Is someone in danger now?"}</h2><p>{zh ? "先確保自身安全，再撥打電話，或告訴身邊的家長、老師或教練。" : "Get to safety first. Then call, or tell a parent, teacher or coach."}</p><p class="tel"><a href="tel:110"><b>110</b>{zh ? "報警" : "Police"}</a><a href="tel:113"><b>113</b>{zh ? "保護專線，24小時" : "Protection hotline, 24 hours"}</a></p></div>
+      <nav class="jumps" aria-label={zh ? "本頁內容" : "On this page"}>{jumps.map(([id, n]) => <a href={`#${id}`}>{n}</a>)}</nav>
+      <section class="topic" id="children"><div><h2>{jumps[0]![1]}</h2><p>{zh ? "擔心孩子的安全時，請依足協的兒少保護流程通報。不需要證據，也不必確定發生了什麼事。" : "If you are worried about a child in football, follow CTFA's child protection process. You don't need proof, or to be sure what happened."}</p></div>
+        <ul class="links">{byId(8162, 5452, 5453, 8112).map((s) => <li><a href={s.source}><b>{s.title[lang]}</b><time datetime={s.date}>{date(lang, s.date)}</time></a></li>)}</ul></section>
+      <section class="topic" id="harassment"><div><h2>{jumps[1]![1]}</h2><p>{zh ? "任何年齡都適用。你可以直接聯絡足協，或使用線上求助平台。" : "For people of any age. You can contact CTFA directly or use the national online service."}</p>
+          <p class="line"><a href="tel:+886225961185">{zh ? "02-2596-1185，分機238或239" : "02-2596-1185, extension 238 or 239"}</a><a href="mailto:ctfa.secretary@gmail.com">ctfa.secretary@gmail.com</a></p></div>
+        <div><ol class="steps">{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol>
+          <ul class="links"><li><a href="https://ecare.mohw.gov.tw/"><b>{zh ? "衛生福利部線上求助平台" : "Ministry of Health and Welfare online service"}</b><span>{zh ? "若無法開啟，請撥打113" : "If it doesn't open, call 113"}</span></a></li><li><a href={`${B}aboutus/stop-sexual-harassment/2021-04-16-07-34-27.html`}><b>{zh ? "足協通報處理流程" : "CTFA's reporting process"}</b><time datetime="2021-04-08">{date(lang, "2021-04-08")}</time></a></li>{byId(7474).map((s) => <li><a href={s.source}><b>{s.title[lang]}</b><time datetime={s.date}>{date(lang, s.date)}</time></a></li>)}</ul></div></section>
+      <section class="topic" id="doping"><div><h2>{jumps[2]![1]}</h2><p>{zh ? "感冒藥和營養補充品也可能含有禁用物質。服用前先確認。" : "Cold medicine and supplements can contain banned substances. Check before you take anything."}</p></div>
+        <ul class="links">{doping.map(([h, t, u]) => <li><a href={u}><b>{h}</b><span>{t}</span></a></li>)}</ul></section>
+      <section class="topic" id="medical"><div><h2>{jumps[3]![1]}</h2><p>{zh ? "國家代表隊選手可在衛生福利部臺北醫院的運動醫學中心，獲得快速就醫、個別治療與傷害防護。" : "National team players can get fast-track care, individual treatment and injury prevention at Taipei Hospital's sports medicine centre."}</p></div>
+        <div class="card"><h3>{zh ? "衛生福利部臺北醫院" : "Taipei Hospital"}</h3><p lang="zh-Hant-TW">新北市新莊區思源路127號</p><p><a href="tel:+886222765566">02-2276-5566</a></p><a class="btn blue" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("衛生福利部臺北醫院 新北市新莊區思源路127號")}`}>{zh ? "開啟地圖" : "Open map"}</a></div></section>
+      <p class="hint">{zh ? "此頁的電話為真實專線，流程與聯絡方式取自足協現有網站，部分為2021年資料。請由足協負責人確認內容後再公開。" : "The phone numbers on this page are real. Processes and contacts come from CTFA's current site, and some date from 2021. CTFA should check every detail before this page goes public."}</p>
+    </div>
+
+    <div data-pane="contact" hidden><div class="con">
+      <section><h2>{zh ? "協會辦公室" : "Our office"}</h2><p lang="zh-Hant-TW">{site.contact.address_zh}</p><p><a href={`tel:+886225961185`}>{site.contact.phone}</a><br /><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p><a class="btn blue" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("新北市新莊區中央路730號")}`}>{zh ? "開啟地圖" : "Open map"}</a></section>
+      <section><h2>{zh ? "找對窗口" : "Who to ask"}</h2><ul>{[[zh ? "一般詢問" : "General questions", "info@ctfa.com.tw"], [zh ? "媒體、贊助與合作" : "Media, sponsorship and partnerships", "ctfa.pr@ctfa.com.tw"], [zh ? "教練講習與證照" : "Coach courses and licences", "ctfa.coacheducation@ctfa.com.tw"], [zh ? "註冊系統" : "Registration system", "ctfa.id@gmail.com"], [zh ? "成績與參賽證明" : "Certificates of results and participation", "ctfa.submit@gmail.com"]].map(([t, m]) => <li><span>{t}</span><a href={`mailto:${m}`}>{m}</a></li>)}</ul></section>
+    </div>
+      <section class="cert" id="certificate"><div><h2>{zh ? "申請證明文件" : "Request a certificate"}</h2><p>{zh ? "遺失獎狀、需要參賽證明或其他文件？選擇類型、份數與時間，費用會立即顯示。" : "Lost an award, or need proof you took part? Choose what you need and see the cost straight away."}</p>
+          <dl><div><dt>{zh ? "一般件" : "Standard"}</dt><dd>{zh ? `每份${money(500)}，15個工作天` : `${money(500)} a copy, 15 working days`}</dd></div><div><dt>{zh ? "急件" : "Rush"}</dt><dd>{zh ? `每份${money(1000)}，5個工作天` : `${money(1000)} a copy, 5 working days`}</dd></div><div><dt>{zh ? "收件截止" : "Daily cut-off"}</dt><dd>{zh ? "14:00後收到的申請，從隔天起算" : "Requests after 14:00 count from the next day"}</dd></div></dl>
+          <a class="more" href={`${B}download/ctfa-certification.html`}>{zh ? "足協現行申請辦法" : "CTFA's current rules (Chinese)"}</a></div>
+        <form novalidate><p><span class="sample">{zh ? "示範表單，不會儲存或傳送資料" : "Sample form. Nothing is saved or sent"}</span></p>
+          <div class="fill"><label>{zh ? "需要的文件" : "What do you need?"}<select name="what" required><option value="">{zh ? "請選擇" : "Choose one"}</option>{certs.map((c) => <option>{c}</option>)}</select></label>
+            <label>{zh ? "相關說明（如賽事、年份、球隊）" : "Details, such as the competition, year or team"}<input name="event" required autocomplete="off" /></label>
+            <div class="pair"><label>{zh ? "份數" : "Copies"}<input name="n" type="number" min="1" max="20" value="1" required /></label><label>{zh ? "處理時間" : "Speed"}<select name="speed"><option value="500">{zh ? "一般件" : "Standard"}</option><option value="1000">{zh ? "急件" : "Rush"}</option></select></label></div>
+            <label>{zh ? "電子郵件" : "Email address"}<input name="mail" type="email" required autocomplete="off" /></label>
+            <p class="sum" aria-live="polite"><span>{zh ? "費用" : "Cost"}</span><b></b></p><p class="err" role="alert" data-m={zh ? "請完成所有欄位。份數為1至20，並確認電子郵件格式正確。" : "Fill in every field. Copies can be 1 to 20, and the email address must be complete."}></p>
+            <button class="btn">{zh ? "送出申請" : "Send request"}</button></div>
+          <div class="sent" tabindex="-1" hidden><h3>{zh ? "已收到申請（示範）" : "Request received (sample)"}</h3><p>{zh ? "正式網站會寄送確認信與匯款資訊，並讓你隨時查詢進度。" : "The finished site would email a confirmation with payment details, and let you check progress."}</p><button type="button" class="btn blue">{zh ? "再申請一份" : "Make another request"}</button></div></form></section>
+    </div>
+  </div></section>
+</Page>
+<script>
+  import { views } from "../lib/views";
+  views("us");
+  const q = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!, rows = [...document.querySelectorAll<HTMLElement>(".docs li")];
+  const box = q<HTMLInputElement>(".find input"), type = q<HTMLSelectElement>(".type"), year = q<HTMLSelectElement>(".year");
+  const apply = () => { const t = box.value.trim().toLowerCase(); let n = 0; rows.forEach((r) => { const ok = r.dataset.text!.includes(t) && (!type.value || r.dataset.type === type.value) && (!year.value || r.dataset.year === year.value); r.hidden = !ok; if (ok) n++; }); q(".none").hidden = n > 0; };
+  box.addEventListener("input", apply); type.addEventListener("change", apply); year.addEventListener("change", apply);
+  const form = q<HTMLFormElement>(".cert form"), copies = form.elements.namedItem("n") as HTMLInputElement, speed = form.elements.namedItem("speed") as HTMLSelectElement, err = q(".err"), fill = q(".fill"), sent = q(".sent");
+  const sum = () => { const n = copies.checkValidity() ? copies.valueAsNumber : 0, nt = n * Number(speed.value); q(".sum b").textContent = n ? `NT$${nt.toLocaleString("en-US")} (~US$${Math.round(nt / 31)})` : "–"; };
+  form.addEventListener("input", () => { sum(); err.textContent = ""; }); sum();
+  form.addEventListener("submit", (e) => { e.preventDefault(); const bad = [...form.querySelectorAll<HTMLInputElement>("input, select")].find((i) => !i.checkValidity()); if (bad) { err.textContent = err.dataset.m!; bad.focus(); return; } form.reset(); sum(); fill.hidden = true; sent.hidden = false; sent.focus(); });
+  sent.querySelector("button")!.addEventListener("click", () => { sent.hidden = true; fill.hidden = false; });
+</script>
+<style>
+  .top { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 7vw, 96px); } h1 { font-size: var(--h1); } .body { padding-bottom: var(--section); }
+  .intro { max-width: 30em; margin-block: 44px 48px; font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); font-weight: 650; line-height: 1.5; }
+  .story { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; } .story li { padding-top: 18px; border-top: 4px solid var(--beak); } .story b { font-size: 1.75rem; font-weight: 850; font-stretch: 112%; line-height: 1.2; } .story p { margin-top: 8px; color: var(--muted); }
+  .lead { display: grid; grid-template-columns: 1fr 1.5fr; margin-top: 72px; border-radius: var(--radius); overflow: hidden; background: var(--ink); color: var(--white); } .pres { position: relative; padding: clamp(28px, 4vw, 56px); background: var(--blue); display: flex; flex-direction: column; justify-content: center; } .pres h2 { font-size: clamp(2.75rem, 1.6rem + 3.6vw, 4.75rem); font-weight: 900; line-height: 1.2; } .pres p { color: #d5e6fb; font-weight: 600; } .lead dl { padding: clamp(24px, 4vw, 48px); } .lead dl div { padding: 18px 0; } .lead dl div + div { border-top: 1px solid #ffffff25; } .lead dt { color: var(--muted-dark); } .lead dd { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 1.25rem; font-weight: 700; }
+  .local { margin-top: 72px; } .local h2 { margin-bottom: 22px; } .local ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; } .local li { display: grid; padding: 14px 18px; border-radius: 10px; background: var(--white); line-height: 1.4; } .local span { font-size: .875rem; color: var(--muted); }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 28px 24px; } .find { flex: 1; max-width: 420px; } .find input { width: 100%; }
+  .docs, .links { border-radius: var(--radius); overflow: hidden; background: var(--white); } .docs li + li, .links li + li { border-top: 1px solid var(--line); } .docs a { display: grid; grid-template-columns: 10em 1fr auto; gap: 6px 20px; align-items: baseline; padding: 17px 24px; line-height: 1.45; } .docs a:hover, .links a:hover { background: #e3effd; } .ty { color: var(--blue); font-weight: 700; font-size: .9375rem; } .docs time, .cur { color: var(--muted); font-size: .9375rem; } .none { padding: 36px; border-radius: var(--radius); background: var(--white); } .hint { margin-top: 20px; color: var(--muted); max-width: 52em; }
+  .help { margin-block: 36px 24px; padding: clamp(26px, 4vw, 52px); border-radius: var(--radius); background: var(--ink); color: var(--white); } .help > p:not(.tel) { margin-top: 10px; font-size: 1.125rem; color: var(--muted-dark); } .tel { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; } .tel a { display: flex; align-items: center; gap: 16px; padding: 14px 26px; border-radius: var(--radius); background: var(--beak); color: var(--ink); font-weight: 700; } .tel a:hover { background: var(--white); } .tel b { font-size: 2.5rem; font-weight: 850; font-stretch: 115%; line-height: 1; }
+  .jumps { display: flex; flex-wrap: wrap; gap: 10px; } .jumps a { display: flex; align-items: center; min-height: 46px; padding: 8px 20px; border-radius: var(--pill); background: var(--white); font-weight: 650; line-height: 1.3; } .jumps a:hover { background: var(--blue); color: var(--white); }
+  .topic { display: grid; grid-template-columns: 1fr 1.5fr; gap: 24px 56px; align-items: start; margin-top: 44px; padding-top: 44px; border-top: 1px solid var(--line); scroll-margin-top: 80px; } .topic h2 { font-size: 1.875rem; margin-bottom: 12px; } .links a { display: grid; gap: 2px; padding: 17px 22px; line-height: 1.45; } .links :is(time, span) { font-size: .9375rem; color: var(--muted); } .line { display: grid; gap: 4px; margin-top: 18px; } .line a, .card p a { font-weight: 700; color: var(--blue); overflow-wrap: anywhere; } .line a:hover, .card p a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .steps { display: grid; gap: 22px; margin-bottom: 24px; } .steps li { padding-left: 20px; border-left: 4px solid var(--beak); } .steps h3 { font-size: 1.1875rem; } .steps p { margin-top: 4px; } .card { padding: 26px; border-radius: var(--radius); background: var(--white); } .card h3 { font-size: 1.25rem; } .card p { margin-top: 6px; } .card .btn { margin-top: 18px; }
+  .cert { display: grid; grid-template-columns: 1fr 1.5fr; gap: 32px 56px; align-items: start; margin-top: 24px; padding: clamp(22px, 3.2vw, 44px); border-radius: var(--radius); background: var(--sky); scroll-margin-top: 100px; } .cert h2 { font-size: 1.75rem; margin-bottom: 12px; } .cert dl { margin-block: 22px; } .cert dl div { padding: 12px 0; border-top: 1px solid #06162e30; line-height: 1.45; } .cert dt { font-size: .9375rem; } .cert dd { font-weight: 700; }
+  .cert form { padding: clamp(20px, 3vw, 36px); border-radius: var(--radius); background: var(--white); } .fill { margin-top: 20px; } .fill label { display: block; margin-bottom: 16px; font-weight: 650; } .fill :is(input, select) { display: block; width: 100%; min-height: 50px; margin-top: 6px; padding: 10px 14px; border: 1.5px solid var(--muted); border-radius: 10px; background: var(--white); } .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .sum { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 14px; border-top: 1px solid var(--line); } .sum b { font-size: 1.5rem; font-weight: 800; } .err { min-height: 1.7em; color: #b3260c; font-weight: 650; } .sent { margin-top: 20px; outline: none; } .sent h3 { font-size: 1.5rem; } .sent p { margin-block: 10px 20px; }
+  .con { display: grid; grid-template-columns: 1fr 1.5fr; gap: 24px; margin-top: 36px; align-items: start; } .con section { padding: clamp(22px, 3.2vw, 44px); border-radius: var(--radius); background: var(--white); } .con h2 { font-size: 1.75rem; margin-bottom: 16px; } .con p { margin-bottom: 14px; font-size: 1.0625rem; } .con li { display: flex; flex-wrap: wrap; gap: 2px 20px; justify-content: space-between; padding: 14px 0; border-top: 1px solid var(--line); } .con li a { color: var(--blue); font-weight: 700; overflow-wrap: anywhere; } .con a:not(.btn):hover { text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 960px) { .story, .local ul { grid-template-columns: 1fr 1fr; } .lead, .con, .topic, .cert { grid-template-columns: minmax(0, 1fr); } .docs a { grid-template-columns: 1fr auto; } .docs b { grid-column: 1 / -1; grid-row: 2; } }
+  @media (max-width: 560px) { .views button { font-size: 1rem; } .local ul { gap: 8px; } .local li { padding: 12px; } .filters label { flex: 1 1 40%; } .filters .find { flex-basis: 100%; } .filters select { width: 100%; } .docs a { padding: 15px 18px; } }
+</style>
