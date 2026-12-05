@@ -21,6 +21,15 @@ export function liveClock(root: Element, draw: (f: Frame) => void) {
     get rate() { return speed; },
   };
 }
+/** Marks goals, cards and substitutions on the players in Pitch.astro. */
+export function paintPitch(root: Element, past: Ev[]) {
+  root.querySelectorAll<HTMLElement>(".p").forEach((p) => {
+    const s = Number(p.dataset.s); let no = Number(p.dataset.no);
+    past.filter((e) => e.k === "sub" && e.s === s).forEach((e) => { if (e.no === no) no = e.on!; });
+    p.firstElementChild!.textContent = String(no); p.classList.toggle("in", no !== Number(p.dataset.no));
+    p.classList.toggle("yc", past.some((e) => e.k === "card" && e.s === s && e.no === no)); p.classList.toggle("sc", past.some((e) => e.k === "goal" && e.s === s && e.no === no));
+  });
+}
 /** Fills any [data-s="name"] stat rows inside root. */
 export function paintStats(root: Element, min: number) {
   for (const [k, [x, y]] of Object.entries(statsAt(min))) {

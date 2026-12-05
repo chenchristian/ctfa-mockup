@@ -1,0 +1,90 @@
+[
+ {
+  "id": "molten",
+  "name": {
+   "en": "Molten",
+   "zh": "Molten"
+  },
+  "url": "https://molten.com.tw/",
+  "image": "partners/molten.webp",
+  "width": 307,
+  "height": 160
+ },
+ {
+  "id": "thsr",
+  "name": {
+   "en": "Taiwan High Speed Rail",
+   "zh": "台灣高鐵"
+  },
+  "url": "https://www.thsrc.com.tw/",
+  "image": "partners/thsr.webp",
+  "width": 339,
+  "height": 99
+ },
+ {
+  "id": "cht",
+  "name": {
+   "en": "Chunghwa Telecom",
+   "zh": "中華電信"
+  },
+  "url": "https://www.cht.com.tw/",
+  "image": "partners/cht.webp",
+  "width": 306,
+  "height": 101
+ },
+ {
+  "id": "entes",
+  "name": {
+   "en": "ENTES",
+   "zh": "ENTES"
+  },
+  "url": "https://www.entes.com.tw/",
+  "image": "partners/entes.webp",
+  "width": 184,
+  "height": 71
+ },
+ {
+  "id": "lottery",
+  "name": {
+   "en": "Taiwan Sports Lottery",
+   "zh": "台灣運彩"
+  },
+  "url": "https://www.sportslottery.com.tw/",
+  "image": "partners/lottery.webp",
+  "width": 440,
+  "height": 124
+ },
+ {
+  "id": "hospital",
+  "name": {
+   "en": "Taipei Hospital",
+   "zh": "衛生福利部臺北醫院"
+  },
+  "url": "https://www.tph.mohw.gov.tw/",
+  "image": "partners/hospital.webp",
+  "width": 440,
+  "height": 93
+ },
+ {
+  "id": "post",
+  "name": {
+   "en": "Chunghwa Post",
+   "zh": "中華郵政"
+  },
+  "url": "https://www.post.gov.tw/",
+  "image": "partners/post.webp",
+  "width": 440,
+  "height": 149
+ },
+ {
+  "id": "cpc",
+  "name": {
+   "en": "CPC Corporation, Taiwan",
+   "zh": "台灣中油"
+  },
+  "url": "https://www.cpc.com.tw/",
+  "image": "partners/cpc.webp",
+  "width": 440,
+  "height": 93
+ }
+]

@@ -26,12 +26,12 @@ export type Lang = "zh" | "en";
 export type Text = { en: string; zh: string };
 export type Score = [number, number] | null;
 export interface Club { id: string; competition: string; name: Text; short: Text; city: Text; crest: string | null }
-export interface Match { id: number; competition: string; kickoff: string; home: string; away: string; score: Score; state: string; venue: string | null }
+export interface Match { id: number; competition: string; kickoff: string; home: string; away: string; score: Score; state: string; venue: string | null; video: string | null }
 export interface Standing { competition: string; position: number; club: string; played: number; won: number; drawn: number; lost: number; gd: number; points: number }
 export interface News { id: number; date: string; category: string; title: Text; body: { en: string[]; zh: string[] }; source: string; image: string | null; width?: number; height?: number }
 export interface Player { number: number | null; position: string | null; position_name: { en: string | null; zh: string | null }; name: Text; club: string | null }
 export interface Team { id: string; name: Text; coach: string; squad_note: Text; squad: Player[] }
-export interface NationalMatch { id: string; team: string; kickoff: string; competition: Text; opponent: { name: Text }; side: string; score: Score; state: string; city: Text }
+export interface NationalMatch { id: string; team: string; kickoff: string; competition: Text; opponent: { name: Text }; side: string; watch: { name: string; url: string }[]; score: Score; state: string; city: Text }
 export interface Course { id: number; role: string; level: Text; city: { en: string | null; zh: string | null }; start: string | null; end: string | null; cancelled: boolean; source: string; seats?: number; deadline?: string; fee?: number; venue?: Text; who?: Text }
 
 export const site = siteJson;
@@ -83,7 +83,10 @@ export const venue = (id: string | null) => (venuesJson as { id: string; name: T
 export const now = new Date(site.demo_now);
 
 /** National and league matches in one shape, so one card can show both. */
-export interface Fixture { id: string; homeId?: string; awayId?: string; group: "nat" | "men" | "mulan"; comp: Text; kickoff: string; home: Side; away: Side; score: Score; place?: Text }
+export interface Fixture { id: string; homeId?: string; awayId?: string; group: "nat" | "men" | "mulan"; comp: Text; kickoff: string; home: Side; away: Side; score: Score; place?: Text; /** The full match on CTFA TV. */ video?: string; /** Where to watch it live. */ watch: { name: string; url: string }[] }
+/** CTFA's own YouTube channel. It shows the Mulan League live. Premier League live broadcasts are paused, see "paused". */
+export const ctfaTv = { name: "CTFA TV", url: "https://www.youtube.com/@CTFATV/streams" };
+export const paused = "https://www.ctfa.com.tw/index.php?option=com_content&view=article&id=8560&Itemid=7746";
 export interface Side { name: Text; crest?: string | null; code: string }
 export const TPE: Side = { name: { en: "Chinese Taipei", zh: "中華台北" }, code: "TPE" };
 export const CODES: Record<string, string> = { "Sri Lanka": "SRI", Vietnam: "VIE", Kyrgyzstan: "KGZ", Japan: "JPN", India: "IND", China: "CHN", "North Korea": "PRK", Thailand: "THA", "South Africa": "RSA", "Papua New Guinea": "PNG", Ecuador: "ECU", "South Korea": "KOR", "Northern Mariana Islands": "NMI", Macau: "MAC", Bhutan: "BHU", Singapore: "SGP", Cambodia: "CAM", Laos: "LAO", Uzbekistan: "UZB", Iran: "IRN", Australia: "AUS" };
@@ -94,9 +97,9 @@ export const fixtures: Fixture[] = [
   ...nationalMatches.map((m): Fixture => {
     const opp: Side = { name: m.opponent.name, code: CODES[m.opponent.name.en] ?? "???" };
     const home = m.side === "home";
-    return { id: m.id, group: "nat", homeId: home ? m.team : undefined, awayId: home ? undefined : m.team, comp: m.competition, kickoff: m.kickoff, home: home ? TPE : opp, away: home ? opp : TPE, score: m.score && !home ? [m.score[1], m.score[0]] : m.score, place: m.city };
+    return { id: m.id, group: "nat", homeId: home ? m.team : undefined, awayId: home ? undefined : m.team, comp: m.competition, kickoff: m.kickoff, home: home ? TPE : opp, away: home ? opp : TPE, score: m.score && !home ? [m.score[1], m.score[0]] : m.score, place: m.city, watch: m.score ? [] : m.watch };
   }),
-  ...matches.map((m): Fixture => ({ id: String(m.id), group: m.competition as "men" | "mulan", homeId: m.home, awayId: m.away, comp: competitions.find((c) => c.id === m.competition)!.name, kickoff: m.kickoff, home: clubSide(m.home), away: clubSide(m.away), score: m.score, place: venue(m.venue) })),
+  ...matches.map((m): Fixture => ({ id: String(m.id), group: m.competition as "men" | "mulan", homeId: m.home, awayId: m.away, comp: competitions.find((c) => c.id === m.competition)!.name, kickoff: m.kickoff, home: clubSide(m.home), away: clubSide(m.away), score: m.score, place: venue(m.venue), video: m.video ? `https://www.youtube.com/watch?v=${m.video}` : undefined, watch: m.competition === "mulan" && !m.score && !m.video ? [ctfaTv] : [] })),
 ].sort((a, b) => +new Date(a.kickoff) - +new Date(b.kickoff));
 
 /** All matches for the senior "women" or "men" team. */

@@ -1,15 +1,15 @@
 ---
 import Page from "../layouts/Page.astro";
 import Crest from "./Crest.astro";
+import Pitch from "./Pitch.astro";
 import { link } from "../lib/i18n";
-import { clubSide, competitions, type Lang } from "../lib/data";
-import { events, lineups, statNames, teams } from "../lib/sample-match";
+import { clubSide, competitions, ctfaTv, type Lang } from "../lib/data";
+import { events, statNames, teams } from "../lib/sample-match";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === "zh";
 const sides = teams.map(clubSide);
-const marks = events.filter((e) => e.k !== "note");
-const tabs = [["feed", zh ? "文字轉播" : "Commentary"], ["line", zh ? "先發陣容" : "Line-ups"], ["stats", zh ? "數據" : "Stats"]];
+const tabs = [["line", zh ? "先發陣容" : "Line-ups"], ["stats", zh ? "數據" : "Stats"]];
 const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` : `Sample match: ${sides[0]!.name.en} v ${sides[1]!.name.en}`;
 ---
 <Page lang={lang} path="matches/live" title={`${title} | CTFA`} description={zh ? "即時比分示範頁。" : "A sample of live match coverage."}>
@@ -22,30 +22,26 @@ const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` 
         <p class="comp">{competitions[0]!.name[lang]}</p>
         <div class="vs">{sides.map((s, i) => <div class={`team s${i}`}><Crest side={s} size={104} /><p>{s.name[lang]}</p><ul class="scorers num" data-s={i}></ul></div>)}
           <div class="mid"><p class="clk"><b></b><span class="clock num">52'</span></p><p class="nums num" aria-live="polite"><b>0</b><i>:</i><b>0</b></p></div></div>
-        <div class="line" aria-hidden="true"><span class="fill"></span>{marks.map((e) => <i class:list={[e.k, `s${e.s}`]} style={`left:${(100 * e.m) / 90}%`} data-m={e.m}></i>)}<em style="left:50%">{zh ? "中場" : "HT"}</em></div>
+        <p class="watch"><a class="btn" href={ctfaTv.url}>{zh ? "在CTFA TV收看" : "Watch on CTFA TV"}</a><span>{zh ? "正式網站會直接連到這場比賽的直播。示範連到足協的YouTube頻道。" : "On the finished site this opens the match's own broadcast. The sample opens CTFA's YouTube channel."}</span></p>
+        <div class="line" aria-hidden="true"><span class="fill"></span>{events.map((e) => <i class:list={[e.k, `s${e.s}`]} style={`left:${(100 * e.m) / 90}%`} data-m={e.m}></i>)}<em style="left:50%">{zh ? "中場" : "HT"}</em></div>
         <div class="ctrl" role="group" aria-label={zh ? "示範控制" : "Demo controls"}><button data-a="toggle" data-pause={zh ? "暫停" : "Pause"} data-play={zh ? "繼續" : "Resume"} data-again={zh ? "重播" : "Replay"}>{zh ? "暫停" : "Pause"}</button><button data-a="goal">{zh ? "跳至下一個進球" : "Skip to next goal"}</button><button data-a="speed" aria-pressed="false">{zh ? "4倍速" : "4× speed"}</button><button data-a="restart">{zh ? "從頭開始" : "Start over"}</button></div>
       </div>
     </section>
     <section class="section"><div class="wrap">
       <div class="tabs pick">{tabs.map(([k, n], i) => <button data-p={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
       <div class="cols">
-        <div class="panel feed on" data-p="feed"><h2>{tabs[0]![1]}</h2><ol></ol></div>
-        <div class="right">
-          <div class="panel" data-p="line"><h2>{tabs[1]![1]}</h2>
-            <div class="pitch">{lineups.map((l, s) => l.start.map(([n, d, w]) => <span class={`p s${s}`} data-s={s} data-no={n} style={`--d:${s ? 100 - d / 2 : d / 2}%;--w:${s ? 100 - w : w}%`}><b class="num">{n}</b></span>))}</div>
-            <div class="bench">{lineups.map((l, s) => <div><h3><i class={`s${s}`}></i>{sides[s]!.name[lang]} {l.shape}</h3><p>{zh ? "替補" : "Bench"}<span class="num">{l.bench.join("  ")}</span></p></div>)}</div></div>
-          <div class="panel" data-p="stats"><h2>{tabs[2]![1]}</h2><dl>{statNames.map(([k, n]) => <div data-s={k}><dd class="num">0</dd><dt>{n[lang]}</dt><dd class="num">0</dd><span class="meter"><i></i></span></div>)}</dl></div>
-        </div>
+        <div class="panel on" data-p="line"><h2>{tabs[0]![1]}</h2><Pitch lang={lang} /></div>
+        <div class="panel" data-p="stats"><h2>{tabs[1]![1]}</h2><dl>{statNames.map(([k, n]) => <div data-s={k}><dd class="num">0</dd><dt>{n[lang]}</dt><dd class="num">0</dd><span class="meter"><i></i></span></div>)}</dl></div>
       </div>
     </div></section>
   </div>
 </Page>
 <script>
-  import { liveClock, paintStats } from "../lib/live";
+  import { liveClock, paintPitch, paintStats } from "../lib/live";
   import { events } from "../lib/sample-match";
   const root = document.querySelector<HTMLElement>(".live")!, lang = root.dataset.lang as "en" | "zh";
   const q = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!, all = <T extends HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
-  const names = all(".team > p").map((x) => x.textContent!), nums = all(".nums b"), feed = q("ol"), flash = q(".flash");
+  const names = all(".team > p").map((x) => x.textContent!), nums = all(".nums b"), flash = q(".flash");
   const tog = q<HTMLButtonElement>('[data-a="toggle"]'), spd = q<HTMLButtonElement>('[data-a="speed"]');
   const el = (tag: string, cls: string, text: string) => { const x = document.createElement(tag); x.className = cls; x.textContent = text; return x; };
   const clock = liveClock(q(".top"), ({ min, on, full, past, score, fresh }) => {
@@ -53,19 +49,13 @@ const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` 
     root.classList.toggle("full", full); q(".fill").style.width = `${(100 * min) / 90}%`;
     score.forEach((v, i) => { if (nums[i]!.textContent !== String(v)) nums[i]!.textContent = String(v); });
     all(".line i").forEach((i) => i.classList.toggle("past", Number(i.dataset.m) <= min));
-    if (feed.children.length !== past.length) feed.replaceChildren(...[...past].reverse().map((e) => { const li = el("li", `${e.k} s${e.s}`, ""), w = el("div", "", ""); if (e.s !== null) w.append(el("em", "", names[e.s]!)); w.append(el("span", "", e[lang])); li.append(el("b", "num", `${e.m}'`), w); return li; }));
     [0, 1].forEach((s) => q(`.scorers[data-s="${s}"]`).replaceChildren(...past.filter((e) => e.k === "goal" && e.s === s).map((e) => el("li", "", lang === "zh" ? `${e.no}號 ${e.m}'` : `No. ${e.no} ${e.m}'`))));
-    all(".p").forEach((p) => {
-      const s = Number(p.dataset.s); let no = Number(p.dataset.no);
-      past.filter((e) => e.k === "sub" && e.s === s).forEach((e) => { if (e.no === no) no = e.on!; });
-      p.firstElementChild!.textContent = String(no); p.classList.toggle("in", no !== Number(p.dataset.no));
-      p.classList.toggle("yc", past.some((e) => e.k === "card" && e.s === s && e.no === no)); p.classList.toggle("sc", past.some((e) => e.k === "goal" && e.s === s && e.no === no));
-    });
+    paintPitch(root, past);
     paintStats(root, min);
     tog.textContent = full ? tog.dataset.again! : on ? tog.dataset.pause! : tog.dataset.play!;
     q<HTMLButtonElement>('[data-a="goal"]').disabled = !events.some((e) => e.k === "goal" && e.m > min + 1);
     const g = fresh.find((e) => e.k === "goal");
-    if (g) { flash.querySelector("span")!.textContent = names[g.s!]!; flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); }
+    if (g) { flash.querySelector("span")!.textContent = names[g.s]!; flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); }
   });
   const speedState = () => spd.setAttribute("aria-pressed", String(clock.rate === 4));
   speedState();
@@ -85,7 +75,8 @@ const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` 
   .clk { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 1.25rem; line-height: 1.4; } .clk b { width: 12px; height: 12px; border-radius: 50%; background: var(--beak); animation: pulse 1.4s infinite; } .full .clk b { display: none; }
   @keyframes pulse { 50% { opacity: .25; } }
   .nums { display: flex; justify-content: center; gap: .1em; font-size: clamp(4.25rem, 2rem + 8.5vw, 9.5rem); font-stretch: 118%; line-height: 1; } .nums b { font-weight: 850; min-width: .68em; } .nums i { font-style: normal; opacity: .4; }
-  .line { position: relative; height: 8px; margin: 34px 6px 30px; border-radius: 4px; background: #ffffff26; } .fill { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--sky); }
+  .watch { display: grid; justify-items: center; gap: 12px; margin-top: 22px; } .watch span { max-width: 36em; font-size: .9375rem; line-height: 1.5; color: var(--muted-dark); }
+  .line { position: relative; height: 8px; margin: 48px 6px 30px; border-radius: 4px; background: #ffffff26; } .fill { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--sky); }
   .line i { position: absolute; width: 4px; height: 18px; margin-left: -2px; border-radius: 2px; background: #ffffff60; opacity: .5; } .line i.s0 { bottom: 12px; } .line i.s1 { top: 12px; } .line i.past { opacity: 1; background: var(--white); } .line i.card.past { background: #ffd23f; } .line i.goal { width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; } .line i.goal.past { background: var(--beak); }
   .line em { position: absolute; top: 14px; translate: -50%; font-style: normal; font-size: .8125rem; line-height: 1.2; color: var(--muted-dark); }
   .ctrl { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 44px; } .ctrl button { min-height: 44px; padding: 8px 18px; border: 0; border-radius: var(--pill); background: var(--navy); color: var(--white); font-weight: 650; } .ctrl button:disabled { opacity: .45; cursor: default; background: var(--navy); color: var(--white); } .ctrl button:not(:disabled):hover, .ctrl button[aria-pressed="true"] { background: var(--white); color: var(--ink); }
@@ -96,19 +87,11 @@ const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` 
   @keyframes sweep { 0% { transform: translateX(-130%) skewX(calc(-1 * var(--slant))); } 22%, 76% { transform: translateX(0) skewX(calc(-1 * var(--slant))); } 100% { transform: translateX(130%) skewX(calc(-1 * var(--slant))); } }
   .flash p { position: absolute; inset: 0; display: grid; place-content: center; color: var(--ink); opacity: 0; } .go p { animation: word 2.6s both; } @keyframes word { 0%, 20% { opacity: 0; transform: scale(.9); } 30%, 72% { opacity: 1; transform: none; } 82%, 100% { opacity: 0; } }
   .flash b { font-size: clamp(5rem, 16vw, 14rem); font-weight: 900; font-stretch: 125%; line-height: 1; } .flash span { font-size: clamp(1.25rem, 2.4vw, 2rem); font-weight: 800; }
-  .pick { display: none; margin-bottom: 20px; } .cols { display: grid; grid-template-columns: 1fr 1.25fr; gap: 24px; align-items: start; } .right { display: grid; gap: 24px; } .panel { background: var(--white); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 32px); } .panel h2 { font-size: 1.5rem; margin-bottom: 16px; }
-  .feed :global(li) { display: grid; grid-template-columns: 3.4em 1fr; padding: 13px 0; border-top: 1px solid var(--line); line-height: 1.45; } .feed :global(li > b) { font-weight: 750; color: var(--muted); } .feed :global(em) { display: block; font-style: normal; font-size: .875rem; color: var(--muted); } .feed :global(:is(.goal, .card, .sub) span) { font-weight: 750; } .feed :global(.goal) { margin-inline: -14px; padding-inline: 14px; background: #ffe4dc; border-radius: 10px; border-color: transparent; } .feed :global(.goal :is(b, em)) { color: var(--ink); }
-  .pitch { position: relative; aspect-ratio: 105 / 68; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 50%, transparent 11.4%, #ffffff45 11.5%, #ffffff45 11.9%, transparent 12%), linear-gradient(90deg, transparent 49.8%, #ffffff45 49.8% 50.2%, transparent 50.2%), repeating-linear-gradient(90deg, var(--blue) 0 8.333%, #00479300 8.333% 16.666%), #004588; box-shadow: inset 0 0 0 2px #ffffff45; }
-  .pitch::before, .pitch::after { content: ""; position: absolute; top: 20%; height: 60%; width: 15.7%; border: 2px solid #ffffff45; } .pitch::before { left: -2px; } .pitch::after { right: -2px; }
-  .p { position: absolute; left: var(--d); top: var(--w); translate: -50% -50%; display: grid; place-items: center; width: clamp(28px, 2.6vw, 38px); aspect-ratio: 1; border-radius: 50%; font-size: .9375rem; line-height: 1; background: var(--white); color: var(--ink); z-index: 1; } .p.s1 { background: var(--ink); color: var(--white); } .p b { font-weight: 800; }
-  .p.in { box-shadow: 0 0 0 3px var(--sky); } .p::before, .p::after { position: absolute; } .p.yc::before { content: ""; right: -4px; top: -5px; width: 10px; height: 14px; border-radius: 2px; background: #ffd23f; } .p.sc::after { content: ""; left: -5px; bottom: -4px; width: 14px; height: 14px; border-radius: 50%; background: var(--beak); border: 2px solid var(--white); }
-  .bench { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; line-height: 1.5; } .bench h3 { display: flex; align-items: center; gap: 8px; font-size: 1rem; } .bench i { width: 16px; height: 16px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--ink); } .bench i.s1 { background: var(--ink); } .bench p { color: var(--muted); font-size: .9375rem; } .bench span { margin-left: 10px; white-space: pre-wrap; font-weight: 650; color: var(--ink); }
+  .pick { display: none; margin-bottom: 20px; } .cols { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; align-items: start; } .panel { background: var(--white); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 32px); } .panel h2 { font-size: 1.5rem; margin-bottom: 16px; }
   dl { display: grid; gap: 16px; } dl div { display: grid; grid-template-columns: 4em 1fr 4em; gap: 6px; text-align: center; line-height: 1.3; } dt { color: var(--muted); } dd { font-weight: 800; font-size: 1.125rem; } dd:first-child { text-align: left; } dd:nth-of-type(2) { text-align: right; } .meter { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: var(--ink); overflow: hidden; } .meter i { display: block; height: 100%; background: var(--blue); border-right: 3px solid var(--white); transition: width .4s; }
-  @media (max-width: 900px) { .pick { display: flex; } .cols, .right { grid-template-columns: minmax(0, 1fr); gap: 0; } .panel { display: none; } .panel.on { display: block; } .section { padding-top: 24px; } }
+  @media (max-width: 900px) { .pick { display: flex; } .cols { grid-template-columns: minmax(0, 1fr); gap: 0; } .panel { display: none; } .panel.on { display: block; } .section { padding-top: 24px; } }
   @media (max-width: 560px) {
     .team :global(img) { width: 64px; height: 64px; } .team :global(.code) { --s: 64px !important; } .ctrl { margin-top: 38px; }
-    .pitch { aspect-ratio: 68 / 100; background: radial-gradient(circle at 50%, transparent 16%, #ffffff45 16.2%, #ffffff45 16.8%, transparent 17%), linear-gradient(transparent 49.8%, #ffffff45 49.8% 50.2%, transparent 50.2%), repeating-linear-gradient(var(--blue) 0 8.333%, #00479300 8.333% 16.666%), #004588; } .p { left: var(--w); top: var(--d); width: 34px; }
-    .pitch::before, .pitch::after { left: 20%; width: 60%; height: 15%; right: auto; } .pitch::before { top: -2px; } .pitch::after { top: auto; bottom: -2px; } .bench { grid-template-columns: 1fr; }
   }
   @media (prefers-reduced-motion: reduce) { .flash { display: none; } }
 </style>

@@ -8,7 +8,7 @@ export const places: Place[] = [
   { en: "Request a certificate", zh: "申請成績或參賽證明", path: "about/?view=contact#certificate", words: "certificate result participation record receipt 證明 獎狀 成績 秩序冊 收據", task: true },
   { en: "Report a concern", zh: "通報與求助", path: "about/?view=safety", words: "abuse harassment child safety safeguarding bullying help 性騷擾 性侵害 兒少 霸凌 保護 通報 申訴", task: true },
   { en: "Schoolchildren's Cup schedule", zh: "全國學童盃賽程", path: "play/schoolchildrens-cup", words: "school U12 finals primary 學童盃 國小 總決賽", task: true },
-  { en: "Live match (sample)", zh: "即時賽況（示範）", path: "matches/live", words: "live score commentary 直播 比分" },
+  { en: "Live match (sample)", zh: "即時賽況（示範）", path: "matches/live", words: "live score line-ups stats 直播 比分 陣容 數據" },
   { en: "Fixtures", zh: "賽程", path: "matches", words: "match schedule 比賽" },
   { en: "Results", zh: "賽果", path: "matches/?view=results", words: "score 比分" },
   { en: "League tables", zh: "積分榜", path: "matches/?view=tables", words: "standings ranking 戰績 排名" },

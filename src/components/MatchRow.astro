@@ -12,7 +12,7 @@ const win = f.score && (f.score[0] > f.score[1] ? 0 : f.score[0] < f.score[1] ? 
   <span class:list={["side", "h", { lost: win === 1 }]}><span class="n">{f.home.name[lang]}</span><Crest side={f.home} size={32} /></span>
   <span class:list={["mid", "num", st]}>{f.score ? <><b>{f.score[0]}</b><i>:</i><b>{f.score[1]}</b></> : st === "soon" ? (zh ? "對" : "v") : (zh ? "待公布" : "Awaiting score")}</span>
   <span class:list={["side", "a", { lost: win === 0 }]}><Crest side={f.away} size={32} /><span class="n">{f.away.name[lang]}</span></span>
-  <span class="meta"><span>{f.comp[lang]}</span><span>{f.place?.[lang]}</span></span>
+  <span class="meta"><span>{f.comp[lang]}{f.video && <em>{zh ? "全場錄影" : "Full match"}</em>}</span><span>{f.place?.[lang]}</span></span>
 </a>
 <style>
   .row { display: grid; grid-template-columns: 62px 1fr 92px 1fr 270px; align-items: center; gap: 14px; padding: 13px 22px; background: var(--white); line-height: 1.35; }
@@ -22,6 +22,7 @@ const win = f.score && (f.score[0] > f.score[1] ? 0 : f.score[0] < f.score[1] ? 
   .lost .n { font-weight: 500; color: var(--muted); }
   .mid { text-align: center; font-weight: 650; color: var(--muted); font-size: .9375rem; }
   .done { display: flex; justify-content: center; gap: 7px; font-size: 1.375rem; color: var(--ink); } .done b { font-weight: 850; min-width: .7em; } i { font-style: normal; opacity: .4; }
+  em { display: flex; align-items: center; gap: 6px; font-style: normal; font-weight: 700; color: var(--blue); white-space: nowrap; } em::before { content: ""; border-left: 8px solid var(--beak); border-block: 5px solid transparent; }
   .meta { display: grid; font-size: .875rem; color: var(--muted); padding-left: 18px; border-left: 1px solid var(--line); } .nat .meta span:first-child { color: var(--blue); font-weight: 700; }
   @media (max-width: 960px) {
     .row { grid-template-columns: 1fr auto; gap: 8px 14px; padding: 16px 18px; }

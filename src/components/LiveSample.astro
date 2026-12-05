@@ -1,5 +1,6 @@
 ---
 import Crest from "./Crest.astro";
+import Pitch from "./Pitch.astro";
 import { link } from "../lib/i18n";
 import { clubSide, type Lang } from "../lib/data";
 import { statNames, teams } from "../lib/sample-match";
@@ -21,37 +22,30 @@ const stats = statNames.filter(([k]) => ["pos", "shots", "corners"].includes(k))
       </div>
       <dl>{stats.map(([k, n]) => <div data-s={k}><dd class="num">0</dd><dt>{n[lang]}</dt><dd class="num">0</dd><span class="meter"><i></i></span></div>)}</dl>
     </div>
-    <div class="feed">
-      <ol></ol>
+    <div class="side"><h3>{zh ? "先發陣容" : "Line-ups"}</h3>
+      <Pitch lang={lang} />
       <div class="ctrl"><button class="btn ghost" data-pause={zh ? "暫停" : "Pause"} data-play={zh ? "繼續" : "Resume"} data-again={zh ? "重播" : "Replay"}>{zh ? "暫停" : "Pause"}</button><a class="more" href={link(lang, "matches/live")}>{zh ? "完整即時賽況" : "Full live coverage"}</a></div>
     </div>
   </div>
 </div></section>
 <script>
-  import { liveClock, paintStats } from "../lib/live";
+  import { liveClock, paintPitch, paintStats } from "../lib/live";
   const root = document.querySelector<HTMLElement>(".live")!, lang = root.dataset.lang as "en" | "zh";
   const q = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
-  const feed = q("ol"), btn = q<HTMLButtonElement>(".ctrl button"), names = [...root.querySelectorAll(".score p > span:last-child")].map((x) => x.textContent!);
+  const btn = q<HTMLButtonElement>(".ctrl button");
   const clock = liveClock(root, ({ min, on, full, past, score }) => {
     q(".clock").textContent = full ? (lang === "zh" ? "完賽" : "Full time") : `${min}'`;
     root.classList.toggle("full", full);
     score.forEach((v, s) => { const el = q(`[data-g="${s}"]`); if (el.textContent !== String(v)) el.textContent = String(v); });
-    const key = past.filter((e) => e.k !== "note");
-    if (feed.children.length !== key.length) feed.replaceChildren(...[...key].reverse().map((e) => {
-      const li = document.createElement("li"); li.className = e.k;
-      const b = document.createElement("b"); b.textContent = `${e.m}'`; b.className = "num";
-      const t = document.createElement("em"); t.textContent = names[e.s!]!;
-      const p = document.createElement("span"); p.textContent = e[lang];
-      const w = document.createElement("div"); w.append(t, p); li.append(b, w); return li;
-    }));
+    paintPitch(root, past);
     paintStats(root, min);
     btn.textContent = full ? btn.dataset.again! : on ? btn.dataset.pause! : btn.dataset.play!;
   });
   btn.addEventListener("click", () => clock.toggle());
 </script>
 <style>
-  .grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; }
-  .board, .feed { background: var(--navy); border-radius: var(--radius); padding: clamp(22px, 3vw, 40px); }
+  .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; }
+  .board, .side { background: var(--navy); border-radius: var(--radius); padding: clamp(22px, 3vw, 40px); }
   .board { display: flex; flex-direction: column; justify-content: space-evenly; gap: 20px; }
   .state { display: flex; justify-content: center; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; }
   .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--beak); animation: pulse 1.4s infinite; }
@@ -66,12 +60,7 @@ const stats = statNames.filter(([k]) => ["pos", "shots", "corners"].includes(k))
   dt { color: var(--muted-dark); } dd { font-weight: 750; } dd:first-child { text-align: left; } dd:nth-of-type(2) { text-align: right; }
   .meter { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: #ffffff30; overflow: hidden; }
   .meter i { display: block; height: 100%; background: var(--sky); transition: width .4s; }
-  .feed { display: flex; flex-direction: column; }
-  .feed ol { flex: 1; min-height: 470px; }
-  .feed :global(li) { display: grid; grid-template-columns: 3.2em 1fr; padding: 12px 0; border-bottom: 1px solid #ffffff20; line-height: 1.4; }
-  .feed :global(li b) { font-weight: 750; color: var(--muted-dark); }
-  .feed :global(li em) { display: block; font-style: normal; font-size: .875rem; color: var(--muted-dark); }
-  .feed :global(li.goal span) { font-weight: 750; } .feed :global(li.goal b) { color: var(--beak); }
+  .side h3 { margin-bottom: 16px; font-size: 1.25rem; }
   .ctrl { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; margin-top: 22px; }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .feed ol { min-height: 500px; } }
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
