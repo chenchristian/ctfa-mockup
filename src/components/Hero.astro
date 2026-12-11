@@ -19,7 +19,7 @@ const units = zh ? ["天", "時", "分", "秒"] : ["days", "hours", "min", "sec"
       <dl class="count num" data-kickoff={next.kickoff} data-now={now.toISOString()} aria-label={zh ? "距離開賽" : "Time to kick-off"}>
         {units.map((u) => <div><dd>00</dd><dt>{u}</dt></div>)}
       </dl>
-      <div class="acts"><a class="btn" href={link(lang, `matches/${next.id}`)}>{zh ? "賽事資訊" : "Match centre"}</a><a class="btn ghost" href={link(lang, "teams/women")}>{zh ? "球員名單" : "Meet the squad"}</a></div>
+      <div class="acts"><a class="btn" href={link(lang, `matches/${next.id}`)}>{zh ? "賽事資訊" : "Match center"}</a><a class="btn ghost" href={link(lang, "teams/women")}>{zh ? "球員名單" : "Meet the squad"}</a></div>
     </div>
   </div>
 </section>

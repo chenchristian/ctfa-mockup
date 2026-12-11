@@ -26,7 +26,7 @@ const title = zh ? `${f.home.name.zh} 對 ${f.away.name.zh}` : `${f.home.name.en
 ---
 <Page lang={lang} path={`matches/${f.id}`} title={`${title} | CTFA`} description={`${f.comp[lang]}, ${full}`}>
   <section class="top dark"><div class="wrap">
-    <a class="back" href={href(lang, `matches/?comp=${f.group}`)}>{zh ? "返回賽事中心" : "Back to match centre"}</a>
+    <a class="back" href={href(lang, `matches/?comp=${f.group}`)}>{zh ? "返回賽事中心" : "Back to match center"}</a>
     <h1 class="sr">{title}</h1>
     <p class="comp">{f.comp[lang]}</p>
     <div class="vs">{sides.map((s, i) => <p class:list={["team", `s${i}`]}><Crest side={s} size={104} /><span>{s.name[lang]}</span></p>)}

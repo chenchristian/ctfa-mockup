@@ -17,16 +17,16 @@ const heading = (d: string) => new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", {
 const comps = [["all", zh ? "全部賽事" : "All matches"], ["nat", zh ? "國家代表隊" : "National teams"], ["men", zh ? "企業甲級" : "Premier League"], ["mulan", zh ? "木蘭聯賽" : "Mulan League"], ["second", zh ? "乙級聯賽" : "Second division"], ["youth", zh ? "青年與五人制" : "Youth and futsal"]];
 const [h, a] = [clubSide(teams[0]), clubSide(teams[1])];
 ---
-<Page lang={lang} path="matches" title={zh ? "賽事中心 | CTFA" : "Match centre | CTFA"} description={zh ? "賽程、賽果、積分榜與即時比分。" : "Fixtures, results, tables and live scores."}>
+<Page lang={lang} path="matches" title={zh ? "賽事中心 | CTFA" : "Match center | CTFA"} description={zh ? "賽程、賽果、積分榜與即時比分。" : "Fixtures, results, tables and live scores."}>
   <section class="top dark"><div class="wrap">
-    <h1>{zh ? "賽事中心" : "Match centre"}</h1>
+    <h1>{zh ? "賽事中心" : "Match center"}</h1>
     <a class="now" href={link(lang, "matches/live")} data-lang={lang}>
       <span class="lv"><b></b><span class="clock num">52'</span></span>
       <span class="tm">{h.name[lang]}<Crest side={h} size={36} /></span><span class="sc num"><b>0</b>:<b>0</b></span><span class="tm"><Crest side={a} size={36} />{a.name[lang]}</span>
       <span class="sample">{zh ? "示範比賽" : "Sample match"}</span>
     </a>
   </div></section>
-  <section class="centre"><div class="wrap">
+  <section class="center"><div class="wrap">
     <div class="views" role="group" aria-label={zh ? "檢視" : "View"}>{[["fixtures", zh ? "賽程" : "Fixtures"], ["results", zh ? "賽果" : "Results"], ["tables", zh ? "積分榜" : "Tables"], ["calendar", zh ? "行事曆" : "Calendar"]].map(([k, n], i) => <button data-view={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
     <div class="filters">
       <div class="tabs">{comps.map(([k, n], i) => <button data-comp={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
@@ -111,7 +111,7 @@ const [h, a] = [clubSide(teams[0]), clubSide(teams[1])];
   .lv { display: flex; align-items: center; gap: 8px; min-width: 3.6em; } .lv b { width: 10px; height: 10px; border-radius: 50%; background: var(--beak); animation: pulse 1.4s infinite; } .full .lv b { display: none; }
   @keyframes pulse { 50% { opacity: .25; } }
   .tm { display: flex; align-items: center; gap: 10px; } .sc { font-size: 1.75rem; font-weight: 850; line-height: 1; display: flex; gap: 6px; }
-  .centre { padding-bottom: var(--section); }
+  .center { padding-bottom: var(--section); }
   .filters { display: flex; flex-wrap: wrap; gap: 14px 24px; justify-content: space-between; align-items: center; margin-block: 28px 8px; }
   .day h2, .tables h2 { font-size: 1.1875rem; font-stretch: 100%; margin: 36px 0 12px; } .day ul { border-radius: var(--radius); overflow: hidden; } .day li + li { border-top: 1px solid var(--line); }
   .none { margin-top: 36px; padding: 40px; border-radius: var(--radius); background: var(--white); font-size: 1.125rem; } .load { margin-top: 32px; }

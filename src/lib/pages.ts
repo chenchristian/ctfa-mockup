@@ -3,7 +3,7 @@ import type { Text } from "./data";
 export interface Place extends Text { path: string; words: string; task?: boolean }
 export const places: Place[] = [
   { en: "Find football near you", zh: "尋找附近的足球", path: "play/#finder", words: "club county local start playing 俱樂部 縣市 球隊 踢球", task: true },
-  { en: "Find a coach or referee course", zh: "查詢教練或裁判講習", path: "learn", words: "licence license course 證照 講習 報名", task: true },
+  { en: "Find a coach or referee course", zh: "查詢教練或裁判講習", path: "learn", words: "license licence course 證照 講習 報名", task: true },
   { en: "Continuing education", zh: "增能與回流講習", path: "learn/?kind=cpd", words: "refresher renew hours 進修 時數 展延 回流 增能", task: true },
   { en: "Request a certificate", zh: "申請成績或參賽證明", path: "about/?view=contact#certificate", words: "certificate result participation record receipt 證明 獎狀 成績 秩序冊 收據", task: true },
   { en: "Report a concern", zh: "通報與求助", path: "about/?view=safety", words: "abuse harassment child safety safeguarding bullying help 性騷擾 性侵害 兒少 霸凌 保護 通報 申訴", task: true },
@@ -18,7 +18,7 @@ export const places: Place[] = [
   { en: "Disciplinary decisions", zh: "紀律處分公告", path: "news/?view=notices&type=discipline", words: "ban suspension appeal 禁賽 紅黃牌 申訴" },
   { en: "School and grassroots cups", zh: "學校與基層賽事", path: "play/#cups", words: "tournament youth 少年盃 青少年盃 青年盃" },
   { en: "Football festivals", zh: "足球節", path: "play/#festivals", words: "children family girls 親子 幼兒 女孩" },
-  { en: "Coach licences", zh: "教練證照", path: "learn/?view=pathway#coaches", words: "license pathway 證照 D級 C級 B級 A級" },
+  { en: "Coach licenses", zh: "教練證照", path: "learn/?view=pathway#coaches", words: "license pathway 證照 D級 C級 B級 A級" },
   { en: "Referee grades", zh: "裁判級別", path: "learn/?view=pathway#referees", words: "pathway 裁判證" },
   { en: "International referees", zh: "國際裁判", path: "learn/?view=pathway#international", words: "FIFA referee list 國際助理裁判" },
   { en: "Document library", zh: "文件資料庫", path: "about/?view=documents", words: "finance minutes statutes rules FIFA AFC 財報 會議紀錄 章程 規章" },

@@ -17,7 +17,7 @@ const title = zh ? `示範比賽 ${sides[0]!.name.zh} 對 ${sides[1]!.name.zh}` 
     <section class="top dark">
       <div class="flash" aria-hidden="true"><i></i><i></i><i></i><p><b>{zh ? "進球" : "GOAL"}</b><span></span></p></div>
       <div class="wrap">
-        <div class="bar"><a class="back" href={link(lang, "matches")}>{zh ? "返回賽事中心" : "Back to match centre"}</a><span class="sample">{zh ? "示範比賽，內容為虛構" : "Sample match, invented events"}</span></div>
+        <div class="bar"><a class="back" href={link(lang, "matches")}>{zh ? "返回賽事中心" : "Back to match center"}</a><span class="sample">{zh ? "示範比賽，內容為虛構" : "Sample match, invented events"}</span></div>
         <h1 class="sr">{title}</h1>
         <p class="comp">{competitions[0]!.name[lang]}</p>
         <div class="vs">{sides.map((s, i) => <div class={`team s${i}`}><Crest side={s} size={104} /><p>{s.name[lang]}</p><ul class="scorers num" data-s={i}></ul></div>)}

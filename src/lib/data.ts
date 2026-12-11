@@ -51,7 +51,7 @@ export const nationalMatches = nationalJson as unknown as NationalMatch[];
 export interface OtherTeam { id: string; group: string; name: Text; coach: Text | null; updates: { date: string; title: Text }[]; results: { month: string; competition: Text; opponent: Text; score: [number, number] }[] }
 export const otherTeams = othersJson as unknown as OtherTeam[];
 export const courses = coursesJson as Course[];
-/** Continuing education: short sessions that count towards keeping a licence. */
+/** Continuing education: short sessions that count toward keeping a license. */
 export interface Cpd extends Omit<Course, "level" | "city"> { title: Text; city: Text; hours?: number }
 export const cpd = cpdJson as Cpd[];
 /** FIFA's 2026 list of referees from Taiwan. */

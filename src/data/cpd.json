@@ -23,7 +23,7 @@
       "zh": "台中潛立方（室內會議室）"
     },
     "who": {
-      "en": "Anyone with a CTFA referee licence",
+      "en": "Anyone with a CTFA referee license",
       "zh": "持有足協各級裁判證者"
     }
   },
@@ -76,7 +76,7 @@
     },
     "hours": 16,
     "who": {
-      "en": "Anyone with a CTFA coach or referee licence",
+      "en": "Anyone with a CTFA coach or referee license",
       "zh": "持有足協教練或裁判證照者"
     }
   },
@@ -105,7 +105,7 @@
     },
     "hours": 16,
     "who": {
-      "en": "Anyone with a CTFA coach or referee licence",
+      "en": "Anyone with a CTFA coach or referee license",
       "zh": "持有足協教練或裁判證照者"
     }
   },
@@ -303,7 +303,7 @@
     "seats": 40,
     "deadline": "2026-04-30",
     "who": {
-      "en": "Anyone with a CTFA referee licence",
+      "en": "Anyone with a CTFA referee license",
       "zh": "持有足協各級裁判證者"
     }
   },
@@ -349,7 +349,7 @@
     "seats": 30,
     "deadline": "2026-04-08",
     "who": {
-      "en": "Anyone with a CTFA referee licence",
+      "en": "Anyone with a CTFA referee license",
       "zh": "持有足協各級裁判證者"
     }
   },

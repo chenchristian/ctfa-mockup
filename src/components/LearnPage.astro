@@ -5,30 +5,30 @@ import { courses, courseState, cpd, documents, docTypes, money, referees, type C
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === "zh";
-// INVENTED, so the sign-up can be shown: every real licence course had stopped taking entries on the demo date.
-const sample: Course = { id: 0, role: "coach", level: { en: "CTFA D Licence", zh: "CTFA D級" }, city: { en: "New Taipei", zh: "新北市" }, start: "2027-01-15", end: "2027-01-17", cancelled: false, source: "", seats: 24, deadline: "2026-12-31", fee: 1500, venue: { en: "Sample venue", zh: "示範場地" }, who: { en: "Aged 20 or over, high school graduate", zh: "年滿20歲，高中以上畢業" } };
+// INVENTED, so the sign-up can be shown: every real license course had stopped taking entries on the demo date.
+const sample: Course = { id: 0, role: "coach", level: { en: "CTFA D License", zh: "CTFA D級" }, city: { en: "New Taipei", zh: "新北市" }, start: "2027-01-15", end: "2027-01-17", cancelled: false, source: "", seats: 24, deadline: "2026-12-31", fee: 1500, venue: { en: "Sample venue", zh: "示範場地" }, who: { en: "Aged 20 or over, high school graduate", zh: "年滿20歲，高中以上畢業" } };
 const order: CourseState[] = ["open", "closed", "running", "finished", "cancelled"];
 type Row = Course | Cpd;
 const isCpd = (c: Row): c is Cpd => "title" in c;
 const list = [sample, ...courses, ...cpd].sort((a, b) => order.indexOf(courseState(a)) - order.indexOf(courseState(b)) || (b.start ?? "").localeCompare(a.start ?? ""));
-const label: Record<CourseState, string> = zh ? { open: "報名中", closed: "報名截止", running: "進行中", finished: "已結束", cancelled: "已取消" } : { open: "Open", closed: "Entries closed", running: "Under way", finished: "Finished", cancelled: "Cancelled" };
+const label: Record<CourseState, string> = zh ? { open: "報名中", closed: "報名截止", running: "進行中", finished: "已結束", cancelled: "已取消" } : { open: "Open", closed: "Entries closed", running: "Under way", finished: "Finished", cancelled: "Canceled" };
 const d = (x: string) => day(lang, `${x}T12:00:00+08:00`);
 const roleName = (c: Row) => (c.role === "referee" ? (zh ? "裁判" : "Referee") : zh ? "教練" : "Coach");
 const name = (c: Row) => isCpd(c) ? c.title[lang] : (zh ? `${c.level.zh}${c.role === "referee" ? "裁判" : "教練"}講習` : `${c.role === "referee" ? "Referee" : "Coach"}, ${c.level.en}`);
 const cities = [...new Map(list.filter((c) => c.city.en).map((c) => [c.city.en, c.city[lang]])).entries()];
-const coach = zh ? [["D級", "年滿20歲，高中以上畢業。3天課程。", "NT$300 (~US$10)"], ["C級", "持有D級滿一年。", "NT$1,000 (~US$32)"], ["B級", "", "NT$1,000 (~US$32)"], ["A級", "", "NT$1,000 (~US$32)"], ["Pro級", "", "NT$1,000 (~US$32)"]] : [["D Licence", "Aged 20 or over, high school graduate. A three-day course.", "NT$300 (~US$10)"], ["C Licence", "After holding a D Licence for a year.", "NT$1,000 (~US$32)"], ["B Licence", "", "NT$1,000 (~US$32)"], ["A Licence", "", "NT$1,000 (~US$32)"], ["Pro Licence", "", "NT$1,000 (~US$32)"]];
+const coach = zh ? [["D級", "年滿20歲，高中以上畢業。3天課程。", "NT$300 (~US$10)"], ["C級", "持有D級滿一年。", "NT$1,000 (~US$32)"], ["B級", "", "NT$1,000 (~US$32)"], ["A級", "", "NT$1,000 (~US$32)"], ["Pro級", "", "NT$1,000 (~US$32)"]] : [["D License", "Aged 20 or over, high school graduate. A three-day course.", "NT$300 (~US$10)"], ["C License", "After holding a D License for a year.", "NT$1,000 (~US$32)"], ["B License", "", "NT$1,000 (~US$32)"], ["A License", "", "NT$1,000 (~US$32)"], ["Pro License", "", "NT$1,000 (~US$32)"]];
 const ref = zh ? [["D級", "15至17歲的入門級別。", "NT$300 (~US$10)"], ["C級", "年滿18歲，高中以上畢業。", "NT$500 (~US$16)"], ["B級", "持有C級滿兩年，並有執法經驗。", "NT$1,000 (~US$32)"], ["A級", "持有B級滿三年，並有執法經驗。", "NT$1,000 (~US$32)"]] : [["Grade D", "The starting point for ages 15 to 17.", "NT$300 (~US$10)"], ["Grade C", "Aged 18 or over, high school graduate.", "NT$500 (~US$16)"], ["Grade B", "After two years at Grade C, with match experience.", "NT$1,000 (~US$32)"], ["Grade A", "After three years at Grade B, with match experience.", "NT$1,000 (~US$32)"]];
-const ladders = [["coaches", zh ? "教練證照" : "Coach licences", coach], ["referees", zh ? "裁判級別" : "Referee grades", ref]] as const;
+const ladders = [["coaches", zh ? "教練證照" : "Coach licenses", coach], ["referees", zh ? "裁判級別" : "Referee grades", ref]] as const;
 const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find((t) => t.id === k)!.name[lang], docs: documents.filter((x) => x.type === k) }));
 ---
-<Page lang={lang} path="learn" title={zh ? "教練與裁判 | CTFA" : "Coaches & Referees | CTFA"} description={zh ? "講習查詢、證照制度與資源下載。" : "Courses, licence pathways and resources."}>
+<Page lang={lang} path="learn" title={zh ? "教練與裁判 | CTFA" : "Coaches & Referees | CTFA"} description={zh ? "講習查詢、證照制度與資源下載。" : "Courses, license pathways and resources."}>
   <section class="top dark"><div class="wrap"><h1>{zh ? "教練與裁判" : "Coaches & Referees"}</h1></div></section>
   <section class="body"><div class="wrap">
     <div class="views" role="group" aria-label={zh ? "檢視" : "View"}>{[["courses", zh ? "講習查詢" : "Courses"], ["pathway", zh ? "證照制度" : "Pathway"], ["resources", zh ? "資源下載" : "Resources"]].map(([k, n], i) => <button data-view={k} aria-pressed={i === 0 ? "true" : "false"}>{n}</button>)}</div>
 
     <div data-pane="courses">
-      <div class="tabs kind" role="group" aria-label={zh ? "講習種類" : "Kind of course"}><button data-k="licence" aria-pressed="true">{zh ? "證照講習" : "Licence courses"}</button><button data-k="cpd" aria-pressed="false">{zh ? "增能與回流講習" : "Continuing education"}</button></div>
-      <p class="why" hidden>{zh ? "已持有證照？這些短期研習可累積換證所需時數。" : "Already hold a licence? These short sessions count towards the hours you need to keep it."}</p>
+      <div class="tabs kind" role="group" aria-label={zh ? "講習種類" : "Kind of course"}><button data-k="license" aria-pressed="true">{zh ? "證照講習" : "License courses"}</button><button data-k="cpd" aria-pressed="false">{zh ? "增能與回流講習" : "Continuing education"}</button></div>
+      <p class="why" hidden>{zh ? "已持有證照？這些短期研習可累積換證所需時數。" : "Already hold a license? These short sessions count toward the hours you need to keep it."}</p>
       <div class="filters">
         <div class="tabs role"><button data-r="" aria-pressed="true">{zh ? "全部" : "All"}</button><button data-r="coach" aria-pressed="false">{zh ? "教練" : "Coaches"}</button><button data-r="referee" aria-pressed="false">{zh ? "裁判" : "Referees"}</button></div>
         <label><span class="sr">{zh ? "縣市" : "County"}</span><select class="field city"><option value="">{zh ? "所有縣市" : "All counties"}</option>{cities.map(([en, t]) => <option value={en!}>{t}</option>)}</select></label>
@@ -36,10 +36,10 @@ const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find
       </div>
       <p class="count" role="status" data-one={zh ? "個講習" : "course"} data-many={zh ? "個講習" : "courses"}></p>
       <ul class="courses">{list.map((c) => { const st = courseState(c); return (
-        <li data-k={isCpd(c) ? "cpd" : "licence"} data-r={c.role} data-city={c.city.en} data-state={st} class:list={[st]}>
+        <li data-k={isCpd(c) ? "cpd" : "license"} data-r={c.role} data-city={c.city.en} data-state={st} class:list={[st]}>
           <p class="line"><span class="st">{label[st]}</span><span>{roleName(c)}</span>{c.id === 0 && <span class="sample">{zh ? "示範講習" : "Sample course"}</span>}</p>
           <h2>{name(c)}</h2>
-          <dl><div><dt>{zh ? "日期" : "Dates"}</dt><dd>{c.start ? (c.start === c.end ? d(c.start) : zh ? `${d(c.start)} 至 ${d(c.end!)}` : `${d(c.start)} to ${d(c.end!)}`) : zh ? "已取消" : "Cancelled"}</dd></div>
+          <dl><div><dt>{zh ? "日期" : "Dates"}</dt><dd>{c.start ? (c.start === c.end ? d(c.start) : zh ? `${d(c.start)} 至 ${d(c.end!)}` : `${d(c.start)} to ${d(c.end!)}`) : zh ? "已取消" : "Canceled"}</dd></div>
             <div><dt>{zh ? "地點" : "Where"}</dt><dd>{[c.city[lang], c.venue?.[lang]].filter(Boolean).join(zh ? "，" : ", ")}</dd></div>
             {c.who && <div><dt>{zh ? "資格" : "Who"}</dt><dd>{c.who[lang]}</dd></div>}
             {isCpd(c) && c.hours && <div><dt>{zh ? "時數" : "Counts for"}</dt><dd>{zh ? `${c.hours}小時` : `${c.hours} ${c.hours === 1 ? "hour" : "hours"}`}</dd></div>}
@@ -53,10 +53,10 @@ const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find
 
     <div data-pane="pathway" hidden>{ladders.map(([id, title, steps]) => (
       <section class="ladder" id={id}><h2>{title}</h2><ol style={`--n:${steps.length}`}>{steps.map(([n, t, fee], i) => <li style={`--i:${i}`}><div><h3>{n}</h3>{t && <p>{t}</p>}<p class="fee"><span>{zh ? "註冊年費" : "Yearly registration"}</span>{fee}</p></div></li>)}</ol></section>))}
-      <div class="renew"><h2>{zh ? "延長你的裁判證" : "Keeping your referee licence"}</h2><p>{zh ? "四年內累積48小時以上的專業進修，且每年至少6小時。請在到期前3至6個月提出展延申請。" : "Complete at least 48 hours of continuing education over four years, with at least 6 hours each year. Apply to renew three to six months before your licence runs out."}</p><a class="btn blue" href={href(lang, "learn/?kind=cpd")}>{zh ? "查詢增能講習" : "Find a session"}</a></div>
+      <div class="renew"><h2>{zh ? "延長你的裁判證" : "Keeping your referee license"}</h2><p>{zh ? "四年內累積48小時以上的專業進修，且每年至少6小時。請在到期前3至6個月提出展延申請。" : "Complete at least 48 hours of continuing education over four years, with at least 6 hours each year. Apply to renew three to six months before your license runs out."}</p><a class="btn blue" href={href(lang, "learn/?kind=cpd")}>{zh ? "查詢增能講習" : "Find a session"}</a></div>
       <section class="intl" id="international"><h2>{zh ? "國際裁判" : "International referees"}</h2><p>{zh ? "2026年，台灣有15位裁判列入國際足總名單，可執法國際賽事。" : "Fifteen referees from Taiwan are on FIFA's 2026 list, which lets them take charge of international matches."}</p>
         <dl>{referees.groups.map((g) => <div><dt>{g.name[lang]}</dt><dd>{g.people.map((p) => <span>{p[lang]}</span>)}</dd></div>)}</dl><a class="more" href={referees.source}>{zh ? "查看名單公告" : "See the official list"}</a></section>
-      <p class="hint">{zh ? "資格整理自足協2026年講習公告，年費取自註冊系統。B級以上教練的報名資格請洽足協教練組。" : "Entry rules come from CTFA's 2026 course notices, and fees from its registration system. For coaching licences from B upwards, ask CTFA's coaching team about entry rules."}</p>
+      <p class="hint">{zh ? "資格整理自足協2026年講習公告，年費取自註冊系統。B級以上教練的報名資格請洽足協教練組。" : "Entry rules come from CTFA's 2026 course notices, and fees from its registration system. For coaching licenses from B upwards, ask CTFA's coaching team about entry rules."}</p>
     </div>
 
     <div data-pane="resources" hidden><div class="res">{groups.map((g) => <section><h2>{g.name}</h2><ul>{g.docs.map((x) => <li><a href={x.source}><b>{x.title[lang]}</b>{x.date && <time datetime={x.date}>{date(lang, x.date)}</time>}</a></li>)}</ul></section>)}</div><p class="hint">{zh ? "文件連結至足協現有網站。" : "Documents open on CTFA's current site and are in Chinese."}</p></div>
@@ -76,7 +76,7 @@ const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find
 </Page>
 <script>
   import { views } from "../lib/views";
-  let kind = new URL(location.href).searchParams.get("kind") === "cpd" ? "cpd" : "licence";
+  let kind = new URL(location.href).searchParams.get("kind") === "cpd" ? "cpd" : "license";
   const show = views("courses", () => (kind === "cpd" ? "kind=cpd" : ""));
   const $$ = <T extends HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)], q = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
   let role = ""; const city = q<HTMLSelectElement>(".city"), st = q<HTMLSelectElement>(".state"), count = q(".count");

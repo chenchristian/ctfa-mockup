@@ -12,7 +12,7 @@ const json = async (n) => JSON.parse(await readFile(new URL(n, from), "utf8"));
 
 for (const dir of ["photos/", "crests/", "partners/"]) await mkdir(new URL(dir, pub), { recursive: true });
 
-// Photos marked ©AINAGOC (Asian Games organisers). Kept off the site until CTFA confirms they may be used.
+// Photos marked ©AINAGOC (Asian Games organizers). Kept off the site until CTFA confirms they may be used.
 const HOLD = [8479, 8491];
 // Photos CTFA saved sideways: degrees to turn them.
 const TURN = {};
@@ -49,7 +49,7 @@ for (const [id, ext, en, zh, url] of PARTNERS) {
 }
 await writeFile(new URL("partners.json", data), JSON.stringify(partners, null, 1));
 
-// CTFA's logo file is white on solid blue. Turn the blue transparent so it sits on any dark colour.
+// CTFA's logo file is white on solid blue. Turn the blue transparent so it sits on any dark color.
 const logo = sharp(decodeURIComponent(new URL("ctfa-logo.png", raw).pathname)).ensureAlpha();
 const { data: px, info } = await logo.raw().toBuffer({ resolveWithObject: true });
 for (let i = 0; i < px.length; i += 4) { px[i + 3] = Math.round((px[i] * px[i + 3]) / 255); px[i] = px[i + 1] = px[i + 2] = 255; }

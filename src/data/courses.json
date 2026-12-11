@@ -262,7 +262,7 @@
     "id": 8457,
     "role": "coach",
     "level": {
-      "en": "CTFA D Licence",
+      "en": "CTFA D License",
       "zh": "CTFA D級"
     },
     "city": {
@@ -292,7 +292,7 @@
     "id": 8416,
     "role": "coach",
     "level": {
-      "en": "CTFA D Licence",
+      "en": "CTFA D License",
       "zh": "CTFA D級"
     },
     "city": {
@@ -322,7 +322,7 @@
     "id": 8414,
     "role": "coach",
     "level": {
-      "en": "CTFA D / National C Licence",
+      "en": "CTFA D / National C License",
       "zh": "D級暨國家C級"
     },
     "city": {
@@ -382,7 +382,7 @@
     "id": 8402,
     "role": "coach",
     "level": {
-      "en": "CTFA D / National C Licence",
+      "en": "CTFA D / National C License",
       "zh": "國家C級暨CTFA D級"
     },
     "city": {
@@ -392,7 +392,7 @@
     "start": "2026-09-18",
     "end": "2026-09-20",
     "cancelled": false,
-    "title_zh": "中華民國足球協會國家C級暨CTFA D級教練講習(花蓮) CTFA D LICENCE COACHING COURSE",
+    "title_zh": "中華民國足球協會國家C級暨CTFA D級教練講習(花蓮) CTFA D LICENSE COACHING COURSE",
     "posted": "2026-08-08",
     "source": "https://www.ctfa.com.tw/coach/coach-announce/8402-20260808-1821.html",
     "status": "real",
@@ -412,7 +412,7 @@
     "id": 8388,
     "role": "coach",
     "level": {
-      "en": "AFC C Licence, women's course",
+      "en": "AFC C License, women's course",
       "zh": "國家B級暨AFC C級女子專班"
     },
     "city": {
@@ -434,7 +434,7 @@
       "zh": "吳鳳科技大學"
     },
     "who": {
-      "en": "Women holding a D licence for at least one year",
+      "en": "Women holding a D license for at least one year",
       "zh": "持有D級教練證一年以上之女性"
     }
   },
@@ -442,7 +442,7 @@
     "id": 8372,
     "role": "coach",
     "level": {
-      "en": "CTFA D / National C Licence",
+      "en": "CTFA D / National C License",
       "zh": "國家C級(CTFA D)"
     },
     "city": {
@@ -472,7 +472,7 @@
     "id": 8331,
     "role": "coach",
     "level": {
-      "en": "CTFA D / National C Licence",
+      "en": "CTFA D / National C License",
       "zh": "國家C級(CTFA D)"
     },
     "city": {
