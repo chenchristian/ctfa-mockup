@@ -21,9 +21,10 @@ const zh = lang === "zh";
           </li>
         ))}
       </ul>
-      <div class="extra"><a class="btn" href={site.links.registration}>{zh ? "註冊系統" : "Register"}</a><a class="btn" href={site.links.tickets}>{zh ? "購票" : "Tickets"}</a><Social lang={lang} /></div>
+      <div class="extra"><a class="btn" href={site.links.registration}>{zh ? "註冊系統" : "Register"}</a><a class="btn" href={site.links.tickets}>{zh ? "購票" : "Tickets"}</a><Social lang={lang} icons /></div>
     </nav>
     <div class="tools">
+      <div class="soc"><Social lang={lang} icons /></div>
       <button class="find" data-search aria-label={zh ? "搜尋網站" : "Search the site"}><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 3a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM16 16l5 5" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" /></svg></button>
       <div class="lang" role="group" aria-label={zh ? "語言 Language" : "Language 語言"}>
         <a href={link("en", path)} lang="en" aria-current={zh ? undefined : "true"}>English</a><span aria-hidden="true">|</span><a href={link("zh", path)} lang="zh-Hant-TW" aria-current={zh ? "true" : undefined}>中文</a>
@@ -65,6 +66,7 @@ const zh = lang === "zh";
   .lang a:hover { color: var(--white); }
   .lang a[aria-current] { color: var(--white); font-weight: 750; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: var(--beak); }
   .find { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: none; } .find:hover { background: var(--navy); } .extra { display: none; }
+  .soc { display: flex; padding-right: 6px; margin-right: 4px; border-right: 1px solid #ffffff26; }
   .small { min-height: 42px; padding: 8px 18px; font-size: .9375rem; white-space: nowrap; }
   .reg { background: var(--navy); color: var(--white); }
   .burger { display: none; width: 44px; height: 44px; border: 0; background: none; padding: 10px; }
@@ -74,6 +76,7 @@ const zh = lang === "zh";
   .open .burger i + i { transform: translateY(-5.5px) rotate(-45deg); }
   @media (max-width: 1279px) { .reg { display: none; } .bar { gap: 16px; } .main > li > a { padding: 0 9px; } .logo img { width: 136px; } }
   @media (max-width: 1119px) {
+    .soc { display: none; }
     .bar, .main > li > a { min-height: 64px; }
     .burger { display: block; }
     nav { display: none; position: absolute; inset: 100% 0 auto; height: calc(100dvh - 64px); overflow: auto; background: var(--ink); padding: 8px var(--gutter) 120px; }

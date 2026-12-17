@@ -2,6 +2,7 @@ import type { APIRoute } from "astro";
 import { clubs, committees, competitions, cpd, courses, documents, fixtures, news, notices, otherTeams, teams, type Lang } from "../lib/data";
 import { date, day, href } from "../lib/i18n";
 import { places } from "../lib/pages";
+import { space } from "../lib/spacing";
 /** The search index, one file per language. Each entry: [kind, title, small print, address, words to match]. */
 export const getStaticPaths = () => (["zh", "en"] as Lang[]).map((lang) => ({ params: { lang } }));
 export const GET: APIRoute = ({ params }) => {
@@ -18,5 +19,6 @@ export const GET: APIRoute = ({ params }) => {
   documents.forEach((d) => add("doc", d.title, d.date ? date(l, d.date) : "", d.source));
   notices.forEach((n) => add("notice", n.title, date(l, n.date), n.source ?? href(l, "news/?view=notices&type=discipline")));
   committees.forEach((c) => add("local", c.name, c.city[l], href(l, `play/?county=${c.id}#finder`), `${c.city.en} ${c.city.zh}`));
+  if (zh) out.forEach((r) => { r[1] = space(r[1]); r[2] = space(r[2]); });
   return new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json; charset=utf-8" } });
 };
