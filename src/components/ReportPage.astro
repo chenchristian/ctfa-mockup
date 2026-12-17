@@ -27,10 +27,10 @@ const say = (e: (typeof events)[number]) => e.k === "goal" ? (zh ? `進球 ${who
     <div class="acts"><a class="btn" href={ctfaTv.url}>{zh ? "觀看全場錄影" : "Watch the full match"}</a></div>
   </div></section>
   <section class="section"><div class="wrap body">
-    <div class="card"><h2>{zh ? "比賽紀錄" : "Match events"}</h2>
+    <div class="box"><h2>{zh ? "比賽紀錄" : "Match events"}</h2>
       <ol class="events">{events.map((e) => <li class:list={[e.k, `s${e.s}`]}><b class="num">{e.m}'</b><i aria-hidden="true"></i><span>{say(e)}<small>{sides[e.s]!.name[lang]}</small></span></li>)}</ol>
     </div>
-    <div class="card"><h2>{zh ? "先發陣容" : "Line-ups"}</h2><Pitch lang={lang} /></div>
+    <div class="box"><h2>{zh ? "先發陣容" : "Line-ups"}</h2><Pitch lang={lang} /></div>
     <aside class="how full"><h2>{zh ? "這些資料從哪裡來" : "Where this comes from"}</h2>
       <p>{zh ? "足協工作人員在比賽日用手機表單輸入先發名單、進球、紅黃牌與換人。儲存後幾分鐘內，比賽頁、賽果與積分榜會一起更新。正式網站會顯示球員姓名；示範只用背號。" : "CTFA staff enter the line-ups, goals, cards and substitutions on a match-day phone form. A few minutes after they save, this page, the results and the league table all update together. The finished site shows player names; the sample uses shirt numbers only."}</p></aside>
   </div></section>
@@ -44,7 +44,7 @@ const say = (e: (typeof events)[number]) => e.k === "goal" ? (zh ? `進球 ${who
   .mid { grid-column: 2; grid-row: 1; align-self: center; display: flex; justify-content: center; gap: .14em; font-size: clamp(3.5rem, 1.8rem + 7vw, 8rem); font-stretch: 118%; line-height: 1; } .mid b { font-weight: 850; } .mid i { font-style: normal; opacity: .4; }
   .when { margin-top: 28px; line-height: 1.6; color: var(--muted-dark); font-size: 1.0625rem; } .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
   .body { display: grid; grid-template-columns: 1fr 1.6fr; gap: 24px; align-items: start; } .full { grid-column: 1 / -1; } .body h2 { font-size: 1.5rem; margin-bottom: 16px; }
-  .card { background: var(--white); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 32px); }
+  .box { background: var(--white); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 32px); }
   .events li { display: grid; grid-template-columns: 3em 18px 1fr; gap: 12px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); line-height: 1.35; } .events li:last-child { border: 0; }
   .events b { font-weight: 800; } .events small { display: block; color: var(--muted); font-size: .875rem; }
   .events i { width: 14px; height: 14px; border-radius: 50%; } .events .goal i { background: var(--beak); } .events .card i { width: 10px; height: 14px; border-radius: 2px; margin-left: 2px; background: #ffd23f; } .events .sub i { box-shadow: 0 0 0 3px var(--sky); width: 8px; height: 8px; margin-left: 3px; }
