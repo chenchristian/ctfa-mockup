@@ -19,7 +19,7 @@ Every kind of content on the site and what it holds. 19 December 2026.
 - **`legacy`**: the old site's id and address. Used to check the migration and set up redirects. Never shown.
 - **Nothing is stored twice.** League tables, a team's record, "next match", a club's list of matches: the site works these out from matches and seasons. Staff can't type a table that disagrees with the results.
 - **Times** carry their time zone (`2026-12-07T19:00+08:00` in Taiwan; a match in Bangkok is `+07:00`), so they show correctly everywhere.
-- **No players under 18** are stored. Youth squads list the team and coach only. Youth match events use shirt numbers.
+- **Players of any age** may be stored, since CTFA allows anything public on its site (19 December 2026). Whether the real site shows under-18 names is CTFA's decision.
 
 ## The 18 collections
 
@@ -37,7 +37,7 @@ Every kind of content on the site and what it holds. 19 December 2026.
 | **documents** | Official files: statutes, regulations, competition rules, Laws of the Game, FIFA and AFC rules, finance reports, minutes, forms, manuals, calendars, policies. Type, year, files, whether it's the current version | `documents.json`, `document-types.json` |
 | **pages** | Pages staff edit as a whole: profile, safety, anti-doping, medical, certificates. Body, contacts, last updated, who reviewed it | Text written into the page files today |
 
-**Withheld** posts show their title only, with no text, photos or files: individual disciplinary cases, notices listing people by name (course admissions, results), and anything about players under 18. Posts about youth teams, youth and school cups, and grassroots events show no photos. Posts about the former president, or naming a young player or a disciplinary case in the title, are left out altogether (list in `scraped-data/posts-left-out.txt`).
+**Withheld** (`withheld`) lets a post show its title only. The mockup doesn't use it now that CTFA allows everything public on its site; the CMS keeps it as an option. Posts about the former president are left out (list in `scraped-data/posts-left-out.txt`).
 
 **Tags** are how one post shows up in the right places. A post tagged `teams: ["women"]` appears on the women's team page. A post tagged `competitions: ["premier-league"]` appears on the league page. Staff write a post once.
 

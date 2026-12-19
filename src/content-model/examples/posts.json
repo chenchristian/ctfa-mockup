@@ -8,11 +8,58 @@
       "en": null
     },
     "body": {
-      "zh": [],
+      "zh": [
+        {
+          "type": "p",
+          "text": "2026/27台灣青年足球聯賽 完整賽程公告"
+        },
+        {
+          "type": "p",
+          "text": "1. 各分區和各年齡組別之完整賽程現已全數公布。敬請各參賽隊伍以此最終版本為準。"
+        },
+        {
+          "type": "p",
+          "text": "2. 因應場地等因素，賽程已略做調整，請各隊伍務必再次確認自身賽程，妥善安排準備並依時參賽。"
+        },
+        {
+          "type": "p",
+          "text": "3. 因應薔琵颱風逼近，球員及工作人員之安全為本會首要考量，本週六10/24於台大竹北足球場之賽事延期至11/28國體大舉行。敬請相關隊伍留意後續公告，並妥善安排因應。感謝合作。"
+        },
+        {
+          "type": "p",
+          "text": "4.因應薔琵颱風影響，球員及工作人員之安全為本會首要考量，本週六10/24於楠梓足球場之賽事將確定延期，補賽之日期地點將於確定後另行公告，敬請相關隊伍留意後續公告，並妥善安排因應。感謝合作。"
+        },
+        {
+          "type": "p",
+          "text": "青年聯賽信箱: ctfa.youth.league@gmail.com"
+        },
+        {
+          "type": "p",
+          "text": "北區: 台北-英商明星足球訓練有限公司台灣分公司 info@victoryleague.com.tw、新竹-足翼運動管理行銷 zuyisports@gmail.com"
+        },
+        {
+          "type": "p",
+          "text": "中區: 臺中市起始達運動發展協會 kickstart.taichung@gmail.com"
+        },
+        {
+          "type": "p",
+          "text": "南區: 足球發展中心楠梓分公司 pwnanzihfootball@gmail.com"
+        }
+      ],
       "en": null
     },
     "gallery": [],
-    "attachments": [],
+    "attachments": [
+      {
+        "src": "media/files/8444/2026-27台灣青年足球聯賽完整賽程-賽程暨成績公告1214.pdf",
+        "name": "2026-27台灣青年足球聯賽完整賽程-賽程暨成績公告1214.pdf",
+        "kind": "pdf",
+        "bytes": 246262,
+        "lang": "zh",
+        "legacy_url": "https://www.ctfa.com.tw/attachments/article/8444/2026-27台灣青年足球聯賽完整賽程-賽程暨成績公告1214.pdf",
+        "source": "files/8444/2026-27台灣青年足球聯賽完整賽程-賽程暨成績公告1214.pdf"
+      }
+    ],
     "tags": {
       "teams": [],
       "competitions": [
@@ -29,7 +76,6 @@
       "url": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8444-2026-27-0903.html",
       "section": "台灣青年足球聯賽"
     },
-    "notice_type": "schedule",
-    "withheld": "names"
+    "notice_type": "schedule"
   }
 ]

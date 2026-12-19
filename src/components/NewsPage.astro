@@ -23,7 +23,7 @@ const typeName = Object.fromEntries(noticeTypes.map((x) => [x.id, x.name[lang]])
       <ul class="notes">{notices.map((n) => { const inner = <><time datetime={n.date}>{date(lang, n.date)}</time><span class="ty">{typeName[n.type]}</span><b>{n.title[lang]}</b></>; return <li data-type={n.type} data-text={`${n.title.zh} ${n.title.en}`.toLowerCase()}>{n.page ? <a href={link(lang, `news/${n.id}`)}>{inner}</a> : <div class="only" title={zh ? "此公告列出個人資料，概念網站只顯示標題" : "This notice names people, so the concept site shows its title only"}>{inner}<span class="tag">{zh ? "僅標題" : "Title only"}</span></div>}</li>; })}</ul>
       <button class="btn blue more">{zh ? "顯示更多公告" : "Show more notices"}</button>
       <p class="none" role="status" hidden>{zh ? "找不到符合的公告。請試試其他關鍵字或類型。" : "No notices match. Try another word or type."}</p>
-      <p class="hint">{zh ? "列出 2024 年以來的公告。紀律處分個案，以及列出未滿 18 歲球員或個人名單的公告，在概念網站只顯示標題。" : "Notices from 2024 on. Individual disciplinary cases, and notices that list players under 18 or other people by name, show their title only in this concept site."}</p>
+      <p class="hint">{zh ? "列出 2024 年以來的公告。" : "Notices from 2024 on."}</p>
     </div>
     <aside id="media"><div><h2>{zh ? "媒體聯絡" : "Media contact"}</h2><p>{zh ? "採訪、授權照片與媒體證申請。" : "Interviews, photo licensing and accreditation."}</p></div><a class="btn" href="mailto:ctfa.pr@ctfa.com.tw">ctfa.pr@ctfa.com.tw</a></aside>
   </div></section>

@@ -4,8 +4,7 @@ Load the posts copied from CTFA's old site (tools/copy_posts.py) into content/: 
     python3 scripts/import-posts.py      then   npm run media   (web photos and files)   and   npm run check:content
 
 Safe to run again: posts already in content keep their translated titles, tags and stories; copied text and files are refreshed.
-Rules (PLAN.md): anything about the former president 張璨 is left out entirely; posts naming players under 18,
-individual disciplinary cases or lists of people keep their title only (`withheld`).
+Rule: anything about the former president 張璨 is left out. Everything else public on CTFA's site is shown, with CTFA's permission.
 """
 import json, re, sys
 from pathlib import Path
@@ -152,30 +151,15 @@ def blocks_of(p, files):
         elif b["type"] == "video": out.append(b)
     return out
 
-# ---------- Children ----------
-# Youth age groups and school football. Stories about them name and picture children, so (PLAN.md):
-# a youth story shows its title only, and no post about youth or grassroots football shows photos.
-YOUTH = re.compile(r"U-?(?:[5-9]|1\d|20)(?!\d)|青少年|少年|學童|青年盃|青年聯賽|國小|國中|幼兒|兒童|親子")
-YOUTH_TEAMS = {"men-u20", "men-u17", "men-u15", "women-u20", "women-u17", "women-u15"}
-YOUTH_COMPS = {"schoolchildrens-cup", "juvenile-cup", "adolescent-cup", "youth-cup", "youth-league"}
-# Names that must never appear (same list as tools/check_site.py): the former president and young players named in old headlines.
-NEVER = ("張璨", "宋霽展", "張羽忻", "林景泰", "王竑")
-# Withheld posts still show their title, so these, whose titles name a young player or a person in a disciplinary case, are left out entirely.
-# Found by reading every withheld title on 19 December 2026; re-read the list after each new copy.
-NAMED_IN_TITLE = {7859, 7902, 7872, 7868, 7837}
-
-def youthful(p, tg):
-    return bool(YOUTH.search(p["title"])) or bool(set(tg["teams"]) & YOUTH_TEAMS) or bool(set(tg["competitions"]) & YOUTH_COMPS) or "grassroots" in tg["topics"]
+# ---------- What stays out ----------
+# CTFA allows the demo to show anything public on its own site (Christian, 19 December 2026): no more withholding.
+# Only posts about the former president stay out, at the new president's request.
 
 # ---------- Import ----------
 UNKNOWN, left_out, report = set(), [], {}
 parsed = sorted((json.loads(f.read_text()) for f in (SCRAPED / "posts-parsed").glob("*.json")), key=lambda p: (p["date"], p["id"]), reverse=True)
 for p in parsed:
     pid = p["id"]
-    if pid in NAMED_IN_TITLE:
-        left_out.append(f"{pid} (names a person in the title)")
-        if pid in by_post: posts.remove(by_post.pop(pid))
-        continue
     if p["flag"] == "former-president":
         old = by_post.get(pid)
         if old and "張璨" not in json.dumps(old, ensure_ascii=False):
@@ -196,11 +180,7 @@ for p in parsed:
         report[f"document:{d['type']}"] = report.get(f"document:{d['type']}", 0) + 1
         continue
     kind, sub, tg = classify(p)
-    text = json.dumps(p["blocks"], ensure_ascii=False)
-    if not p["flag"] and (any(n in text for n in NEVER) or (kind == "news" and YOUTH.search(p["title"]))): p["flag"] = "youth-names"
-    if p["flag"]: files = []
-    body = [] if p["flag"] else blocks_of(p, files)
-    if youthful(p, tg): body = [b for b in body if b["type"] != "image"]; files = [f for f in files if f["kind"] != "image"]
+    body = blocks_of(p, files)
     old = by_post.get(pid)
     if old:  # already in the demo: keep its translated title, story text and tags; fill in what was missing
         for k in ("teams", "competitions", "topics"):
@@ -208,7 +188,7 @@ for p in parsed:
         if not old["body"]["zh"] and not p["flag"]: old["body"]["zh"] = body
         if not old["attachments"]: old["attachments"] = files
         old["legacy"] = old.get("legacy", {}) | legacy
-        if p["flag"]: old["withheld"] = p["flag"]
+        old.pop("withheld", None)
         rec = old
     else:
         rec = {"id": pid, "kind": kind, "date": p["date"], "title": T(p["title"]), "body": {"zh": body, "en": None}, "gallery": [], "attachments": files,
@@ -218,16 +198,14 @@ for p in parsed:
             first = next((b for b in body if b["type"] == "image"), None)
             if first:
                 rec["image"] = first["image"]; body.remove(first)
-        if p["flag"]: rec["withheld"] = p["flag"]
         posts.append(rec); by_post[pid] = rec
     report[f"{rec['kind']}:{rec.get('notice_type') or rec.get('category')}"] = report.get(f"{rec['kind']}:{rec.get('notice_type') or rec.get('category')}", 0) + 1
-    if p["flag"]: report[f"withheld:{p['flag']}"] = report.get(f"withheld:{p['flag']}", 0) + 1
 
 posts.sort(key=lambda p: (p["date"], p["id"]), reverse=True)
 for name, data in (("posts.json", posts), ("documents.json", documents), ("competitions.json", competitions)):
     (C / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
-(SCRAPED / "posts-left-out.txt").write_text("Left out: about the former president, or a person named in the title (PLAN.md)\n" + "\n".join(left_out) + "\n")
+(SCRAPED / "posts-left-out.txt").write_text("Left out: about the former president (PLAN.md)\n" + "\n".join(left_out) + "\n")
 print(f"{len(parsed)} copied posts read; content now has {len(posts)} posts and {len(documents)} documents")
 for k, v in sorted(report.items()): print(f"  {k:32} {v}")
-print(f"  left out (former president, or named in title): {len(left_out)}  → scraped-data/posts-left-out.txt")
+print(f"  left out (former president): {len(left_out)}  → scraped-data/posts-left-out.txt")
 if UNKNOWN: print("  sections with no rule (filed as general notices):", ", ".join(sorted(UNKNOWN)))
