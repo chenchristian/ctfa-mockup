@@ -20,7 +20,7 @@ for (const [name, c] of Object.entries(collections)) {
     const r = c.schema.safeParse(rec);
     const where = `${c.file} ${rec?.id ?? `#${i}`}`;
     if (!r.success) for (const x of r.error.issues) problems.push(`${where}: ${x.path.join(".")}: ${x.message}`);
-    if (!("single" in c)) {
+    if (!("single" in c) && name !== "glossary") {
       if (seen.has(rec.id)) problems.push(`${where}: id used twice`);
       seen.add(rec.id);
     }

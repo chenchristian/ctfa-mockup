@@ -428,6 +428,19 @@ export const placeToPlay = z.object({
   origin,
 });
 
+/**
+ * The English every translation must use: official names and recurring terms. The CMS's "Translate" button follows it.
+ * `source`: "content" (a name from another collection) or "term". `confirmed` once CTFA confirms the spelling.
+ */
+export const glossaryTerm = z.object({
+  zh: z.string().min(1),
+  en: z.string().min(1),
+  kind: z.enum(["organisation", "body", "role", "team", "club", "nation", "competition", "venue", "place", "person", "date", "term"]),
+  source: z.enum(["content", "term"]),
+  confirmed: z.boolean(),
+  note: z.string().optional(),
+});
+
 /** Every collection, with the file it lives in today. */
 export const collections = {
   settings: { schema: settings, file: "settings.json", single: true },
@@ -448,6 +461,7 @@ export const collections = {
   committees: { schema: committee, file: "committees.json" },
   events: { schema: event, file: "events.json" },
   placesToPlay: { schema: placeToPlay, file: "places-to-play.json" },
+  glossary: { schema: glossaryTerm, file: "glossary.json" },
 } as const;
 
 export type Text = z.infer<typeof text>;

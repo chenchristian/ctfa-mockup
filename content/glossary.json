@@ -1,0 +1,1888 @@
+[
+ {
+  "zh": "亞足聯U20亞洲盃資格賽發展組",
+  "en": "AFC U20 Asian Cup qualifying, development phase",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "FIFA女子世界盃洲際附加賽",
+  "en": "FIFA Women's World Cup play-off",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞足聯U17女子亞洲盃資格賽",
+  "en": "AFC U17 Women's Asian Cup qualifying",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞足聯五人制亞洲盃資格賽",
+  "en": "AFC Futsal Asian Cup qualifying",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞足聯女子五人制亞洲盃",
+  "en": "AFC Women's Futsal Asian Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "銘傳大學人工草皮足球場",
+  "en": "Ming Chuan University Football Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "高雄ATTACKERS",
+  "en": "Kaohsiung Attackers",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "Casper Cup",
+  "en": "Casper Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國總統盃足球錦標賽",
+  "en": "President's Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台灣企業甲級足球聯賽",
+  "en": "Taiwan Football Premier League",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "南屯人工草皮練習場",
+  "en": "Nantun Artificial Turf Pitch",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台灣五人制足球聯賽",
+  "en": "Taiwan Futsal League",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "中華民國足球協會",
+  "en": "Chinese Taipei Football Association",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "亞足聯女子亞洲盃",
+  "en": "AFC Women's Asian Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台中FUTURO",
+  "en": "Taichung Futuro",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台灣乙級足球聯賽",
+  "en": "Taiwan Second Division Football League",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台灣木蘭足球聯賽",
+  "en": "Taiwan Mulan Football League",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "嘉義縣立東石國中",
+  "en": "Dongshi Junior High School",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新竹縣第二運動場",
+  "en": "Hsinchu County Second Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "臺灣青年足球聯賽",
+  "en": "Taiwan Youth Football League",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "高雄市鳳山運動場",
+  "en": "Fengshan Sports Ground, Kaohsiung",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞洲足球聯合會",
+  "en": "AFC",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "北馬里亞納群島",
+  "en": "Northern Mariana Islands",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台中西屯足球場",
+  "en": "Taichung Xitun Football Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台南市立足球場",
+  "en": "Tainan Municipal Football Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "嘉義縣立田徑場",
+  "en": "Chiayi County Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女子國家代表隊",
+  "en": "Women's national team",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "巴布亞紐幾內亞",
+  "en": "Papua New Guinea",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "板橋第一運動場",
+  "en": "Banqiao First Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "汐止綜合運動場",
+  "en": "Xizhi Sports Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "男子國家代表隊",
+  "en": "Men's national team",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "競賽籌備委員會",
+  "en": "Competition Committee",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "輔仁大學足球場",
+  "en": "Fu Jen University Football Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "FUTSAL",
+  "en": "futsal",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "亞洲盃資格賽",
+  "en": "AFC Asian Cup qualifying",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國運動部盃",
+  "en": "Sports Ministry Cup, futsal",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國青少年盃",
+  "en": "National Adolescent Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "國體大田徑場",
+  "en": "National Taiwan Sport University Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "會員代表大會",
+  "en": "General Assembly",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "東亞盃資格賽",
+  "en": "EAFF E-1 preliminary round",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞洲運動會",
+  "en": "Asian Games",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國協會盃",
+  "en": "Association Cup, futsal",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國學童盃",
+  "en": "National Schoolchildren's Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國少年盃",
+  "en": "National Juvenile Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全國青年盃",
+  "en": "National Youth Cup",
+  "kind": "competition",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "國家代表隊",
+  "en": "national team",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "太原足球場",
+  "en": "Taichung Taiyuan Football Field",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女子U15",
+  "en": "Women's U15",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女子U17",
+  "en": "Women's U17",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女子U20",
+  "en": "Women's U20",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女子五人制",
+  "en": "Women's futsal",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "守門員教練",
+  "en": "goalkeeper coach",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "教練講習會",
+  "en": "coaching course",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "楠梓足球場",
+  "en": "Nanzih Football Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "潛力代表隊",
+  "en": "development squad",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "潛力培訓隊",
+  "en": "development squad",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "申訴委員會",
+  "en": "Appeals Committee",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "男子U15",
+  "en": "Men's U15",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "男子U17",
+  "en": "Men's U17",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "男子U20",
+  "en": "Men's U20",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "男子U23",
+  "en": "Men's U23",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "男子五人制",
+  "en": "Men's futsal",
+  "kind": "team",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "紀律委員會",
+  "en": "Disciplinary Committee",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "臺北田徑場",
+  "en": "Taipei Municipal Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "花蓮田徑場",
+  "en": "Hualien Stadium",
+  "kind": "venue",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "裁判講習會",
+  "en": "referee course",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "113年",
+  "en": "2024",
+  "kind": "date",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "114年",
+  "en": "2025",
+  "kind": "date",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "115年",
+  "en": "2026",
+  "kind": "date",
+  "source": "term",
+  "confirmed": false,
+  "note": "Taiwan's Minguo years: add 1911 (113 → 2024, 114 → 2025, 115 → 2026)"
+ },
+ {
+  "zh": "中華台北",
+  "en": "Chinese Taipei",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "中華女足",
+  "en": "Chinese Taipei women",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "中華男足",
+  "en": "Chinese Taipei men",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "中華足協",
+  "en": "CTFA",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "乙級聯賽",
+  "en": "Second Division",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "出賽名單",
+  "en": "squad",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "分區預賽",
+  "en": "regional preliminaries",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "副理事長",
+  "en": "Vice President",
+  "kind": "role",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "南市台鋼",
+  "en": "Tainan City TSG",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "參賽名單",
+  "en": "squad",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "台中磐石",
+  "en": "Taichung Rock",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台中藍鯨",
+  "en": "Taichung Blue Whale",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台灣電力",
+  "en": "Taipower",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "吉爾吉斯",
+  "en": "Kyrgyzstan",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "回流講習",
+  "en": "refresher course",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "國家C級",
+  "en": "National C",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "國際裁判",
+  "en": "international referees",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "國際足總",
+  "en": "FIFA",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "增能教育",
+  "en": "continuing education",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "增能研習",
+  "en": "continuing education",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "增能講習",
+  "en": "continuing education",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "大同石虎",
+  "en": "Tatung Taiwan Leopard Cat",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "實施計畫",
+  "en": "course details",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "教練講習",
+  "en": "coaching course",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "斯里蘭卡",
+  "en": "Sri Lanka",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新北航源",
+  "en": "New Taipei Hang Yuan",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "會員大會",
+  "en": "General Assembly",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "會議紀錄",
+  "en": "minutes",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "會議記錄",
+  "en": "minutes",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "木蘭聯賽",
+  "en": "Mulan League",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "東亞足聯",
+  "en": "EAFF",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "松永早姬",
+  "en": "Saki Matsunaga",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "烏茲別克",
+  "en": "Uzbekistan",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "田中麻帆",
+  "en": "Maho Tanaka",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "移地訓練",
+  "en": "overseas training camp",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "競賽規程",
+  "en": "competition rules",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "臺中櫻花",
+  "en": "Taichung Sakura",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "臺北熊讚",
+  "en": "Taipei Bravo PlayOne",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "花蓮女足",
+  "en": "Hualien",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "若林美里",
+  "en": "Minori Wakabayashi",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "裁判講習",
+  "en": "referee course",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "財務報告",
+  "en": "financial report",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "賽程異動",
+  "en": "schedule change",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "錄取名冊",
+  "en": "accepted participants",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "錄取名單",
+  "en": "accepted participants",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "陽信北競",
+  "en": "Sunny Bank AC Taipei",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "集訓名單",
+  "en": "training camp squad",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "青年聯賽",
+  "en": "Youth League",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "體能測驗",
+  "en": "fitness test",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "高雄先鋒",
+  "en": "Kaohsiung Attackers",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "世界盃",
+  "en": "World Cup",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "中華隊",
+  "en": "Chinese Taipei",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "五人制",
+  "en": "futsal",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "亞歐都",
+  "en": "Odo Jacobs",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞洲盃",
+  "en": "Asian Cup",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "亞足聯",
+  "en": "AFC",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "代表隊",
+  "en": "national team",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "何家瑄",
+  "en": "He Jia-shiuan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全子宇",
+  "en": "Chuan Tzu-yu",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "全運會",
+  "en": "National Games",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "公開組",
+  "en": "open division",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "刁天龍",
+  "en": "Christopher Tiao",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "劉于喬",
+  "en": "Liu Yu-chiao",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "劉祥紹",
+  "en": "Liu Hsiang-Shao",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "劉穎嘉",
+  "en": "Liu Ying-chia",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "南投縣",
+  "en": "Nantou",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "厄瓜多",
+  "en": "Ecuador",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "友誼賽",
+  "en": "friendly",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "台中市",
+  "en": "Taichung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台北市",
+  "en": "Taipei",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台南市",
+  "en": "Tainan",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台東縣",
+  "en": "Taitung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "吳俊青",
+  "en": "Wu Chun-ching",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "吳愷晴",
+  "en": "Wu Kai-ching",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "嘉義市",
+  "en": "Chiayi City",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "嘉義縣",
+  "en": "Chiayi County",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "基隆市",
+  "en": "Keelung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "女武神",
+  "en": "Valkyrie",
+  "kind": "club",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "學校組",
+  "en": "school division",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "宜蘭縣",
+  "en": "Yilan",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "屏東縣",
+  "en": "Pingtung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "廖婕甯",
+  "en": "Liao Jie-ning",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "張季蘭",
+  "en": "Chang Chi-lan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "彭奐軒",
+  "en": "Peng Huan-Hsuan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "彰化縣",
+  "en": "Changhua",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "採購案",
+  "en": "tender",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "新加坡",
+  "en": "Singapore",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新北市",
+  "en": "New Taipei",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新竹市",
+  "en": "Hsinchu City",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新竹縣",
+  "en": "Hsinchu County",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "新聞稿",
+  "en": "press release",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "曾筠晴",
+  "en": "Tseng Yun-ching",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "會內賽",
+  "en": "finals",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "李柏甫",
+  "en": "Lee Po-Fu",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "林德恩",
+  "en": "Lin Te-En",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "林欣卉",
+  "en": "Lin Hsin-hui",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "林璟棠",
+  "en": "Lin Ching-Tang",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "柬埔寨",
+  "en": "Cambodia",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "桃園市",
+  "en": "Taoyuan",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "楊振艷",
+  "en": "Yang Chen-Yen",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "楊朝景",
+  "en": "Yang Chao-jing",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "楊舒婷",
+  "en": "Yang Shu-Ting",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "決賽圈",
+  "en": "finals",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "涂紹捷",
+  "en": "Tu Shao-chieh",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "游耀興",
+  "en": "Yu Yao-hsing",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "潘彥昕",
+  "en": "Pan Yen-hsin",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "澎湖縣",
+  "en": "Penghu",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "王郁婷",
+  "en": "Wang Yu-ting",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "理事會",
+  "en": "Executive Committee",
+  "kind": "body",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "理事長",
+  "en": "President",
+  "kind": "role",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "理監事",
+  "en": "board",
+  "kind": "role",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "社會組",
+  "en": "open adult division",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "秘書長",
+  "en": "Secretary General",
+  "kind": "role",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "秩序冊",
+  "en": "tournament handbook",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "程思瑜",
+  "en": "Cheng Ssu-yu",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "簡柏庭",
+  "en": "Martin Baudelet",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "紅黃牌",
+  "en": "cards",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "總決賽",
+  "en": "finals",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "臺中市",
+  "en": "Taichung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "臺北市",
+  "en": "Taipei",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "臺南市",
+  "en": "Tainan",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "臺東縣",
+  "en": "Taitung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "花蓮縣",
+  "en": "Hualien",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "苗栗縣",
+  "en": "Miaoli",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "蔡孟辰",
+  "en": "Tsai Meng-chen",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "蔡碩哲",
+  "en": "Tsai Shuo-che",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "蕭雅瑄",
+  "en": "Hsiao Ya-hsuan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "蘇育萱",
+  "en": "Su Yu-hsuan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "蘇芯芸",
+  "en": "Su Sin-yun",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "許翊筠",
+  "en": "Hsu Yi-yun",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "資格賽",
+  "en": "qualifiers",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "足球節",
+  "en": "football festival",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "運動部",
+  "en": "Ministry of Sports",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "郭博弘",
+  "en": "Kuo Po-Hung",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "郭博瑋",
+  "en": "Kuo Po-wei",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "郭家豪",
+  "en": "Kuo Chia-Hao",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "郭展佑",
+  "en": "Kuo Chan-Yu",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "錦標賽",
+  "en": "Championship",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "陳信全",
+  "en": "Chen Hsin-Chuan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳妗文",
+  "en": "Chen Jin-wen",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳家豪",
+  "en": "Chen Jia-Hao",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳心善",
+  "en": "Chen Shin-Shan",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳昱嫀",
+  "en": "Chen Yu-chin",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳曉恩",
+  "en": "Chen Hsiao-En",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳柏良",
+  "en": "Chen Po-liang",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳浩瑋",
+  "en": "Chen Hao-wei",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "陳英惠",
+  "en": "Chen Ying-hui",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "雲林縣",
+  "en": "Yunlin",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "體育署",
+  "en": "Sports Administration",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "高雄市",
+  "en": "Kaohsiung",
+  "kind": "place",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "黃偉傑",
+  "en": "Huang Wei-chieh",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "黃可欣",
+  "en": "Huang Ke-sin",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "黃畯璘",
+  "en": "Huang Chun-lin",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "黃秋霖",
+  "en": "Huang Chiu-lin",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "龜谷誠",
+  "en": "Makoto Kametani",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "D級",
+  "en": "D",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false,
+  "note": "licence and referee grades keep their letter: 'D referee course', 'CTFA D license'"
+ },
+ {
+  "zh": "不丹",
+  "en": "Bhutan",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "中區",
+  "en": "Central",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "中國",
+  "en": "China",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "亞運",
+  "en": "Asian Games",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "企甲",
+  "en": "Premier League",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "伊朗",
+  "en": "Iran",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "公告",
+  "en": "notice",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "北區",
+  "en": "North",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "北韓",
+  "en": "North Korea",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "南區",
+  "en": "South",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "南非",
+  "en": "South Africa",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "南韓",
+  "en": "South Korea",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "印度",
+  "en": "India",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "台乙",
+  "en": "Second Division",
+  "kind": "competition",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "名次",
+  "en": "final standings",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "報名",
+  "en": "entries",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "寮國",
+  "en": "Laos",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "延期",
+  "en": "postponed",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "徵才",
+  "en": "vacancy",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "成績",
+  "en": "results",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "抽籤",
+  "en": "draw",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "招募",
+  "en": "recruitment",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "日本",
+  "en": "Japan",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "更新",
+  "en": "updated",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "東區",
+  "en": "East",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "標案",
+  "en": "tender",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "決標",
+  "en": "contract award",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "泰國",
+  "en": "Thailand",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "澳門",
+  "en": "Macau",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "王婕",
+  "en": "Wang Chieh",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "班奇",
+  "en": "Jhon Benchy",
+  "kind": "person",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "直播",
+  "en": "live stream",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "禁賽",
+  "en": "suspensions",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "移訓",
+  "en": "overseas training camp",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "草根",
+  "en": "grassroots",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "補賽",
+  "en": "rescheduled match",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "購票",
+  "en": "tickets",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "賽程",
+  "en": "schedule",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "越南",
+  "en": "Vietnam",
+  "kind": "nation",
+  "source": "content",
+  "confirmed": false
+ },
+ {
+  "zh": "足協",
+  "en": "CTFA",
+  "kind": "organisation",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "轉播",
+  "en": "broadcast",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "轉知",
+  "en": "for information",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false,
+  "note": "posts CTFA passes on from other bodies: start the headline 'For information:'"
+ },
+ {
+  "zh": "集訓",
+  "en": "training camp",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ },
+ {
+  "zh": "預賽",
+  "en": "preliminary round",
+  "kind": "term",
+  "source": "term",
+  "confirmed": false
+ }
+]

@@ -15,7 +15,7 @@ const blocks = (!zh && n.blocks.en) || n.blocks.zh, chineseOnly = !zh && !n.bloc
 const size = (b?: number) => (b ? (b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`) : "");
 const i = news.indexOf(n), more = [...news.filter((x) => x !== n && x.category === n.category).sort((a, b) => Math.abs(news.indexOf(a) - i) - Math.abs(news.indexOf(b) - i)), ...news.filter((x) => x.category !== n.category)].slice(0, 3);
 ---
-<Page lang={lang} path={`news/${n.id}`} title={`${n.title[lang]} | CTFA`} description={(n.body[lang][0] ?? n.title[lang]).slice(0, 150)}>
+<Page lang={lang} path={`news/${n.id}`} title={`${n.title[lang]} | CTFA`} description={(!zh && n.summary ? n.summary : n.body[lang][0] ?? n.title[lang]).slice(0, 150)}>
   <article>
     <header class="dark"><div class="wrap">
       <p class="meta"><a href={href(lang, label.path)}>{label.name[lang]}</a><time datetime={n.date}>{date(lang, n.date)}</time></p>
@@ -24,7 +24,8 @@ const i = news.indexOf(n), more = [...news.filter((x) => x !== n && x.category =
     {n.image && <div class="pic"><div class="wrap"><img src={asset(n.image)} width={n.width} height={n.height} alt="" class:list={{ tall: n.height! > n.width! }} /></div></div>}
     <div class:list={["wrap", "cols", { plain: !n.image }]}>
       <div class="text">
-        {chineseOnly && <p class="src top">This post is in Chinese only for now; an English version is on the way.</p>}
+        {chineseOnly && n.summary && <p class="summary">{n.summary}</p>}
+        {chineseOnly && <p class="src top">{n.kind === "news" ? "The full story is in Chinese." : "This notice is in Chinese."}{n.attachments.length > 0 ? " Attachments are below." : ""}</p>}
         <div lang={chineseOnly ? "zh-Hant-TW" : undefined}><Body blocks={blocks} lang={chineseOnly ? "zh" : lang} lead={n.kind === "news"} /></div>
         {n.attachments.length > 0 && <div class="files"><h2>{zh ? "附件" : "Attachments"}</h2><ul>{n.attachments.map((f) => <li><a href={fileHref(f.src)}><b>{f.name}</b><span>{f.kind.toUpperCase()}{f.bytes ? ` · ${size(f.bytes)}` : ""}</span></a></li>)}</ul></div>}
         {!zh && !chineseOnly && n.source && <p class="src">Condensed from CTFA's Chinese report. <a href={n.source}>Read the original</a></p>}</div>
@@ -45,7 +46,7 @@ const i = news.indexOf(n), more = [...news.filter((x) => x !== n && x.category =
   .meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 18px; color: var(--muted-dark); } .meta a { color: var(--sky); font-weight: 700; text-decoration: underline; text-underline-offset: 5px; } h1 { max-width: 19em; font-size: clamp(1.9rem, 1.2rem + 2.7vw, 3.6rem); line-height: 1.12; } :lang(zh) h1 { max-width: 22em; line-height: 1.32; }
   .pic { margin-top: calc(-1 * clamp(80px, 12vw, 180px)); } .pic img { width: 100%; height: auto; max-height: 680px; object-fit: cover; border-radius: var(--radius); background: var(--navy); } .pic img.tall { object-fit: contain; }
   .cols { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px clamp(32px, 6vw, 96px); padding-top: clamp(32px, 4vw, 56px); padding-bottom: 72px; }
-  .text { max-width: 44rem; font-size: 1.125rem; } .src.top { border: 0; padding: 0 0 18px; }
+  .text { max-width: 44rem; font-size: 1.125rem; } .src.top { border: 0; padding: 0 0 18px; } .summary { font-size: 1.3125rem; font-weight: 600; line-height: 1.6; margin-bottom: 28px; } .summary + .src.top { padding-top: 18px; border-top: 1px solid var(--line); }
   .files { margin-top: 40px; } .files h2 { font-size: 1.125rem; font-stretch: 100%; margin-bottom: 12px; } .files ul { display: grid; gap: 8px; } .files a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 14px 18px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line); } .files a:hover { border-color: var(--blue); } .files b { color: var(--blue); overflow-wrap: anywhere; } .files span { color: var(--muted); font-size: .9375rem; }
   .src { font-size: .9375rem; color: var(--muted); padding-top: 18px; border-top: 1px solid var(--line); } .src a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
   aside { display: grid; gap: 32px; align-content: start; } aside h2 { font-size: 1.125rem; font-stretch: 100%; margin-bottom: 12px; } .match :global(.card) { height: auto; } .share p { display: flex; flex-wrap: wrap; gap: 8px; } .share .btn { min-height: 44px; padding: 8px 18px; font-size: .9375rem; } .line, .fb { background: var(--white); } .line:hover, .fb:hover { background: var(--ink); color: var(--white); }

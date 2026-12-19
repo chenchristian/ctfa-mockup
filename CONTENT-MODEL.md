@@ -61,6 +61,13 @@ Every kind of content on the site and what it holds. 19 December 2026.
 
 A match's **state** is one of: `scheduled`, `postponed`, `finished`, `abandoned`, `cancelled`, `awarded` (result given by CTFA). The match-day form will fill in `report`. If it's empty, the page shows the score only.
 
+### English
+| Collection | Holds |
+|---|---|
+| **glossary** | The English every translation must use: official names (from the other collections) and recurring terms, each with where it came from and whether CTFA has confirmed it. The CMS's "Translate" button will follow it |
+
+Translations live in `translations/` (headlines, summaries, document titles) and are applied with `python3 scripts/apply-translations.py`, which also checks every name against the glossary.
+
 ### Coaches, referees and grassroots
 | Collection | Holds | Was (before 19 Dec) |
 |---|---|---|

@@ -84,6 +84,8 @@ export interface News {
   blocks: { zh: Block[]; en: Block[] | null }; attachments: Attachment[]; source: string; image: string | null; width?: number; height?: number;
   /** false until the English is written; the English page then shows the Chinese. */
   translated: boolean;
+  /** A short English summary for stories whose full text is Chinese only (Match Center: headlines and summaries in English). */
+  summary: string | null;
 }
 export interface Player { number: number | null; position: string | null; position_name: { en: string | null; zh: string | null }; name: Text; club: string | null; zh_confirmed: boolean }
 export interface Team { id: string; name: Text; coach: string; squad_note: Text; squad: Player[] }
@@ -170,7 +172,7 @@ const texts = (blocks: Block[] | null) => (blocks ?? []).flatMap((b) => (b.type 
 /** English falls back to Chinese until it's translated. */
 const both = (t: { zh: string; en: string | null }): Text => ({ zh: t.zh, en: t.en ?? t.zh });
 const view = (p: (typeof C.posts)[number]): News => ({
-  id: p.id, kind: p.kind, date: p.date, category: p.category ?? "", type: p.notice_type, title: both(p.title), translated: p.title.en !== null,
+  id: p.id, kind: p.kind, date: p.date, category: p.category ?? "", type: p.notice_type, title: both(p.title), translated: p.title.en !== null, summary: p.summary?.en ?? null,
   body: { zh: texts(p.body.zh), en: p.body.en ? texts(p.body.en) : texts(p.body.zh) }, blocks: { zh: p.body.zh, en: p.body.en },
   attachments: p.attachments.map((f) => ({ src: f.src, name: f.name, kind: f.kind, ...(f.bytes ? { bytes: f.bytes } : {}) })), source: p.legacy?.url ?? "",
   // A held photo (rights not yet cleared) is never shown.
