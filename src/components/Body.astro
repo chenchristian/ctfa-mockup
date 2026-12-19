@@ -4,11 +4,12 @@
  * Links inside text are written [label](url); a url without http points to a file on this site.
  */
 import { asset } from "../lib/i18n";
+import { fileHref } from "../lib/data";
 type Block = { type: string; text?: string; level?: number; ordered?: boolean; items?: string[]; rows?: string[][]; head?: string[]; image?: { src: string; width?: number; height?: number; alt?: { zh: string; en: string | null } }; file?: { src: string; name: string }; youtube?: string; by?: string };
 interface Props { blocks: Block[]; lang: "zh" | "en"; lead?: boolean }
 const { blocks, lang, lead = false } = Astro.props;
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const url = (u: string) => (/^(https?:|mailto:)/.test(u) ? u : asset(u));
+const url = (u: string) => (/^(https?:|mailto:)/.test(u) ? u : u.startsWith("media/files/") ? fileHref(u) : asset(u));
 /** Escape, then turn [label](url) into links. */
 const rich = (s: string) => esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, u) => `<a href="${url(u.replace(/&amp;/g, "&"))}">${label}</a>`).replace(/\n/g, "<br />");
 // Short lines without end punctuation are details such as "Kick-off: 18:30", not prose.
@@ -21,7 +22,7 @@ const firstP = blocks.findIndex((b) => b.type === "p");
   b.type === "list" ? (b.ordered ? <ol>{b.items!.map((i) => <li set:html={rich(i)} />)}</ol> : <ul>{b.items!.map((i) => <li set:html={rich(i)} />)}</ul>) :
   b.type === "table" ? <div class="table"><table>{b.head && <thead><tr>{b.head.map((c) => <th set:html={rich(c)} />)}</tr></thead>}<tbody>{b.rows!.map((r) => <tr>{r.map((c) => <td set:html={rich(c)} />)}</tr>)}</tbody></table></div> :
   b.type === "image" ? <figure><img src={asset(b.image!.src)} width={b.image!.width} height={b.image!.height} alt={b.image!.alt?.[lang] ?? ""} loading="lazy" /></figure> :
-  b.type === "file" ? <p><a class="file" href={asset(b.file!.src)}>{b.file!.name}</a></p> :
+  b.type === "file" ? <p><a class="file" href={fileHref(b.file!.src)}>{b.file!.name}</a></p> :
   b.type === "video" ? <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${b.youtube}`} title="YouTube" loading="lazy" allowfullscreen></iframe></div> :
   b.type === "quote" ? <blockquote><p set:html={rich(b.text!)} />{b.by && <cite>{b.by}</cite>}</blockquote> : null
 )}

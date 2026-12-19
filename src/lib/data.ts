@@ -23,6 +23,7 @@ import seasonsJson from "../../content/seasons.json";
 import matchesJson from "../../content/matches.json";
 import coursesJson from "../../content/courses.json";
 import committeesJson from "../../content/committees.json";
+import { existsSync } from "node:fs";
 import { categoryNames, docTypeNames, leagueKey, noticeTypeNames, positionNames } from "./labels";
 
 // ---------- The collections, as stored ----------
@@ -54,6 +55,18 @@ const find = <T extends { id: string | number }>(list: T[], id: string | number,
 };
 const person = (id: string) => find(C.people, id, "person");
 const compName = (id: string) => find(C.competitions, id, "competition").name as Text;
+
+// ---------- Files ----------
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const publicDir = new URL("../../public/", import.meta.url);
+const original = new Map<string, string>();
+for (const f of [...C.posts.flatMap((p) => p.attachments), ...C.documents.flatMap((d) => d.files)]) if (f.legacy_url) original.set(f.src, f.legacy_url);
+/**
+ * Where a copied file opens. Copies live in public/media/ (made by `npm run media`), which isn't in git:
+ * the public demo, built on GitHub, links to the same file on CTFA's own site instead.
+ */
+export const fileHref = (src: string) => (existsSync(new URL(src.split("/").map(encodeURIComponent).join("/"), publicDir)) || !original.has(src) ? `${base}/${src}` : original.get(src)!);
 
 // ---------- Shapes the pages use ----------
 
@@ -243,9 +256,8 @@ export const safety = C.documents.filter((d) => d.type.startsWith("safety-")).ma
 const leaderList = C.people.filter((p) => p.roles.some((r) => r.role === "leader"));
 export const leaders = [...new Set(leaderList.map((p) => p.roles[0].title!.zh))].map((zh) => ({ role: leaderList.find((p) => p.roles[0].title!.zh === zh)!.roles[0].title as Text, names: leaderList.filter((p) => p.roles[0].title!.zh === zh).map((p) => p.name.zh) }));
 export const committees = C.committees.filter((c) => c.kind === "local").map((c) => ({ id: c.id, city: c.city as Text, name: c.name as Text }));
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 /** Documents open their file on this site once it's copied, and the old site's page until then. */
-export const documents: Doc[] = C.documents.filter((d) => !d.type.startsWith("safety-")).map((d) => ({ id: d.id, type: d.type, title: both(d.title), date: d.date, source: d.files[0] ? `${base}/${d.files[0].src}` : (d.legacy?.url ?? "") }));
+export const documents: Doc[] = C.documents.filter((d) => !d.type.startsWith("safety-")).map((d) => ({ id: d.id, type: d.type, title: both(d.title), date: d.date, source: d.files[0] ? fileHref(d.files[0].src) : (d.legacy?.url ?? "") }));
 export const docTypes = docTypeNames;
 
 // ---------- Dates, money ----------

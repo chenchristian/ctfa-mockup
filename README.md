@@ -7,7 +7,7 @@ CTFA's name, logo, photos and text belong to CTFA and their owners. Club crests 
 ## Run it
 
     npm install
-    npm run media      (photos and files from ../scraped-data into public/media/, kept out of git)
+    npm run media      (attachments from ../scraped-data into public/media/files/; kept out of git, so the public demo links to the same files on CTFA's site)
     npm run dev
 
 To bring in posts copied from CTFA's old site (`../tools/copy_posts.py`): `npm run import:posts`, then `npm run media` and `npm run check:content`.

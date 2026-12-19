@@ -2,4 +2,4 @@ node_modules/
 dist/
 .astro/
 .DS_Store
-public/media/
+public/media/files/

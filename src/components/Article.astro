@@ -4,7 +4,7 @@ import MatchCard from "./MatchCard.astro";
 import NewsCard from "./NewsCard.astro";
 import Body from "./Body.astro";
 import { asset, date, href } from "../lib/i18n";
-import { categories, fixtures, news, noticeTypes, reportOf, type Lang, type News } from "../lib/data";
+import { categories, fileHref, fixtures, news, noticeTypes, reportOf, type Lang, type News } from "../lib/data";
 interface Props { lang: Lang; n: News }
 const { lang, n } = Astro.props;
 const zh = lang === "zh";
@@ -26,7 +26,7 @@ const i = news.indexOf(n), more = [...news.filter((x) => x !== n && x.category =
       <div class="text">
         {chineseOnly && <p class="src top">This post is in Chinese only for now; an English version is on the way.</p>}
         <div lang={chineseOnly ? "zh-Hant-TW" : undefined}><Body blocks={blocks} lang={chineseOnly ? "zh" : lang} lead={n.kind === "news"} /></div>
-        {n.attachments.length > 0 && <div class="files"><h2>{zh ? "附件" : "Attachments"}</h2><ul>{n.attachments.map((f) => <li><a href={asset(f.src)}><b>{f.name}</b><span>{f.kind.toUpperCase()}{f.bytes ? ` · ${size(f.bytes)}` : ""}</span></a></li>)}</ul></div>}
+        {n.attachments.length > 0 && <div class="files"><h2>{zh ? "附件" : "Attachments"}</h2><ul>{n.attachments.map((f) => <li><a href={fileHref(f.src)}><b>{f.name}</b><span>{f.kind.toUpperCase()}{f.bytes ? ` · ${size(f.bytes)}` : ""}</span></a></li>)}</ul></div>}
         {!zh && !chineseOnly && n.source && <p class="src">Condensed from CTFA's Chinese report. <a href={n.source}>Read the original</a></p>}</div>
       <aside>{match && <div class="match"><h2>{zh ? "相關比賽" : "The match"}</h2><MatchCard lang={lang} f={match} /></div>}
         <div class="share"><h2>{zh ? "分享" : "Share"}</h2><p><button class="btn blue copy" data-done={zh ? "已複製" : "Copied"}>{zh ? "複製連結" : "Copy link"}</button><a class="btn line" data-to="https://social-plugins.line.me/lineit/share?url=" href="https://line.me/">LINE</a><a class="btn fb" data-to="https://www.facebook.com/sharer/sharer.php?u=" href="https://www.facebook.com/">Facebook</a></p></div></aside>
