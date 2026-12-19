@@ -1,0 +1,15 @@
+[
+  {
+    "id": "keelung",
+    "kind": "local",
+    "name": {
+      "zh": "基隆市體育會足球委員會",
+      "en": "Keelung Football Committee"
+    },
+    "city": {
+      "zh": "基隆市",
+      "en": "Keelung"
+    },
+    "origin": "real"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "next-match",
+    "order": 1,
+    "active": true,
+    "kind": "next-match"
+  },
+  {
+    "id": "women-asian-games",
+    "order": 2,
+    "active": true,
+    "kind": "story",
+    "story": 8426,
+    "button": {
+      "label": {
+        "zh": "閱讀全文",
+        "en": "Read the story"
+      },
+      "url": "https://www.ctfa.com.tw/news/8426"
+    }
+  }
+]

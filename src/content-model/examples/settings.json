@@ -1,0 +1,39 @@
+{
+  "name": {
+    "zh": "中華民國足球協會",
+    "en": "Chinese Taipei Football Association"
+  },
+  "short": "CTFA",
+  "contact": {
+    "address": {
+      "zh": "新北市新莊區中央路730號2樓",
+      "en": "2F, No. 730, Zhongyang Rd., Xinzhuang Dist., New Taipei City 242030"
+    },
+    "phone": "+886 2 2596 1185",
+    "email": "info@ctfa.com.tw"
+  },
+  "social": [
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/ctfa.tw",
+      "label": {
+        "zh": "中華足協 Facebook",
+        "en": "CTFA on Facebook"
+      }
+    },
+    {
+      "network": "youtube",
+      "url": "https://www.youtube.com/@CTFATV",
+      "label": {
+        "zh": "中華足協 YouTube",
+        "en": "CTFA on YouTube"
+      }
+    }
+  ],
+  "links": {
+    "registration": "https://ctfaid.ctfa.com.tw/",
+    "tickets": "https://ctfa.kktix.cc/",
+    "tv": "https://www.youtube.com/@CTFATV/streams"
+  },
+  "demo_now": "2026-12-03T12:00+08:00"
+}

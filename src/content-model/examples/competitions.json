@@ -1,0 +1,17 @@
+[
+  {
+    "id": "premier-league",
+    "kind": "league",
+    "organiser": "ctfa",
+    "gender": "men",
+    "name": {
+      "zh": "台灣企業甲級足球聯賽",
+      "en": "Taiwan Football Premier League"
+    },
+    "short": {
+      "zh": "企甲",
+      "en": "Premier League"
+    },
+    "origin": "real"
+  }
+]

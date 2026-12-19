@@ -1,0 +1,27 @@
+[
+  {
+    "id": "kaohsiung-attackers",
+    "name": {
+      "zh": "高雄先鋒",
+      "en": "Kaohsiung Attackers"
+    },
+    "short": {
+      "zh": "高雄先鋒",
+      "en": "Attackers"
+    },
+    "code": "ATK",
+    "city": {
+      "zh": "高雄市",
+      "en": "Kaohsiung"
+    },
+    "crest": {
+      "src": "crests/kaohsiung-attackers.webp",
+      "alt": {
+        "zh": "高雄先鋒隊徽",
+        "en": "Kaohsiung Attackers crest"
+      }
+    },
+    "translation": "machine",
+    "origin": "real"
+  }
+]

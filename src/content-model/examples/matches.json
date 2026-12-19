@@ -1,0 +1,123 @@
+[
+  {
+    "id": "premier-league-3115",
+    "season": "premier-league-2026-27",
+    "stage": "regular",
+    "round": 1,
+    "number": 4,
+    "kickoff": "2026-09-13T15:30+08:00",
+    "venue": "nanzih",
+    "home": {
+      "kind": "club",
+      "id": "taipower"
+    },
+    "away": {
+      "kind": "club",
+      "id": "ac-taipei"
+    },
+    "state": "finished",
+    "score": [
+      1,
+      0
+    ],
+    "video": "AkpvLCED-Bc",
+    "origin": "real",
+    "legacy": {
+      "id": 3115,
+      "url": "https://www.ctfa.com.tw/2026-a/matchreport/67-tfpl2026/3115.html"
+    }
+  },
+  {
+    "id": "women-2026-03-04",
+    "season": "asian-cup-women-2026",
+    "stage": "group",
+    "group": "A",
+    "kickoff": "2026-03-04T13:00+08:00",
+    "city": {
+      "zh": "伯斯",
+      "en": "Perth"
+    },
+    "home": {
+      "kind": "team",
+      "id": "japan"
+    },
+    "away": {
+      "kind": "national",
+      "id": "women"
+    },
+    "state": "finished",
+    "score": [
+      2,
+      0
+    ],
+    "origin": "real"
+  },
+  {
+    "id": "sample-final",
+    "season": "premier-league-2026-27",
+    "kickoff": "2026-11-28T19:00+08:00",
+    "home": {
+      "kind": "club",
+      "id": "hang-yuan"
+    },
+    "away": {
+      "kind": "club",
+      "id": "leopard-cat"
+    },
+    "state": "finished",
+    "score": [
+      2,
+      1
+    ],
+    "origin": "sample",
+    "report": {
+      "home": {
+        "starting": [
+          {
+            "player": "sample-a",
+            "number": 1,
+            "position": "GK"
+          }
+        ],
+        "bench": [
+          {
+            "player": "sample-b",
+            "number": 12
+          }
+        ]
+      },
+      "away": {
+        "starting": [
+          {
+            "player": "sample-c",
+            "number": 1,
+            "position": "GK"
+          }
+        ],
+        "bench": []
+      },
+      "events": [
+        {
+          "minute": 34,
+          "side": "home",
+          "type": "goal",
+          "player": "sample-a"
+        },
+        {
+          "minute": 45,
+          "added": 2,
+          "side": "away",
+          "type": "yellow",
+          "player": "sample-c"
+        },
+        {
+          "minute": 70,
+          "side": "home",
+          "type": "sub",
+          "player": "sample-b",
+          "off": "sample-a"
+        }
+      ]
+    }
+  }
+]

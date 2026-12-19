@@ -1,0 +1,38 @@
+[
+  {
+    "id": "premier-league-2026-27",
+    "competition": "premier-league",
+    "name": {
+      "zh": "2026/27",
+      "en": "2026/27"
+    },
+    "starts": "2026-09-12",
+    "ends": "2027-05-30",
+    "current": true,
+    "teams": [
+      "taipower",
+      "ac-taipei",
+      "kaohsiung-attackers"
+    ],
+    "stages": [
+      {
+        "id": "regular",
+        "name": {
+          "zh": "例行賽",
+          "en": "Regular season"
+        },
+        "kind": "league"
+      }
+    ],
+    "rules": {
+      "tiebreak": [
+        "points",
+        "head-to-head-points",
+        "head-to-head-gd",
+        "gd",
+        "goals"
+      ]
+    },
+    "origin": "real"
+  }
+]

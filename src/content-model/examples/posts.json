@@ -1,0 +1,72 @@
+[
+  {
+    "id": 8570,
+    "kind": "notice",
+    "notice_type": "general",
+    "date": "2026-12-02",
+    "title": {
+      "zh": "「系統通知信-年費通知」說明",
+      "en": "About the annual fee message sent by the registration system"
+    },
+    "body": {
+      "zh": [
+        {
+          "type": "p",
+          "text": "（全文自舊網站匯入）"
+        }
+      ],
+      "en": null
+    },
+    "attachments": [
+      {
+        "src": "files/8570/notice.pdf",
+        "name": "年費通知說明.pdf",
+        "kind": "pdf",
+        "legacy_url": "https://www.ctfa.com.tw/images/8570.pdf"
+      }
+    ],
+    "tags": {
+      "topics": [
+        "governance"
+      ]
+    },
+    "translation": "machine",
+    "origin": "real",
+    "legacy": {
+      "id": 8570,
+      "url": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/announcement/8570-20261202-2052.html",
+      "section": "足協公告"
+    }
+  },
+  {
+    "id": 8540,
+    "kind": "notice",
+    "notice_type": "course",
+    "date": "2026-11-09",
+    "title": {
+      "zh": "115年D級裁判講習會實施計畫(台東縣)12/25-12/27",
+      "en": "Grade D referee course, Taitung, 25–27 December"
+    },
+    "body": {
+      "zh": [
+        {
+          "type": "p",
+          "text": "（全文自舊網站匯入）"
+        }
+      ],
+      "en": null
+    },
+    "tags": {
+      "topics": [
+        "refereeing"
+      ]
+    },
+    "translation": "machine",
+    "origin": "real",
+    "legacy": {
+      "id": 8540,
+      "url": "https://www.ctfa.com.tw/judge/judge-announce/8540-202611091035.html",
+      "section": "裁判講習"
+    }
+  }
+]

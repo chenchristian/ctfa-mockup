@@ -1,0 +1,46 @@
+[
+  {
+    "id": "child-safeguarding",
+    "section": "safety",
+    "title": {
+      "zh": "兒少保護",
+      "en": "Child safeguarding"
+    },
+    "body": {
+      "zh": [
+        {
+          "type": "h",
+          "level": 2,
+          "text": "如何通報"
+        },
+        {
+          "type": "p",
+          "text": "如有立即危險，請撥打 110。"
+        }
+      ],
+      "en": [
+        {
+          "type": "h",
+          "level": 2,
+          "text": "How to report"
+        },
+        {
+          "type": "p",
+          "text": "If a child is in immediate danger, call 110."
+        }
+      ]
+    },
+    "contacts": [
+      {
+        "label": {
+          "zh": "保護專線",
+          "en": "Protection hotline"
+        },
+        "phone": "113"
+      }
+    ],
+    "updated": "2026-12-03",
+    "translation": "checked",
+    "origin": "real"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "women",
+    "group": "senior",
+    "gender": "women",
+    "name": {
+      "zh": "女子國家代表隊",
+      "en": "Women's national team"
+    },
+    "coach": "patrick-de-wilde",
+    "squad": {
+      "name": {
+        "zh": "2026年亞運參賽名單",
+        "en": "2026 Asian Games squad"
+      },
+      "announced": "2026-07-17",
+      "post": 8366,
+      "players": [
+        {
+          "person": "wang-yu-ting",
+          "number": 1
+        }
+      ]
+    },
+    "origin": "real"
+  }
+]

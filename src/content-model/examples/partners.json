@@ -1,0 +1,22 @@
+[
+  {
+    "id": "thsr",
+    "name": {
+      "zh": "台灣高鐵",
+      "en": "Taiwan High Speed Rail"
+    },
+    "url": "https://www.thsrc.com.tw/",
+    "logo": {
+      "src": "partners/thsr.webp",
+      "alt": {
+        "zh": "台灣高鐵",
+        "en": "Taiwan High Speed Rail"
+      },
+      "width": 339,
+      "height": 99
+    },
+    "tier": "official",
+    "order": 2,
+    "active": true
+  }
+]
