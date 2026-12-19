@@ -3,13 +3,14 @@
     "id": "keelung",
     "kind": "local",
     "name": {
-      "zh": "基隆市體育會足球委員會",
-      "en": "Keelung Football Committee"
+      "en": "Keelung Football Committee",
+      "zh": "基隆市體育會足球委員會"
     },
     "city": {
-      "zh": "基隆市",
-      "en": "Keelung"
+      "en": "Keelung",
+      "zh": "基隆市"
     },
+    "members": [],
     "origin": "real"
   }
 ]

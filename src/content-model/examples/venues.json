@@ -2,12 +2,8 @@
   {
     "id": "nanzih",
     "name": {
-      "zh": "楠梓足球場",
-      "en": "Nanzih Football Stadium"
-    },
-    "city": {
-      "zh": "高雄市",
-      "en": "Kaohsiung"
+      "en": "Nanzih Football Stadium",
+      "zh": "楠梓足球場"
     },
     "origin": "real"
   }

@@ -1,0 +1,440 @@
+[
+ {
+  "id": "japan",
+  "kind": "nation",
+  "name": {
+   "en": "Japan",
+   "zh": "日本"
+  },
+  "origin": "real",
+  "code": "JPN",
+  "flag": "jp"
+ },
+ {
+  "id": "vietnam",
+  "kind": "nation",
+  "name": {
+   "en": "Vietnam",
+   "zh": "越南"
+  },
+  "origin": "real",
+  "code": "VIE",
+  "flag": "vn"
+ },
+ {
+  "id": "india",
+  "kind": "nation",
+  "name": {
+   "en": "India",
+   "zh": "印度"
+  },
+  "origin": "real",
+  "code": "IND",
+  "flag": "in"
+ },
+ {
+  "id": "china",
+  "kind": "nation",
+  "name": {
+   "en": "China",
+   "zh": "中國"
+  },
+  "origin": "real",
+  "code": "CHN",
+  "flag": "cn"
+ },
+ {
+  "id": "north-korea",
+  "kind": "nation",
+  "name": {
+   "en": "North Korea",
+   "zh": "北韓"
+  },
+  "origin": "real",
+  "code": "PRK",
+  "flag": "kp"
+ },
+ {
+  "id": "northern-mariana-islands",
+  "kind": "nation",
+  "name": {
+   "en": "Northern Mariana Islands",
+   "zh": "北馬里亞納群島"
+  },
+  "origin": "real",
+  "code": "NMI",
+  "flag": "mp"
+ },
+ {
+  "id": "south-korea",
+  "kind": "nation",
+  "name": {
+   "en": "South Korea",
+   "zh": "南韓"
+  },
+  "origin": "real",
+  "code": "KOR",
+  "flag": "kr"
+ },
+ {
+  "id": "thailand",
+  "kind": "nation",
+  "name": {
+   "en": "Thailand",
+   "zh": "泰國"
+  },
+  "origin": "real",
+  "code": "THA",
+  "flag": "th"
+ },
+ {
+  "id": "south-africa",
+  "kind": "nation",
+  "name": {
+   "en": "South Africa",
+   "zh": "南非"
+  },
+  "origin": "real",
+  "code": "RSA",
+  "flag": "za"
+ },
+ {
+  "id": "papua-new-guinea",
+  "kind": "nation",
+  "name": {
+   "en": "Papua New Guinea",
+   "zh": "巴布亞紐幾內亞"
+  },
+  "origin": "real",
+  "code": "PNG",
+  "flag": "pg"
+ },
+ {
+  "id": "ecuador",
+  "kind": "nation",
+  "name": {
+   "en": "Ecuador",
+   "zh": "厄瓜多"
+  },
+  "origin": "real",
+  "code": "ECU",
+  "flag": "ec"
+ },
+ {
+  "id": "sri-lanka",
+  "kind": "nation",
+  "name": {
+   "en": "Sri Lanka",
+   "zh": "斯里蘭卡"
+  },
+  "origin": "real",
+  "code": "SRI",
+  "flag": "lk"
+ },
+ {
+  "id": "kyrgyzstan",
+  "kind": "nation",
+  "name": {
+   "en": "Kyrgyzstan",
+   "zh": "吉爾吉斯"
+  },
+  "origin": "real",
+  "code": "KGZ",
+  "flag": "kg"
+ },
+ {
+  "id": "laos",
+  "kind": "nation",
+  "name": {
+   "en": "Laos",
+   "zh": "寮國"
+  },
+  "origin": "real",
+  "code": "LAO"
+ },
+ {
+  "id": "cambodia",
+  "kind": "nation",
+  "name": {
+   "en": "Cambodia",
+   "zh": "柬埔寨"
+  },
+  "origin": "real",
+  "code": "CAM"
+ },
+ {
+  "id": "singapore",
+  "kind": "nation",
+  "name": {
+   "en": "Singapore",
+   "zh": "新加坡"
+  },
+  "origin": "real",
+  "code": "SGP"
+ },
+ {
+  "id": "bhutan",
+  "kind": "nation",
+  "name": {
+   "en": "Bhutan",
+   "zh": "不丹"
+  },
+  "origin": "real",
+  "code": "BHU"
+ },
+ {
+  "id": "macau",
+  "kind": "nation",
+  "name": {
+   "en": "Macau",
+   "zh": "澳門"
+  },
+  "origin": "real",
+  "code": "MAC"
+ },
+ {
+  "id": "iran",
+  "kind": "nation",
+  "name": {
+   "en": "Iran",
+   "zh": "伊朗"
+  },
+  "origin": "real",
+  "code": "IRN"
+ },
+ {
+  "id": "uzbekistan",
+  "kind": "nation",
+  "name": {
+   "en": "Uzbekistan",
+   "zh": "烏茲別克"
+  },
+  "origin": "real",
+  "code": "UZB"
+ },
+ {
+  "id": "ximen-es",
+  "kind": "school",
+  "name": {
+   "en": "Ximen",
+   "zh": "西門國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "guoan-es",
+  "kind": "school",
+  "name": {
+   "en": "Guo’an",
+   "zh": "國安國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "wenshan-es",
+  "kind": "school",
+  "name": {
+   "en": "Wenshan",
+   "zh": "文山國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "minhe-es",
+  "kind": "school",
+  "name": {
+   "en": "Minhe",
+   "zh": "民和國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "shunan-es",
+  "kind": "school",
+  "name": {
+   "en": "Shun’an",
+   "zh": "順安國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "xitun-es",
+  "kind": "school",
+  "name": {
+   "en": "Xitun",
+   "zh": "西屯國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "jiande-es",
+  "kind": "school",
+  "name": {
+   "en": "Jiande",
+   "zh": "建德國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "zhongshan-es",
+  "kind": "school",
+  "name": {
+   "en": "Zhongshan",
+   "zh": "中山國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "fengli-es",
+  "kind": "school",
+  "name": {
+   "en": "Fengli",
+   "zh": "豐里國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "ruixing-es",
+  "kind": "school",
+  "name": {
+   "en": "Ruixing",
+   "zh": "瑞興國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "xiehe-es",
+  "kind": "school",
+  "name": {
+   "en": "Xiehe",
+   "zh": "協和國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "qingshui-es",
+  "kind": "school",
+  "name": {
+   "en": "Qingshui",
+   "zh": "清水國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "tianmu-es",
+  "kind": "school",
+  "name": {
+   "en": "Tianmu",
+   "zh": "天母國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "tongan-es",
+  "kind": "school",
+  "name": {
+   "en": "Tong’an",
+   "zh": "同安國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "beicheng-es",
+  "kind": "school",
+  "name": {
+   "en": "Beicheng",
+   "zh": "北成國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "nanping-es",
+  "kind": "school",
+  "name": {
+   "en": "Nanping",
+   "zh": "南屏國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "chenggong-es",
+  "kind": "school",
+  "name": {
+   "en": "Chenggong",
+   "zh": "成功國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "nanguo-es",
+  "kind": "school",
+  "name": {
+   "en": "Nanguo",
+   "zh": "南郭國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "jinhu-es",
+  "kind": "school",
+  "name": {
+   "en": "Jinhu",
+   "zh": "金湖國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "kaixuan-es",
+  "kind": "school",
+  "name": {
+   "en": "Kaixuan",
+   "zh": "凱旋國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "shidong-whirlwind-es",
+  "kind": "school",
+  "name": {
+   "en": "Shidong Whirlwind",
+   "zh": "士東旋風"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "fengxiang-es",
+  "kind": "school",
+  "name": {
+   "en": "Fengxiang",
+   "zh": "鳳翔國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "laicuo-es",
+  "kind": "school",
+  "name": {
+   "en": "Laicuo",
+   "zh": "賴厝國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "qiaoai-es",
+  "kind": "school",
+  "name": {
+   "en": "Qiao’ai",
+   "zh": "僑愛國小"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "luzhou-es",
+  "kind": "school",
+  "name": {
+   "en": "Luzhou",
+   "zh": "蘆洲國小"
+  },
+  "origin": "real"
+ }
+]

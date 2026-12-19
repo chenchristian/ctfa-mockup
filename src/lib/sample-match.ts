@@ -1,25 +1,33 @@
-import type { Text } from "./data";
+import { sampleMatch as m, venue as venueName, type Text } from "./data";
 /**
  * INVENTED. The clubs are real; the match is not. Players are shirt numbers, so no real person is shown doing something that never happened.
- * Match Center plan: staff enter these on the match-day form (line-ups before kick-off, goals, cards and substitutions as they go or at full time).
+ * The match itself is the record "sample" in content/matches.json, in the shape staff will fill in on the match-day form
+ * (line-ups before kick-off, goals, cards and substitutions as they go or at full time).
  * There is no running clock or live stats in this plan; those belong to Fan Platform.
  */
 export interface Ev { m: number; s: 0 | 1; k: "goal" | "card" | "sub"; no: number; on?: number }
-export const teams = ["hang-yuan", "leopard-cat"] as const;
-export const kickoff = "2026-11-28T19:00:00+08:00";
-export const venue: Text = { en: "Fu Jen Catholic University Stadium", zh: "輔仁大學足球場" };
-export const events: Ev[] = [
-  { m: 23, s: 1, k: "goal", no: 9 },
-  { m: 41, s: 0, k: "card", no: 6 },
-  { m: 58, s: 0, k: "goal", no: 10 },
-  { m: 66, s: 1, k: "sub", no: 11, on: 17 },
-  { m: 70, s: 0, k: "sub", no: 8, on: 14 },
-  { m: 74, s: 1, k: "card", no: 4 },
-  { m: 83, s: 0, k: "goal", no: 7 },
-];
-export const score = [0, 1].map((s) => events.filter((e) => e.k === "goal" && e.s === s).length) as [number, number];
+const num = (player: string) => Number(player.replace("#", ""));
+const sides = ["home", "away"] as const;
+export const teams = sides.map((s) => (m[s] as { id: string }).id) as [string, string];
+export const kickoff = m.kickoff;
+export const venue: Text = venueName(m.venue ?? null)!;
+export const events: Ev[] = m.report!.events.map((e) => {
+  const s = sides.indexOf(e.side) as 0 | 1;
+  if (e.type === "sub") return { m: e.minute, s, k: "sub", no: num(e.off!), on: num(e.player) };
+  return { m: e.minute, s, k: e.type === "yellow" ? "card" : "goal", no: num(e.player) };
+});
+export const score = m.score!;
+
+/**
+ * Where each starting player stands, by formation: [distance from own goal 0–100, across the pitch 0–100],
+ * in the order the line-up lists them (goalkeeper, defenders right to left, midfield, attack). Part of the design, not the content.
+ */
+const SPOTS: Record<string, [number, number][]> = {
+  "4-3-3": [[7, 50], [27, 88], [23, 63], [23, 37], [27, 12], [46, 50], [57, 74], [57, 26], [82, 85], [87, 50], [82, 15]],
+  "4-4-2": [[7, 50], [27, 88], [23, 63], [23, 37], [27, 12], [54, 86], [49, 61], [49, 39], [54, 14], [84, 64], [84, 36]],
+};
 /** [shirt number, distance from own goal 0–100, across the pitch 0–100] */
-export const lineups: { shape: string; start: [number, number, number][]; bench: number[] }[] = [
-  { shape: "4-3-3", start: [[1, 7, 50], [2, 27, 88], [5, 23, 63], [4, 23, 37], [3, 27, 12], [6, 46, 50], [8, 57, 74], [10, 57, 26], [7, 82, 85], [9, 87, 50], [11, 82, 15]], bench: [12, 13, 14, 15, 16, 18, 19] },
-  { shape: "4-4-2", start: [[1, 7, 50], [2, 27, 88], [4, 23, 63], [5, 23, 37], [3, 27, 12], [7, 54, 86], [6, 49, 61], [8, 49, 39], [11, 54, 14], [9, 84, 64], [10, 84, 36]], bench: [12, 13, 14, 15, 17, 20, 21] },
-];
+export const lineups: { shape: string; start: [number, number, number][]; bench: number[] }[] = sides.map((s) => {
+  const l = m.report![s], spots = SPOTS[l.formation!];
+  return { shape: l.formation!, start: l.starting.map((p, i) => [p.number, spots[i][0], spots[i][1]] as [number, number, number]), bench: l.bench.map((p) => p.number) };
+});

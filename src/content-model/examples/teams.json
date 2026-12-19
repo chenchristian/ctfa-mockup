@@ -3,28 +3,11 @@
     "id": "japan",
     "kind": "nation",
     "name": {
-      "zh": "日本",
-      "en": "Japan"
+      "en": "Japan",
+      "zh": "日本"
     },
+    "origin": "real",
     "code": "JPN",
-    "flag": "jp",
-    "origin": "real"
-  },
-  {
-    "id": "ximen-es",
-    "kind": "school",
-    "name": {
-      "zh": "西門國小",
-      "en": "Ximen Elementary"
-    },
-    "short": {
-      "zh": "西門",
-      "en": "Ximen"
-    },
-    "city": {
-      "zh": "臺北市",
-      "en": "Taipei"
-    },
-    "origin": "real"
+    "flag": "jp"
   }
 ]

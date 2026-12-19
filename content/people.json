@@ -1,0 +1,1705 @@
+[
+ {
+  "id": "leader-01",
+  "name": {
+   "zh": "姚仁恭",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "President",
+     "zh": "理事長"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-02",
+  "name": {
+   "zh": "魏寶生",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Vice presidents",
+     "zh": "副理事長"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-03",
+  "name": {
+   "zh": "戴遐齡",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Vice presidents",
+     "zh": "副理事長"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-04",
+  "name": {
+   "zh": "王筱薰",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Vice presidents",
+     "zh": "副理事長"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-05",
+  "name": {
+   "zh": "強木在",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-06",
+  "name": {
+   "zh": "曾品皓",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-07",
+  "name": {
+   "zh": "郭志恆",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-08",
+  "name": {
+   "zh": "方錦龍",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-09",
+  "name": {
+   "zh": "高淑霞",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-10",
+  "name": {
+   "zh": "羅建輝",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-11",
+  "name": {
+   "zh": "陳俊豪",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Executive committee",
+     "zh": "理事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-12",
+  "name": {
+   "zh": "彭臺臨",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Supervisors",
+     "zh": "監事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-13",
+  "name": {
+   "zh": "蕭永福",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Supervisors",
+     "zh": "監事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "leader-14",
+  "name": {
+   "zh": "陳雙全",
+   "en": null
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "leader",
+    "title": {
+     "en": "Supervisors",
+     "zh": "監事"
+    },
+    "group": "board"
+   }
+  ],
+  "translation": "none",
+  "origin": "real"
+ },
+ {
+  "id": "wang-chieh",
+  "name": {
+   "en": "Wang Chieh",
+   "zh": "王婕"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, women",
+     "zh": "女子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, women",
+    "zh": "女子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "yang-shu-ting",
+  "name": {
+   "en": "Yang Shu-Ting",
+   "zh": "楊舒婷"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, women",
+     "zh": "女子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, women",
+    "zh": "女子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "liu-hsiang-shao",
+  "name": {
+   "en": "Liu Hsiang-Shao",
+   "zh": "劉祥紹"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, men",
+     "zh": "男子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, men",
+    "zh": "男子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "chen-hsin-chuan",
+  "name": {
+   "en": "Chen Hsin-Chuan",
+   "zh": "陳信全"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, men",
+     "zh": "男子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, men",
+    "zh": "男子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "kuo-chia-hao",
+  "name": {
+   "en": "Kuo Chia-Hao",
+   "zh": "郭家豪"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, men",
+     "zh": "男子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, men",
+    "zh": "男子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "lin-te-en",
+  "name": {
+   "en": "Lin Te-En",
+   "zh": "林德恩"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Referees, men",
+     "zh": "男子國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Referees, men",
+    "zh": "男子國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "yang-chen-yen",
+  "name": {
+   "en": "Yang Chen-Yen",
+   "zh": "楊振艷"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, women",
+     "zh": "女子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, women",
+    "zh": "女子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "chen-hsiao-en",
+  "name": {
+   "en": "Chen Hsiao-En",
+   "zh": "陳曉恩"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "chen-jia-hao",
+  "name": {
+   "en": "Chen Jia-Hao",
+   "zh": "陳家豪"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "kuo-chan-yu",
+  "name": {
+   "en": "Kuo Chan-Yu",
+   "zh": "郭展佑"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "peng-huan-hsuan",
+  "name": {
+   "en": "Peng Huan-Hsuan",
+   "zh": "彭奐軒"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "lin-ching-tang",
+  "name": {
+   "en": "Lin Ching-Tang",
+   "zh": "林璟棠"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "kuo-po-hung",
+  "name": {
+   "en": "Kuo Po-Hung",
+   "zh": "郭博弘"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Assistant referees, men",
+     "zh": "男子國際助理裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Assistant referees, men",
+    "zh": "男子國際助理裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "lee-po-fu",
+  "name": {
+   "en": "Lee Po-Fu",
+   "zh": "李柏甫"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Futsal referees, men",
+     "zh": "男子五人制國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Futsal referees, men",
+    "zh": "男子五人制國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "chen-shin-shan",
+  "name": {
+   "en": "Chen Shin-Shan",
+   "zh": "陳心善"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "referee",
+    "title": {
+     "en": "Futsal referees, men",
+     "zh": "男子五人制國際裁判"
+    }
+   }
+  ],
+  "translation": "official",
+  "origin": "real",
+  "referee": {
+   "grade": {
+    "en": "Futsal referees, men",
+    "zh": "男子五人制國際裁判"
+   }
+  },
+  "legacy": {
+   "sources": [
+    "https://www.ctfa.com.tw/judge/international-coach/8116-202601061112.html"
+   ]
+  }
+ },
+ {
+  "id": "patrick-de-wilde",
+  "name": {
+   "zh": "Patrick De Wilde",
+   "en": "Patrick De Wilde"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "coach",
+    "title": {
+     "zh": "總教練",
+     "en": "Head coach"
+    },
+    "group": "women"
+   }
+  ],
+  "translation": "official",
+  "origin": "real"
+ },
+ {
+  "id": "wang-yu-ting",
+  "name": {
+   "en": "Wang Yu-ting",
+   "zh": "王郁婷"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "cheng-ssu-yu",
+  "name": {
+   "en": "Cheng Ssu-yu",
+   "zh": "程思瑜"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK",
+   "club": "Taichung Sakura"
+  }
+ },
+ {
+  "id": "liu-ying-chia",
+  "name": {
+   "en": "Liu Ying-chia",
+   "zh": "劉穎嘉"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK",
+   "club": "Gardner-Webb University"
+  }
+ },
+ {
+  "id": "chang-chi-lan",
+  "name": {
+   "en": "Chang Chi-lan",
+   "zh": "張季蘭"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "liao-jie-ning",
+  "name": {
+   "en": "Liao Jie-ning",
+   "zh": "廖婕甯"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF"
+  }
+ },
+ {
+  "id": "pan-yen-hsin",
+  "name": {
+   "en": "Pan Yen-hsin",
+   "zh": "潘彥昕"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "chen-ying-hui",
+  "name": {
+   "en": "Chen Ying-hui",
+   "zh": "陳英惠"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Taichung Blue Whale"
+  }
+ },
+ {
+  "id": "huang-ke-sin",
+  "name": {
+   "en": "Huang Ke-sin",
+   "zh": "黃可欣"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "su-sin-yun",
+  "name": {
+   "en": "Su Sin-yun",
+   "zh": "蘇芯芸"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "chuan-tzu-yu",
+  "name": {
+   "en": "Chuan Tzu-yu",
+   "zh": "全子宇"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF"
+  }
+ },
+ {
+  "id": "minori-wakabayashi",
+  "name": {
+   "en": "Minori Wakabayashi",
+   "zh": "若林美里"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "maho-tanaka",
+  "name": {
+   "en": "Maho Tanaka",
+   "zh": "田中麻帆"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Taichung Blue Whale"
+  }
+ },
+ {
+  "id": "hsu-yi-yun",
+  "name": {
+   "en": "Hsu Yi-yun",
+   "zh": "許翊筠"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Sunny Bank AC Taipei"
+  }
+ },
+ {
+  "id": "saki-matsunaga",
+  "name": {
+   "en": "Saki Matsunaga",
+   "zh": "松永早姬"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "wu-kai-ching",
+  "name": {
+   "en": "Wu Kai-ching",
+   "zh": "吳愷晴"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "tseng-yun-ching",
+  "name": {
+   "en": "Tseng Yun-ching",
+   "zh": "曾筠晴"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Sunny Bank AC Taipei"
+  }
+ },
+ {
+  "id": "chen-yu-chin",
+  "name": {
+   "en": "Chen Yu-chin",
+   "zh": "陳昱嫀"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "he-jia-shiuan",
+  "name": {
+   "en": "He Jia-shiuan",
+   "zh": "何家瑄"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "lin-hsin-hui",
+  "name": {
+   "en": "Lin Hsin-hui",
+   "zh": "林欣卉"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Guangxi Pingguo Beinong"
+  }
+ },
+ {
+  "id": "liu-yu-chiao",
+  "name": {
+   "en": "Liu Yu-chiao",
+   "zh": "劉于喬"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "chen-jin-wen",
+  "name": {
+   "en": "Chen Jin-wen",
+   "zh": "陳妗文"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "su-yu-hsuan",
+  "name": {
+   "en": "Su Yu-hsuan",
+   "zh": "蘇育萱"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Henan"
+  }
+ },
+ {
+  "id": "hsiao-ya-hsuan",
+  "name": {
+   "en": "Hsiao Ya-hsuan",
+   "zh": "蕭雅瑄"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "women"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {}
+ },
+ {
+  "id": "matt-ross",
+  "name": {
+   "zh": "Matt Ross",
+   "en": "Matt Ross"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "coach",
+    "title": {
+     "zh": "總教練",
+     "en": "Head coach"
+    },
+    "group": "men"
+   }
+  ],
+  "translation": "official",
+  "origin": "real"
+ },
+ {
+  "id": "huang-chiu-lin",
+  "name": {
+   "en": "Huang Chiu-lin",
+   "zh": "黃秋霖"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK",
+   "club": "Taipower"
+  }
+ },
+ {
+  "id": "odo-jacobs",
+  "name": {
+   "en": "Odo Jacobs",
+   "zh": "亞歐都"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "tsai-shuo-che",
+  "name": {
+   "en": "Tsai Shuo-che",
+   "zh": "蔡碩哲"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "GK"
+  }
+ },
+ {
+  "id": "christopher-tiao",
+  "name": {
+   "en": "Christopher Tiao",
+   "zh": "刁天龍"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "One Knoxville"
+  }
+ },
+ {
+  "id": "wang-yi-you",
+  "name": {
+   "en": "Wang Yi-you",
+   "zh": "Wang Yi-you"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Taichung Rock"
+  }
+ },
+ {
+  "id": "kuo-po-wei",
+  "name": {
+   "en": "Kuo Po-wei",
+   "zh": "郭博瑋"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Tainan City TSG"
+  }
+ },
+ {
+  "id": "huang-chun-lin",
+  "name": {
+   "en": "Huang Chun-lin",
+   "zh": "黃畯璘"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "martin-baudelet",
+  "name": {
+   "en": "Martin Baudelet",
+   "zh": "簡柏庭"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Erie Commodores"
+  }
+ },
+ {
+  "id": "martin-chen",
+  "name": {
+   "en": "Martin Chen",
+   "zh": "Martin Chen"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Sunny Bank AC Taipei"
+  }
+ },
+ {
+  "id": "kao-ching-hang",
+  "name": {
+   "en": "Kao Ching-hang",
+   "zh": "Kao Ching-hang"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "DF",
+   "club": "Tokai University"
+  }
+ },
+ {
+  "id": "tu-shao-chieh",
+  "name": {
+   "en": "Tu Shao-chieh",
+   "zh": "涂紹捷"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Taipower"
+  }
+ },
+ {
+  "id": "tsai-meng-chen",
+  "name": {
+   "en": "Tsai Meng-chen",
+   "zh": "蔡孟辰"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Sunny Bank AC Taipei"
+  }
+ },
+ {
+  "id": "wu-chun-ching",
+  "name": {
+   "en": "Wu Chun-ching",
+   "zh": "吳俊青"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Tainan City TSG"
+  }
+ },
+ {
+  "id": "chen-po-liang",
+  "name": {
+   "en": "Chen Po-liang",
+   "zh": "陳柏良"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Jiangxi Dingnan United"
+  }
+ },
+ {
+  "id": "lai-yi-chiao",
+  "name": {
+   "en": "Lai Yi-chiao",
+   "zh": "Lai Yi-chiao"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "Taichung Futuro"
+  }
+ },
+ {
+  "id": "chang-ssu-yu",
+  "name": {
+   "en": "Chang Ssu-yu",
+   "zh": "Chang Ssu-yu"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "MF",
+   "club": "New Taipei Hang Yuan"
+  }
+ },
+ {
+  "id": "chen-hao-wei",
+  "name": {
+   "en": "Chen Hao-wei",
+   "zh": "陳浩瑋"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Shijiazhuang Gongfu"
+  }
+ },
+ {
+  "id": "yu-yao-hsing",
+  "name": {
+   "en": "Yu Yao-hsing",
+   "zh": "游耀興"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Guangxi Hengchen"
+  }
+ },
+ {
+  "id": "jhon-benchy",
+  "name": {
+   "en": "Jhon Benchy",
+   "zh": "班奇"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Kaohsiung Attackers"
+  }
+ },
+ {
+  "id": "chang-hsu-yang",
+  "name": {
+   "en": "Chang Hsu-yang",
+   "zh": "Chang Hsu-yang"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW"
+  }
+ },
+ {
+  "id": "huang-wei-chieh",
+  "name": {
+   "en": "Huang Wei-chieh",
+   "zh": "黃偉傑"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Sunny Bank AC Taipei"
+  }
+ },
+ {
+  "id": "yang-chao-jing",
+  "name": {
+   "en": "Yang Chao-jing",
+   "zh": "楊朝景"
+  },
+  "name_confirmed": true,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Taichung Rock"
+  }
+ },
+ {
+  "id": "lai-wei",
+  "name": {
+   "en": "Lai Wei",
+   "zh": "Lai Wei"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "player",
+    "group": "men"
+   }
+  ],
+  "translation": "checked",
+  "origin": "real",
+  "player": {
+   "position": "FW",
+   "club": "Taipower"
+  }
+ },
+ {
+  "id": "makoto-kametani",
+  "name": {
+   "en": "Makoto Kametani",
+   "zh": "龜谷誠"
+  },
+  "name_confirmed": false,
+  "roles": [
+   {
+    "role": "coach",
+    "title": {
+     "zh": "總教練",
+     "en": "Head coach"
+    },
+    "group": "men-u15"
+   }
+  ],
+  "translation": "official",
+  "origin": "real"
+ }
+]

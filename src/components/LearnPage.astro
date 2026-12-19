@@ -1,16 +1,14 @@
 ---
 import Page from "../layouts/Page.astro";
 import { date, day, href } from "../lib/i18n";
-import { courses, courseState, cpd, documents, docTypes, money, referees, site, type Course, type Cpd, type CourseState, type Lang } from "../lib/data";
+import { courses, courseState, sampleCourses, cpd, documents, docTypes, money, referees, site, type Course, type Cpd, type CourseState, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === "zh";
-// INVENTED, so an open course can be shown: every real license course had stopped taking entries on the demo date. Real sign-ups happen in the Registration System.
-const sample: Course = { id: 0, role: "coach", level: { en: "CTFA D License", zh: "CTFA D級" }, city: { en: "New Taipei", zh: "新北市" }, start: "2027-01-15", end: "2027-01-17", cancelled: false, source: "", seats: 24, deadline: "2026-12-31", fee: 1500, venue: { en: "Sample venue", zh: "示範場地" }, who: { en: "Aged 20 or over, high school graduate", zh: "年滿20歲，高中以上畢業" } };
 const order: CourseState[] = ["open", "closed", "running", "finished", "cancelled"];
 type Row = Course | Cpd;
 const isCpd = (c: Row): c is Cpd => "title" in c;
-const list = [sample, ...courses, ...cpd].sort((a, b) => order.indexOf(courseState(a)) - order.indexOf(courseState(b)) || (b.start ?? "").localeCompare(a.start ?? ""));
+const list = [...sampleCourses, ...courses, ...cpd].sort((a, b) => order.indexOf(courseState(a)) - order.indexOf(courseState(b)) || (b.start ?? "").localeCompare(a.start ?? ""));
 const label: Record<CourseState, string> = zh ? { open: "報名中", closed: "報名截止", running: "進行中", finished: "已結束", cancelled: "已取消" } : { open: "Open", closed: "Entries closed", running: "Under way", finished: "Finished", cancelled: "Canceled" };
 const d = (x: string) => day(lang, `${x}T12:00:00+08:00`);
 const roleName = (c: Row) => (c.role === "referee" ? (zh ? "裁判" : "Referee") : zh ? "教練" : "Coach");
@@ -37,7 +35,7 @@ const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find
       <p class="count" role="status" data-one={zh ? "個講習" : "course"} data-many={zh ? "個講習" : "courses"}></p>
       <ul class="courses">{list.map((c) => { const st = courseState(c); return (
         <li data-k={isCpd(c) ? "cpd" : "license"} data-r={c.role} data-city={c.city.en} data-state={st} class:list={[st]}>
-          <p class="line"><span class="st">{label[st]}</span><span>{roleName(c)}</span>{c.id === 0 && <span class="sample">{zh ? "示範講習" : "Sample course"}</span>}</p>
+          <p class="line"><span class="st">{label[st]}</span><span>{roleName(c)}</span>{sampleCourses.includes(c as Course) && <span class="sample">{zh ? "示範講習" : "Sample course"}</span>}</p>
           <h2>{name(c)}</h2>
           <dl><div><dt>{zh ? "日期" : "Dates"}</dt><dd>{c.start ? (c.start === c.end ? d(c.start) : zh ? `${d(c.start)} 至 ${d(c.end!)}` : `${d(c.start)} to ${d(c.end!)}`) : zh ? "已取消" : "Canceled"}</dd></div>
             <div><dt>{zh ? "地點" : "Where"}</dt><dd>{[c.city[lang], c.venue?.[lang]].filter(Boolean).join(zh ? "，" : ", ")}</dd></div>
@@ -46,7 +44,7 @@ const groups = ["coaches", "referees", "laws"].map((k) => ({ name: docTypes.find
             {c.seats && <div><dt>{zh ? "名額" : "Places"}</dt><dd>{c.seats}</dd></div>}
             {c.fee !== undefined && <div><dt>{zh ? "費用" : "Cost"}</dt><dd>{c.fee ? money(c.fee) : zh ? "免費" : "Free"}</dd></div>}
             {c.deadline && <div><dt>{zh ? "報名截止" : "Enter by"}</dt><dd>{d(c.deadline)}</dd></div>}</dl>
-          {c.id === 0 ? <a class="btn join" href={site.links.registration}>{zh ? "前往註冊系統報名" : "Sign up in the Registration System"}</a> : <a class="more" href={c.source}>{zh ? "實施計畫" : "Course notice (Chinese)"}</a>}
+          {sampleCourses.includes(c as Course) ? <a class="btn join" href={site.links.registration}>{zh ? "前往註冊系統報名" : "Sign up in the Registration System"}</a> : <a class="more" href={c.source}>{zh ? "實施計畫" : "Course notice (Chinese)"}</a>}
         </li>); })}</ul>
       <p class="none" hidden>{zh ? "沒有符合條件的講習。請試試其他縣市或狀態。" : "No courses match. Try another county or status."}</p>
     </div>

@@ -7,7 +7,7 @@
  *
  * Rules that apply everywhere:
  * - Ids are short lowercase slugs ("hang-yuan") or, for content carried over from the old site, its old id.
- * - Dates are ISO: "2026-12-07"; times always carry Taiwan's offset: "2026-12-07T19:00+08:00".
+ * - Dates are ISO: "2026-12-07"; times carry the local offset: "2026-12-07T19:00+08:00" in Taiwan.
  * - Chinese is required. English may be missing, and `translation` says where it came from.
  * - Paths to images and files are relative to the site's media folder.
  * - Nothing stores something the site can work out (league tables, a team's record, "next match").
@@ -18,7 +18,8 @@ import { z } from "astro/zod";
 
 export const id = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "lowercase letters, numbers and dashes");
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
-const datetime = z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?\+08:00$/, "YYYY-MM-DDTHH:MM+08:00");
+/** With the local time zone: Taiwan is +08:00; a match in Bangkok is +07:00. */
+const datetime = z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?[+-]\d{2}:\d{2}$/, "YYYY-MM-DDTHH:MM+08:00");
 const url = z.url();
 
 /** Chinese and English. Chinese is required; English can wait for translation. */
@@ -28,9 +29,11 @@ export const translation = z.enum(["none", "machine", "checked", "official"]);
 /** Is this real CTFA content or something invented for the demo? Must be "real" at launch. */
 export const origin = z.enum(["real", "sample"]);
 /** Where a record was copied from, so anything can be traced back. Kept in the CMS, never shown. */
-export const legacy = z.object({ id: z.union([z.string(), z.number()]).optional(), url: url.optional(), section: z.string().optional() });
+/** `sources`: other places the facts came from (Wikipedia, AFC), for CTFA to confirm. */
+export const legacy = z.object({ id: z.union([z.string(), z.number()]).optional(), url: url.optional(), section: z.string().optional(), sources: z.array(url).optional() });
 
-export const image = z.object({ src: z.string(), alt: text, width: z.number().int().optional(), height: z.number().int().optional(), credit: z.string().optional(), held: z.boolean().optional() });
+/** `alt` can be left out when the image sits next to a title that says the same thing. */
+export const image = z.object({ src: z.string(), alt: text.optional(), width: z.number().int().optional(), height: z.number().int().optional(), credit: z.string().optional(), held: z.boolean().optional() });
 export const file = z.object({ src: z.string(), name: z.string(), kind: z.enum(["pdf", "doc", "xls", "ppt", "image", "zip", "other"]), bytes: z.number().int().optional(), lang: z.enum(["zh", "en", "both"]).default("zh"), legacy_url: url.optional() });
 export const link = z.object({ label: text, url });
 
@@ -64,6 +67,8 @@ export const settings = z.object({
   name: text,
   short: z.string(),
   contact: z.object({ address: text, phone: z.string(), fax: z.string().optional(), email: z.email(), hours: text.optional(), map: url.optional() }),
+  /** The day the old site was copied. Demo only. */
+  snapshot: date.optional(),
   social: z.array(z.object({ network: z.enum(["facebook", "instagram", "youtube", "line", "threads", "x"]), url, label: text })),
   links: z.object({ registration: url, tickets: url, tv: url }),
   /** The mockup runs on a fixed date so countdowns never go stale. Removed at launch. */
@@ -92,7 +97,7 @@ export const partner = z.object({
   name: text,
   url: url.optional(),
   logo: image,
-  tier: z.enum(["main", "official", "supplier", "media", "government"]),
+  tier: z.enum(["main", "official", "supplier", "media", "government"]).optional(),
   order: z.number().int(),
   active: z.boolean(),
 });
@@ -107,7 +112,10 @@ export const partner = z.object({
 export const post = z.object({
   id: z.number().int(), // the old site's id for carried-over posts; new posts continue from the highest
   kind: z.enum(["news", "notice"]),
-  notice_type: z.enum(["general", "competition", "course", "squad", "tender", "election", "discipline", "job", "finance", "safeguarding"]).optional(),
+  /** News filter on the news page. */
+  category: z.enum(["women", "men", "youth", "leagues", "development", "association"]).optional(),
+  /** Notice filter on the notices page; cup notices use draw, entries, change, links and rules. */
+  notice_type: z.enum(["general", "schedule", "cards", "youth", "discipline", "election", "tender", "jobs", "course", "squad", "finance", "safeguarding", "draw", "entries", "change", "links", "rules"]).optional(),
   date: date,
   updated: date.optional(),
   title: text,
@@ -126,14 +134,16 @@ export const post = z.object({
 
 // ---------- Documents library ----------
 
-export const documentType = z.enum(["statute", "regulation", "competition-rules", "laws-of-the-game", "fifa", "afc", "finance-report", "minutes", "form", "manual", "calendar", "policy"]);
+/** "safety-guide" and "safety-process" show on the safety page, not in the library. */
+export const documentType = z.enum(["statutes", "competition", "laws", "fifa", "afc", "finance", "minutes", "coaches", "referees", "forms", "calendar", "safety-guide", "safety-process"]);
 export const document = z.object({
   id,
   type: documentType,
   title: text,
   date: date.nullable(),
   year: z.number().int().optional(), // for reports and minutes listed by year
-  files: z.array(file).min(1),
+  /** Empty until the files are copied from the old site; `legacy.url` links to them meanwhile. Required at launch. */
+  files: z.array(file).default([]),
   current: z.boolean().default(true), // false = replaced by a newer version, kept for the record
   tags,
   translation,
@@ -163,7 +173,7 @@ export const page = z.object({
 export const venue = z.object({
   id,
   name: text,
-  city: text,
+  city: text.optional(),
   address: text.optional(),
   map: url.optional(),
   capacity: z.number().int().optional(),
@@ -190,7 +200,7 @@ export const club = z.object({
 /** Teams that aren't clubs in a league: schools and county sides in the cups, and other countries. */
 export const team = z.object({
   id,
-  kind: z.enum(["school", "county", "club-youth", "nation"]),
+  kind: z.enum(["school", "county", "club-youth", "nation", "other"]),
   name: text,
   short: text.optional(),
   code: z.string().optional(), // FIFA code for nations: "JPN"
@@ -217,16 +227,18 @@ export const person = z.object({
     from: date.optional(),
     to: date.optional(),
   })),
-  player: z.object({ position: z.enum(["GK", "DF", "MF", "FW"]), club: z.string().optional(), born_year: z.number().int().optional() }).optional(),
+  player: z.object({ position: z.enum(["GK", "DF", "MF", "FW"]).optional(), club: z.string().optional(), born_year: z.number().int().optional() }).optional(),
   referee: z.object({ grade: text, fifa_list: z.number().int().optional() }).optional(),
   translation,
   origin,
+  legacy: legacy.optional(),
 });
 
 // ---------- National teams ----------
 
 export const nationalTeam = z.object({
   id, // "men", "women", "men-u23", "men-u20", "women-u17", "futsal-men" …
+  order: z.number().int(),
   group: z.enum(["senior", "youth", "futsal"]),
   gender: z.enum(["men", "women"]),
   age: z.string().optional(), // "U20"
@@ -234,9 +246,10 @@ export const nationalTeam = z.object({
   coach: id.optional(), // a person
   staff: z.array(z.object({ person: id, title: text })).default([]),
   /** The latest squad. Adults only: youth teams leave this empty by rule. */
-  squad: z.object({ name: text, announced: date, post: z.number().int().optional(), players: z.array(z.object({ person: id, number: z.number().int().nullable() })) }).optional(),
+  squad: z.object({ name: text, announced: date.optional(), post: z.number().int().optional(), players: z.array(z.object({ person: id, number: z.number().int().nullable() })) }).optional(),
   fifa_ranking: z.object({ rank: z.number().int(), date }).optional(),
   origin,
+  legacy: legacy.optional(),
 });
 
 // ---------- Competitions, seasons and matches ----------
@@ -252,31 +265,42 @@ export const competition = z.object({
   short: text.optional(),
   logo: image.optional(),
   origin,
+  legacy: legacy.optional(),
 });
 
+/**
+ * One edition of a competition: a league season, or one year of a cup.
+ * International tournaments CTFA only plays in (Asian Cup, Asian Games) need no season: their matches name the competition.
+ */
 export const season = z.object({
-  id, // "premier-league-2026-27"
+  id, // "premier-league-2026-27", "schoolchildrens-cup-2026"
   competition: id,
-  name: text, // "2026/27"
-  starts: date,
-  ends: date,
+  name: text, // "2026/27", or the cup's full name for that year
+  starts: date.optional(),
+  ends: date.optional(),
   current: z.boolean(),
-  teams: z.array(id), // clubs, schools, or national teams taking part
-  /** Rounds, or for cups the group stage and knockouts. Groups hold the teams for group tables. */
-  stages: z.array(z.object({ id, name: text, kind: z.enum(["league", "group", "knockout"]), groups: z.array(z.object({ id: z.string(), name: text, teams: z.array(id) })).default([]) })),
+  teams: z.array(id).default([]), // clubs, schools, or national teams taking part
+  /** Rounds, or for cups the group stage and knockouts. */
+  stages: z.array(z.object({ id, name: text, kind: z.enum(["league", "group", "knockout"]) })).default([]),
+  /** Cups split into age or school-year divisions, each with its own groups. Leagues leave this empty. */
+  divisions: z.array(z.object({ id, name: text, groups: z.array(z.object({ id: z.string(), teams: z.array(id) })) })).default([]),
+  /** Days set aside for matches, including ones not yet scheduled. */
+  days: z.array(date).default([]),
+  venues: z.array(id).default([]),
   /** How the table is worked out. From CTFA's competition regulations. */
-  rules: z.object({ win: z.number().int().default(3), draw: z.number().int().default(1), loss: z.number().int().default(0), tiebreak: z.array(z.enum(["points", "head-to-head-points", "head-to-head-gd", "head-to-head-goals", "gd", "goals", "fair-play", "draw"])) }),
+  rules: z.object({ win: z.number().int().default(3), draw: z.number().int().default(1), loss: z.number().int().default(0), tiebreak: z.array(z.enum(["points", "head-to-head-points", "head-to-head-gd", "head-to-head-goals", "gd", "goals", "fair-play", "draw"])) }).optional(),
   deductions: z.array(z.object({ team: id, points: z.number().int(), reason: text, post: z.number().int().optional() })).default([]),
   regulations: id.optional(), // a document
   tickets: url.optional(),
   origin,
+  legacy: legacy.optional(),
 });
 
-const side = z.object({
-  /** Which collection the team is in. */
-  kind: z.enum(["club", "national", "team"]),
-  id,
-});
+/** A team in a match: a club, a national team, another side, or (before a draw) a placeholder like "Group A winner". */
+const side = z.union([
+  z.object({ kind: z.enum(["club", "national", "team"]), id }),
+  z.object({ kind: z.literal("placeholder"), label: text }),
+]);
 
 export const matchEvent = z.object({
   minute: z.number().int(),
@@ -289,22 +313,27 @@ export const matchEvent = z.object({
 });
 
 const lineup = z.object({
+  /** In formation order: goalkeeper, then defenders right to left, midfield, attack. The page places them from this. */
   starting: z.array(z.object({ player: z.string(), number: z.number().int(), position: z.enum(["GK", "DF", "MF", "FW"]).optional(), captain: z.boolean().optional() })),
   bench: z.array(z.object({ player: z.string(), number: z.number().int() })),
   coach: z.string().optional(),
-  formation: z.string().optional(),
+  formation: z.string().optional(), // "4-3-3"
 });
 
 /** Every match: league, cup and national team, in one collection, so the calendar and homepage need one list. */
 export const match = z.object({
-  id, // league: "premier-league-3115"; national: "women-2026-03-04"
-  season: id,
-  stage: z.string().optional(),
+  id, // league: CTFA's match id "3115"; national: "women-2026-03-04"; cups: "schoolchildrens-cup-2026-s4-1"
+  competition: id,
+  season: id.optional(),
+  division: id.optional(),
+  stage: z.string().optional(), // "group", "quarter", "semi", "third", "final"
   group: z.string().optional(),
   round: z.number().int().optional(),
   number: z.number().int().optional(), // CTFA's match number
   kickoff: datetime,
   time_confirmed: z.boolean().default(true),
+  /** "month" = only the month is known (results gathered from news). The kickoff is then the 1st. */
+  date_precision: z.enum(["time", "month"]).default("time"),
   venue: id.optional(),
   city: text.optional(), // for matches abroad without a venue record
   pitch: z.string().optional(), // cup days: "A"
@@ -315,8 +344,9 @@ export const match = z.object({
    * "awarded" = result given by CTFA (forfeit); the score is the awarded score.
    */
   state: z.enum(["scheduled", "postponed", "finished", "abandoned", "cancelled", "awarded"]),
-  score: z.tuple([z.number().int(), z.number().int()]).nullable(),
+  score: z.tuple([z.number().int(), z.number().int()]).nullable(), // home first
   half_time: z.tuple([z.number().int(), z.number().int()]).optional(),
+  after_extra_time: z.boolean().optional(),
   penalties: z.tuple([z.number().int(), z.number().int()]).optional(),
   rescheduled_from: datetime.optional(),
   note: text.optional(), // "Moved because of the typhoon"
@@ -336,12 +366,12 @@ export const course = z.object({
   id: z.number().int(), // the notice's id on the old site
   role: z.enum(["coach", "referee", "futsal-coach", "futsal-referee", "grassroots"]),
   kind: z.enum(["licence", "cpd", "fitness-test", "refresher", "international"]),
-  level: text, // "D", "C", "AFC B"
+  level: text.optional(), // "D", "C", "AFC B"; CPD sessions have none
   title: text,
-  city: text,
+  city: text.optional(),
   venue: text.optional(),
-  start: date,
-  end: date,
+  start: date.optional(), // empty only for courses cancelled before dates were set
+  end: date.optional(),
   deadline: date.optional(),
   seats: z.number().int().optional(),
   fee: z.number().int().optional(), // NT$
@@ -349,8 +379,10 @@ export const course = z.object({
   who: text.optional(), // entry requirements
   signup: url.optional(), // the Registration System or the form
   cancelled: z.boolean().default(false),
+  posted: date.optional(),
   notice: z.number().int().optional(), // the post with the full announcement
   origin,
+  legacy: legacy.optional(),
 });
 
 // ---------- About ----------

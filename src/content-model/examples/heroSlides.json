@@ -3,20 +3,13 @@
     "id": "next-match",
     "order": 1,
     "active": true,
-    "kind": "next-match"
-  },
-  {
-    "id": "women-asian-games",
-    "order": 2,
-    "active": true,
-    "kind": "story",
-    "story": 8426,
-    "button": {
-      "label": {
-        "zh": "閱讀全文",
-        "en": "Read the story"
-      },
-      "url": "https://www.ctfa.com.tw/news/8426"
+    "kind": "next-match",
+    "image": {
+      "src": "photos/8156.webp",
+      "alt": {
+        "zh": "中華女足於女子亞洲盃與日本隊爭頂",
+        "en": "Chinese Taipei’s goalkeeper punches clear against Japan at the Women’s Asian Cup"
+      }
     }
   }
 ]

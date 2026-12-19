@@ -1,6 +1,6 @@
 [
   {
-    "id": "yao-jen-kung",
+    "id": "leader-01",
     "name": {
       "zh": "姚仁恭",
       "en": null
@@ -10,33 +10,13 @@
       {
         "role": "leader",
         "title": {
-          "zh": "理事長",
-          "en": "President"
+          "en": "President",
+          "zh": "理事長"
         },
-        "from": "2026-11-07"
+        "group": "board"
       }
     ],
     "translation": "none",
-    "origin": "real"
-  },
-  {
-    "id": "wang-yu-ting",
-    "name": {
-      "zh": "王郁婷",
-      "en": "Wang Yu-ting"
-    },
-    "name_confirmed": true,
-    "roles": [
-      {
-        "role": "player",
-        "group": "women"
-      }
-    ],
-    "player": {
-      "position": "GK",
-      "club": "hang-yuan"
-    },
-    "translation": "official",
     "origin": "real"
   }
 ]

@@ -1,29 +1,24 @@
 [
   {
-    "id": "minutes-8512",
+    "id": "8512",
     "type": "minutes",
     "title": {
-      "zh": "第13屆第13次競賽籌備委員會會議紀錄",
-      "en": "Competition Committee, meeting 13"
+      "en": "Competition Committee, meeting 13",
+      "zh": "第13屆第13次競賽籌備委員會會議紀錄"
     },
     "date": "2026-10-15",
     "year": 2026,
-    "files": [
-      {
-        "src": "files/8512/minutes.pdf",
-        "name": "會議紀錄.pdf",
-        "kind": "pdf"
-      }
-    ],
+    "files": [],
+    "current": true,
     "tags": {
-      "topics": [
-        "governance"
-      ]
+      "teams": [],
+      "competitions": [],
+      "clubs": [],
+      "topics": []
     },
     "translation": "machine",
     "origin": "real",
     "legacy": {
-      "id": 8512,
       "url": "https://www.ctfa.com.tw/tournament/rules-html/8512-0002.html"
     }
   }

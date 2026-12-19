@@ -4,14 +4,14 @@
     "kind": "league",
     "organiser": "ctfa",
     "gender": "men",
+    "format": "11",
     "name": {
-      "zh": "台灣企業甲級足球聯賽",
-      "en": "Taiwan Football Premier League"
+      "en": "Taiwan Football Premier League",
+      "zh": "台灣企業甲級足球聯賽"
     },
-    "short": {
-      "zh": "企甲",
-      "en": "Premier League"
-    },
-    "origin": "real"
+    "origin": "real",
+    "legacy": {
+      "url": "https://www.ctfa.com.tw/2026-a"
+    }
   }
 ]

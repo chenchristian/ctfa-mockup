@@ -2,8 +2,7 @@
 import Social from "./Social.astro";
 import { asset, href, link } from "../lib/i18n";
 import { nav, type Item } from "../lib/nav";
-import { site, type Lang } from "../lib/data";
-import partners from "../data/partners.json";
+import { partners, site, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === "zh";

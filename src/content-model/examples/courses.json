@@ -1,35 +1,35 @@
 [
   {
-    "id": 8540,
-    "role": "referee",
+    "id": 0,
+    "role": "coach",
     "kind": "licence",
     "level": {
-      "zh": "D級",
-      "en": "Grade D"
+      "zh": "CTFA D級",
+      "en": "CTFA D License"
     },
     "title": {
-      "zh": "115年D級裁判講習會（台東縣）",
-      "en": "Grade D referee course, Taitung"
+      "zh": "CTFA D級教練講習",
+      "en": "Coach, CTFA D License"
     },
     "city": {
-      "zh": "台東縣",
-      "en": "Taitung"
+      "zh": "新北市",
+      "en": "New Taipei"
     },
     "venue": {
-      "zh": "豐里國小",
-      "en": "Fengli Elementary School"
+      "zh": "示範場地",
+      "en": "Sample venue"
     },
-    "start": "2026-12-25",
-    "end": "2026-12-27",
-    "deadline": "2026-11-30",
-    "seats": 18,
-    "fee": 2500,
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "deadline": "2026-12-31",
+    "seats": 24,
+    "fee": 1500,
     "who": {
-      "zh": "年滿15歲、未滿18歲",
-      "en": "Aged 15 to 17"
+      "zh": "年滿20歲，高中以上畢業",
+      "en": "Aged 20 or over, high school graduate"
     },
-    "signup": "https://ctfaid.ctfa.com.tw/course",
-    "notice": 8540,
-    "origin": "real"
+    "signup": "https://ctfaid.ctfa.com.tw/",
+    "cancelled": false,
+    "origin": "sample"
   }
 ]

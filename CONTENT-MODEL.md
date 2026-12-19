@@ -2,14 +2,15 @@
 
 Every kind of content on the site and what it holds. 19 December 2026.
 
-- **Now:** each collection is a JSON file the mockup reads.
+- **Now:** each collection is a JSON file in `content/`, and the mockup reads only those.
 - **Later:** each becomes a collection in the CMS with the same fields, and the CMS's editing screens are built from them. If the design changes during CTFA's review, only this model changes, and the back end hasn't been built yet.
 
 | File | What it is |
 |---|---|
 | [src/content-model/schema.ts](src/content-model/schema.ts) | The exact rules, in code. Every record is checked against them |
-| [src/content-model/examples/](src/content-model/examples/) | One real record for each collection |
-| `node scripts/model-examples.ts` | Checks the examples and rewrites that folder |
+| [content/](content/) | **The content itself**, one file per collection. Edit these to change what the site shows |
+| [src/lib/data.ts](src/lib/data.ts) | The only file pages get content from. When the CMS arrives, only its top part changes |
+| `npm run check:content` | Checks every record and every link between records, and refreshes [the examples](src/content-model/examples/) |
 
 ## Rules for every collection
 
@@ -17,20 +18,20 @@ Every kind of content on the site and what it holds. 19 December 2026.
 - **`origin`**: `real` or `sample`. Every `sample` record must be gone before launch.
 - **`legacy`**: the old site's id and address. Used to check the migration and set up redirects. Never shown.
 - **Nothing is stored twice.** League tables, a team's record, "next match", a club's list of matches: the site works these out from matches and seasons. Staff can't type a table that disagrees with the results.
-- **Times** always carry Taiwan's offset (`2026-12-07T19:00+08:00`), so they show correctly for visitors abroad.
+- **Times** carry their time zone (`2026-12-07T19:00+08:00` in Taiwan; a match in Bangkok is `+07:00`), so they show correctly everywhere.
 - **No players under 18** are stored. Youth squads list the team and coach only. Youth match events use shirt numbers.
 
 ## The 18 collections
 
 ### Site-wide
-| Collection | Holds | Replaces |
+| Collection | Holds | Was (before 19 Dec) |
 |---|---|---|
 | **settings** (one record) | Name, contact details, social accounts, Registration System, tickets and CTFA TV links | `site.json`, and the social links coded into `Social.astro` |
 | **heroSlides** | Homepage slides: kind (next match, story, custom), order, on/off, start and end dates, photo, headline, button | The 3 stories coded into `Hero.astro` |
 | **partners** | Name, logo, link, tier, order, on/off | `partners.json` |
 
 ### News and documents
-| Collection | Holds | Replaces |
+| Collection | Holds | Was (before 19 Dec) |
 |---|---|---|
 | **posts** | **Every dated post**: news stories and all notice types (general, competition, course, squad, tender, election, discipline, job, finance, safeguarding). Title, summary, body, photo, gallery, attachments, tags, the match it reports on | `news.json`, `notices.json`, `safety.json`, the `updates` lists in `other-teams.json` and `tournament.json`. On the old site these were about 40 separate lists |
 | **documents** | Official files: statutes, regulations, competition rules, Laws of the Game, FIFA and AFC rules, finance reports, minutes, forms, manuals, calendars, policies. Type, year, files, whether it's the current version | `documents.json`, `document-types.json` |
@@ -41,7 +42,7 @@ Every kind of content on the site and what it holds. 19 December 2026.
 **Body** is a list of blocks: paragraph, heading, list, table, image, file, YouTube video, quote. Each language has its own list. The CMS's text editor saves the same blocks.
 
 ### Clubs, teams and people
-| Collection | Holds | Replaces |
+| Collection | Holds | Was (before 19 Dec) |
 |---|---|---|
 | **clubs** | League clubs: names, three-letter code, city, crest, colours, home ground, website | `clubs.json`, codes in `data.ts` |
 | **teams** | Every other side: schools and counties in the cups, other countries (FIFA code and flag) | Opponent names typed into each match today, `CODES` in `data.ts` |
@@ -50,7 +51,7 @@ Every kind of content on the site and what it holds. 19 December 2026.
 | **nationalTeams** | All 11 teams: group, age, coach, staff, the latest squad (adults only), FIFA ranking | `national-teams.json`, `other-teams.json` |
 
 ### Competitions and matches
-| Collection | Holds | Replaces |
+| Collection | Holds | Was (before 19 Dec) |
 |---|---|---|
 | **competitions** | Every league, cup and international tournament: kind, organiser, gender, age, 11-a-side or futsal | `competitions.json`, `cups.json` |
 | **seasons** | One edition of a competition: dates, teams, stages and groups, **table rules** (points, tie-breaks), point deductions, regulations, tickets | Hard-coded in the league pages today |
@@ -59,7 +60,7 @@ Every kind of content on the site and what it holds. 19 December 2026.
 A match's **state** is one of: `scheduled`, `postponed`, `finished`, `abandoned`, `cancelled`, `awarded` (result given by CTFA). The match-day form will fill in `report`. If it's empty, the page shows the score only.
 
 ### Coaches, referees and grassroots
-| Collection | Holds | Replaces |
+| Collection | Holds | Was (before 19 Dec) |
 |---|---|---|
 | **courses** | Licence courses, CPD, fitness tests: role, level, city, dates, deadline, seats, fee, entry rules, sign-up link, the notice with the details | `courses.json`, `cpd.json` |
 | **committees** | The board, standing committees (with members) and local county committees (with contacts) | `committees.json` |

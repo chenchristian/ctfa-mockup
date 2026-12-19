@@ -6,14 +6,15 @@
  */
 import Wing from "./Wing.astro";
 import { day, link, time } from "../lib/i18n";
-import { fixtures, news, now, type Lang } from "../lib/data";
+import { fixtures, heroSlides, news, now, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === "zh";
 const next = fixtures.find((f) => f.group === "nat" && new Date(f.kickoff) > now)!;
-const photo = news.find((n) => n.id === 8156)?.image ?? news.find((n) => n.image)!.image!;
+const first = heroSlides.find((h) => h.kind === "next-match")!;
+const photo = first.image!.src;
 const units = zh ? ["天", "時", "分", "秒"] : ["days", "hours", "min", "sec"];
-const stories = [8426, 8366, 8326].map((id) => news.find((n) => Number(n.id) === id)).filter((n) => n?.image);
+const stories = heroSlides.filter((h) => h.kind === "story").map((h) => news.find((n) => n.id === h.story)).filter((n) => n?.image);
 const date = (d: string) => new Intl.DateTimeFormat(zh ? "zh-TW" : "en-GB", { year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Taipei" }).format(new Date(d));
 const total = stories.length + 1;
 const label = (i: number) => (zh ? `第 ${i + 1} 張，共 ${total} 張` : `Slide ${i + 1} of ${total}`);
@@ -21,7 +22,7 @@ const label = (i: number) => (zh ? `第 ${i + 1} 張，共 ${total} 張` : `Slid
 <section class="hero dark" aria-roledescription={zh ? "輪播" : "carousel"} aria-label={zh ? "焦點" : "Highlights"}>
   <div class="slides">
     <div class="slide on" aria-roledescription={zh ? "投影片" : "slide"} aria-label={label(0)}>
-      <Wing photo={photo} shift={-160} uid="wing-0" alt={zh ? "中華女足於女子亞洲盃與日本隊爭頂" : "Chinese Taipei’s goalkeeper punches clear against Japan at the Women’s Asian Cup"} />
+      <Wing photo={photo} shift={-160} uid="wing-0" alt={first.image!.alt![lang]!} />
       <div class="wrap"><div class="copy">
         <p class="comp">{next.comp[lang]}</p>
         <h1>{zh ? <>{next.home.name.zh}<br />對 {next.away.name.zh}</> : <>{next.home.name.en}<br />v {next.away.name.en}</>}</h1>

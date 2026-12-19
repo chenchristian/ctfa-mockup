@@ -1,0 +1,255 @@
+[
+ {
+  "id": "premier-league-2026-27",
+  "competition": "premier-league",
+  "name": {
+   "zh": "2026/27",
+   "en": "2026/27"
+  },
+  "current": true,
+  "teams": [
+   "kaohsiung-attackers",
+   "hang-yuan",
+   "ac-taipei",
+   "tainan-tsg",
+   "leopard-cat",
+   "futuro",
+   "taipower",
+   "taichung-rock"
+  ],
+  "stages": [
+   {
+    "id": "regular",
+    "name": {
+     "zh": "例行賽",
+     "en": "Regular season"
+    },
+    "kind": "league"
+   }
+  ],
+  "divisions": [],
+  "days": [],
+  "venues": [],
+  "rules": {
+   "win": 3,
+   "draw": 1,
+   "loss": 0,
+   "tiebreak": [
+    "points",
+    "head-to-head-points",
+    "head-to-head-gd",
+    "gd",
+    "goals"
+   ]
+  },
+  "deductions": [],
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/2026-a"
+  }
+ },
+ {
+  "id": "mulan-league-2026-27",
+  "competition": "mulan-league",
+  "name": {
+   "zh": "2026/27",
+   "en": "2026/27"
+  },
+  "current": true,
+  "teams": [
+   "hang-yuan-women",
+   "kaohsiung-attackers-women",
+   "blue-whale",
+   "ac-taipei-women",
+   "taichung-sakura",
+   "taipei-bravo",
+   "hualien",
+   "valkyrie"
+  ],
+  "stages": [
+   {
+    "id": "regular",
+    "name": {
+     "zh": "例行賽",
+     "en": "Regular season"
+    },
+    "kind": "league"
+   }
+  ],
+  "divisions": [],
+  "days": [],
+  "venues": [],
+  "rules": {
+   "win": 3,
+   "draw": 1,
+   "loss": 0,
+   "tiebreak": [
+    "points",
+    "head-to-head-points",
+    "head-to-head-gd",
+    "gd",
+    "goals"
+   ]
+  },
+  "deductions": [],
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/2026mulan"
+  }
+ },
+ {
+  "id": "schoolchildrens-cup-2026",
+  "competition": "schoolchildrens-cup",
+  "name": {
+   "en": "National Schoolchildren's Cup 2026",
+   "zh": "2026全國學童盃足球錦標賽"
+  },
+  "current": true,
+  "teams": [
+   "beicheng-es",
+   "chenggong-es",
+   "fengli-es",
+   "fengxiang-es",
+   "guoan-es",
+   "jiande-es",
+   "jinhu-es",
+   "kaixuan-es",
+   "laicuo-es",
+   "luzhou-es",
+   "minhe-es",
+   "nanguo-es",
+   "nanping-es",
+   "qiaoai-es",
+   "qingshui-es",
+   "ruixing-es",
+   "shidong-whirlwind-es",
+   "shunan-es",
+   "tianmu-es",
+   "tongan-es",
+   "wenshan-es",
+   "xiehe-es",
+   "ximen-es",
+   "xitun-es",
+   "zhongshan-es"
+  ],
+  "stages": [],
+  "divisions": [
+   {
+    "id": "s4",
+    "name": {
+     "en": "School boys, Grade 4",
+     "zh": "學校男子四年級組"
+    },
+    "groups": [
+     {
+      "id": "A",
+      "teams": [
+       "ximen-es",
+       "guoan-es",
+       "wenshan-es",
+       "minhe-es"
+      ]
+     },
+     {
+      "id": "B",
+      "teams": [
+       "shunan-es",
+       "xitun-es",
+       "jiande-es",
+       "zhongshan-es"
+      ]
+     },
+     {
+      "id": "C",
+      "teams": [
+       "fengli-es",
+       "ruixing-es",
+       "xiehe-es",
+       "qingshui-es"
+      ]
+     },
+     {
+      "id": "D",
+      "teams": [
+       "tianmu-es",
+       "tongan-es",
+       "beicheng-es",
+       "nanping-es"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "name": {
+     "en": "School boys, Grade 6",
+     "zh": "學校男子六年級組"
+    },
+    "groups": [
+     {
+      "id": "A",
+      "teams": [
+       "chenggong-es",
+       "nanguo-es",
+       "jinhu-es",
+       "kaixuan-es"
+      ]
+     },
+     {
+      "id": "B",
+      "teams": [
+       "wenshan-es",
+       "guoan-es",
+       "beicheng-es",
+       "xiehe-es"
+      ]
+     },
+     {
+      "id": "C",
+      "teams": [
+       "jiande-es",
+       "shidong-whirlwind-es",
+       "fengxiang-es",
+       "laicuo-es"
+      ]
+     },
+     {
+      "id": "D",
+      "teams": [
+       "qiaoai-es",
+       "tongan-es",
+       "ruixing-es",
+       "luzhou-es"
+      ]
+     }
+    ]
+   }
+  ],
+  "days": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "venues": [
+   "chiayi-county-stadium",
+   "dongshi-junior-high-school",
+   "fengshan-sports-ground-kaohsiung"
+  ],
+  "deductions": [],
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup/8552-1118.html"
+  }
+ }
+]

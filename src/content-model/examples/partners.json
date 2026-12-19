@@ -1,22 +1,17 @@
 [
   {
-    "id": "thsr",
+    "id": "molten",
     "name": {
-      "zh": "台灣高鐵",
-      "en": "Taiwan High Speed Rail"
+      "en": "Molten",
+      "zh": "Molten"
     },
-    "url": "https://www.thsrc.com.tw/",
+    "url": "https://molten.com.tw/",
     "logo": {
-      "src": "partners/thsr.webp",
-      "alt": {
-        "zh": "台灣高鐵",
-        "en": "Taiwan High Speed Rail"
-      },
-      "width": 339,
-      "height": 99
+      "src": "partners/molten.webp",
+      "width": 307,
+      "height": 160
     },
-    "tier": "official",
-    "order": 2,
+    "order": 1,
     "active": true
   }
 ]

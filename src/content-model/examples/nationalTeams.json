@@ -1,27 +1,121 @@
 [
   {
     "id": "women",
+    "order": 1,
     "group": "senior",
     "gender": "women",
     "name": {
-      "zh": "女子國家代表隊",
-      "en": "Women's national team"
+      "en": "Women's national team",
+      "zh": "女子國家代表隊"
     },
     "coach": "patrick-de-wilde",
+    "staff": [],
     "squad": {
       "name": {
-        "zh": "2026年亞運參賽名單",
-        "en": "2026 Asian Games squad"
+        "en": "2026 Asian Games squad",
+        "zh": "2026年亞運參賽名單"
       },
-      "announced": "2026-07-17",
-      "post": 8366,
       "players": [
         {
           "person": "wang-yu-ting",
           "number": 1
+        },
+        {
+          "person": "cheng-ssu-yu",
+          "number": 18
+        },
+        {
+          "person": "liu-ying-chia",
+          "number": 23
+        },
+        {
+          "person": "chang-chi-lan",
+          "number": 2
+        },
+        {
+          "person": "liao-jie-ning",
+          "number": 5
+        },
+        {
+          "person": "pan-yen-hsin",
+          "number": 13
+        },
+        {
+          "person": "chen-ying-hui",
+          "number": 20
+        },
+        {
+          "person": "huang-ke-sin",
+          "number": 22
+        },
+        {
+          "person": "su-sin-yun",
+          "number": null
+        },
+        {
+          "person": "chuan-tzu-yu",
+          "number": 6
+        },
+        {
+          "person": "minori-wakabayashi",
+          "number": 7
+        },
+        {
+          "person": "maho-tanaka",
+          "number": 8
+        },
+        {
+          "person": "hsu-yi-yun",
+          "number": 9
+        },
+        {
+          "person": "saki-matsunaga",
+          "number": 10
+        },
+        {
+          "person": "wu-kai-ching",
+          "number": 14
+        },
+        {
+          "person": "tseng-yun-ching",
+          "number": 15
+        },
+        {
+          "person": "chen-yu-chin",
+          "number": 21
+        },
+        {
+          "person": "he-jia-shiuan",
+          "number": 11
+        },
+        {
+          "person": "lin-hsin-hui",
+          "number": 12
+        },
+        {
+          "person": "liu-yu-chiao",
+          "number": 16
+        },
+        {
+          "person": "chen-jin-wen",
+          "number": 17
+        },
+        {
+          "person": "su-yu-hsuan",
+          "number": 19
+        },
+        {
+          "person": "hsiao-ya-hsuan",
+          "number": null
         }
       ]
     },
-    "origin": "real"
+    "origin": "real",
+    "legacy": {
+      "sources": [
+        "https://www.ctfa.com.tw/representative/women-national-team/8366-patrick-de-wilde-23.html",
+        "https://zh.wikipedia.org/zh-tw/中華台北女子足球代表隊"
+      ]
+    }
   }
 ]

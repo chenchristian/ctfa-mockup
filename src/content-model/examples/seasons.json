@@ -6,13 +6,16 @@
       "zh": "2026/27",
       "en": "2026/27"
     },
-    "starts": "2026-09-12",
-    "ends": "2027-05-30",
     "current": true,
     "teams": [
-      "taipower",
+      "kaohsiung-attackers",
+      "hang-yuan",
       "ac-taipei",
-      "kaohsiung-attackers"
+      "tainan-tsg",
+      "leopard-cat",
+      "futuro",
+      "taipower",
+      "taichung-rock"
     ],
     "stages": [
       {
@@ -24,7 +27,13 @@
         "kind": "league"
       }
     ],
+    "divisions": [],
+    "days": [],
+    "venues": [],
     "rules": {
+      "win": 3,
+      "draw": 1,
+      "loss": 0,
       "tiebreak": [
         "points",
         "head-to-head-points",
@@ -33,6 +42,10 @@
         "goals"
       ]
     },
-    "origin": "real"
+    "deductions": [],
+    "origin": "real",
+    "legacy": {
+      "url": "https://www.ctfa.com.tw/2026-a"
+    }
   }
 ]

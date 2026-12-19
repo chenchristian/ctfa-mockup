@@ -1,13 +1,1 @@
-[
-  {
-    "id": "fifa-window-2027-03",
-    "title": {
-      "zh": "國際足總比賽週",
-      "en": "FIFA international window"
-    },
-    "start": "2027-03-22",
-    "end": "2027-03-31",
-    "kind": "match-window",
-    "origin": "real"
-  }
-]
+[]

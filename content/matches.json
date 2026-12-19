@@ -1,0 +1,7048 @@
+[
+ {
+  "id": "3115",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 4,
+  "kickoff": "2026-09-13T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3115
+  },
+  "venue": "nanzih",
+  "video": "AkpvLCED-Bc"
+ },
+ {
+  "id": "3112",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 1,
+  "kickoff": "2026-09-13T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3112
+  },
+  "venue": "fu-jen",
+  "video": "ggosNugHdCc"
+ },
+ {
+  "id": "3113",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 2,
+  "kickoff": "2026-09-13T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3113
+  },
+  "venue": "xitun",
+  "video": "BX5z_31ePNk"
+ },
+ {
+  "id": "3114",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 3,
+  "kickoff": "2026-09-13T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3114
+  },
+  "venue": "nanzih",
+  "video": "9YW0nOTlmqU"
+ },
+ {
+  "id": "3119",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 8,
+  "kickoff": "2026-09-20T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3119
+  },
+  "venue": "fu-jen",
+  "video": "5L9jdVbdNxU"
+ },
+ {
+  "id": "3117",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 6,
+  "kickoff": "2026-09-20T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3117
+  },
+  "venue": "xitun",
+  "video": "kFFHXVtN0N0"
+ },
+ {
+  "id": "3116",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 5,
+  "kickoff": "2026-09-20T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3116
+  },
+  "venue": "tainan",
+  "video": "2jUrt5tTWMk"
+ },
+ {
+  "id": "3118",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 7,
+  "kickoff": "2026-09-20T19:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3118
+  },
+  "venue": "xitun",
+  "video": "2xp137k-j2c"
+ },
+ {
+  "id": "3122",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 11,
+  "kickoff": "2026-10-11T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3122
+  },
+  "venue": "nanzih",
+  "video": "27JbPF_2mkQ"
+ },
+ {
+  "id": "3123",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 12,
+  "kickoff": "2026-10-11T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3123
+  },
+  "venue": "xizhi",
+  "video": "OxhXZu9Yq74"
+ },
+ {
+  "id": "3120",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 9,
+  "kickoff": "2026-10-11T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3120
+  },
+  "venue": "hsinchu-2",
+  "video": "mPTUzghOS_M"
+ },
+ {
+  "id": "3121",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 10,
+  "kickoff": "2026-10-11T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3121
+  },
+  "venue": "nanzih",
+  "video": "Rpeg7viK0W8"
+ },
+ {
+  "id": "3125",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 14,
+  "kickoff": "2026-10-18T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3125
+  },
+  "venue": "taiyuan",
+  "video": "XQlg97gbUCI"
+ },
+ {
+  "id": "3127",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 16,
+  "kickoff": "2026-10-18T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3127
+  },
+  "venue": "taipei",
+  "video": "BMLXa1MESzs"
+ },
+ {
+  "id": "3129",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 18,
+  "kickoff": "2026-10-25T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3129
+  },
+  "venue": "nanzih",
+  "video": "d--OfUd_p7Y"
+ },
+ {
+  "id": "3131",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 20,
+  "kickoff": "2026-10-25T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3131
+  },
+  "venue": "xitun",
+  "video": "5ODDFfOw9yY"
+ },
+ {
+  "id": "3134",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 23,
+  "kickoff": "2026-11-01T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3134
+  },
+  "venue": "fu-jen",
+  "video": "CkiZVu4m5Co"
+ },
+ {
+  "id": "3135",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 24,
+  "kickoff": "2026-11-01T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3135
+  },
+  "venue": "nanzih",
+  "video": "_5cTQA9pfNk"
+ },
+ {
+  "id": "3132",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 21,
+  "kickoff": "2026-11-01T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3132
+  },
+  "venue": "tainan",
+  "video": "pD7egsFRRvM"
+ },
+ {
+  "id": "3133",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 22,
+  "kickoff": "2026-11-01T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3133
+  },
+  "venue": "fu-jen",
+  "video": "AJUkjwjONNI"
+ },
+ {
+  "id": "3139",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 28,
+  "kickoff": "2026-11-22T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3139
+  },
+  "venue": "taiyuan",
+  "video": "Lcuc7QXaDoA"
+ },
+ {
+  "id": "3136",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 25,
+  "kickoff": "2026-11-22T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3136
+  },
+  "venue": "nanzih",
+  "video": "BNqinZIJJZs"
+ },
+ {
+  "id": "3138",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 27,
+  "kickoff": "2026-11-22T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   4
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3138
+  },
+  "venue": "ntsu",
+  "video": "AP5Gw-5344g"
+ },
+ {
+  "id": "3137",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 26,
+  "kickoff": "2026-11-22T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3137
+  },
+  "venue": "nanzih",
+  "video": "5N09umICgaM"
+ },
+ {
+  "id": "3124",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 13,
+  "kickoff": "2026-11-25T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "finished",
+  "score": [
+   4,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3124
+  },
+  "venue": "tainan",
+  "video": "Z7KKkWf0QAA"
+ },
+ {
+  "id": "3130",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 19,
+  "kickoff": "2026-11-26T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3130
+  },
+  "venue": "xizhi",
+  "video": "SV7Myri0Vzk"
+ },
+ {
+  "id": "3143",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 32,
+  "kickoff": "2026-11-29T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3143
+  },
+  "venue": "xizhi",
+  "video": "FGR7tY-pCUw"
+ },
+ {
+  "id": "3141",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 30,
+  "kickoff": "2026-11-29T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3141
+  },
+  "venue": "xitun",
+  "video": "kuSIo98XRCg"
+ },
+ {
+  "id": "3140",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 29,
+  "kickoff": "2026-11-29T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3140
+  },
+  "venue": "tainan",
+  "video": "KYacD6eeglk"
+ },
+ {
+  "id": "3142",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 31,
+  "kickoff": "2026-11-29T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3142
+  },
+  "venue": "xitun",
+  "video": "E6XMGnGXTmk"
+ },
+ {
+  "id": "3145",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 34,
+  "kickoff": "2026-12-06T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3145
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3147",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 36,
+  "kickoff": "2026-12-06T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3147
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3144",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 33,
+  "kickoff": "2026-12-06T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3144
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3146",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 35,
+  "kickoff": "2026-12-06T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3146
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3126",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 15,
+  "kickoff": "2026-12-09T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3126
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3128",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 17,
+  "kickoff": "2026-12-09T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3128
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3149",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 38,
+  "kickoff": "2026-12-13T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3149
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3150",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 39,
+  "kickoff": "2026-12-13T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3150
+  },
+  "venue": "nantun"
+ },
+ {
+  "id": "3148",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 37,
+  "kickoff": "2026-12-13T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3148
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3151",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 40,
+  "kickoff": "2026-12-13T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3151
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3154",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 43,
+  "kickoff": "2027-01-24T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3154
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3152",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 41,
+  "kickoff": "2027-01-24T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3152
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3153",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 42,
+  "kickoff": "2027-01-24T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3153
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3155",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 44,
+  "kickoff": "2027-01-24T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3155
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3157",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 46,
+  "kickoff": "2027-01-31T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3157
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3156",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 45,
+  "kickoff": "2027-01-31T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3156
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3158",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 47,
+  "kickoff": "2027-01-31T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3158
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3159",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 48,
+  "kickoff": "2027-01-31T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3159
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3162",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 51,
+  "kickoff": "2027-02-21T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3162
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3160",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 49,
+  "kickoff": "2027-02-21T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3160
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3163",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 52,
+  "kickoff": "2027-02-21T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3163
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3161",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 50,
+  "kickoff": "2027-02-21T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3161
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3165",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 54,
+  "kickoff": "2027-02-28T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3165
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3166",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 55,
+  "kickoff": "2027-02-28T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3166
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3164",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 53,
+  "kickoff": "2027-02-28T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3164
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3167",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 56,
+  "kickoff": "2027-02-28T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3167
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3171",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 60,
+  "kickoff": "2027-03-07T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3171
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3169",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 58,
+  "kickoff": "2027-03-07T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3169
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3168",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 57,
+  "kickoff": "2027-03-07T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3168
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3170",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 59,
+  "kickoff": "2027-03-07T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3170
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3172",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 61,
+  "kickoff": "2027-03-14T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3172
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3173",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 62,
+  "kickoff": "2027-03-14T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3173
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3175",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 64,
+  "kickoff": "2027-03-14T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3175
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3174",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 63,
+  "kickoff": "2027-03-14T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3174
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3177",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 66,
+  "kickoff": "2027-03-21T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3177
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3179",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 68,
+  "kickoff": "2027-03-21T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3179
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3176",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 65,
+  "kickoff": "2027-03-21T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3176
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3178",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 67,
+  "kickoff": "2027-03-21T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3178
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3181",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 70,
+  "kickoff": "2027-04-11T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3181
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3183",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 72,
+  "kickoff": "2027-04-11T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3183
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3180",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 69,
+  "kickoff": "2027-04-11T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3180
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3182",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 71,
+  "kickoff": "2027-04-11T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3182
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3186",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 75,
+  "kickoff": "2027-04-18T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3186
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3184",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 73,
+  "kickoff": "2027-04-18T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3184
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3185",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 74,
+  "kickoff": "2027-04-18T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3185
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3187",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 76,
+  "kickoff": "2027-04-18T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3187
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3189",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 78,
+  "kickoff": "2027-04-25T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3189
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3191",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 80,
+  "kickoff": "2027-04-25T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3191
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3188",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 77,
+  "kickoff": "2027-04-25T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "away": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3188
+  },
+  "venue": "tainan"
+ },
+ {
+  "id": "3190",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 79,
+  "kickoff": "2027-04-25T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3190
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3193",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 82,
+  "kickoff": "2027-05-02T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3193
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3194",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 83,
+  "kickoff": "2027-05-02T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-rock"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3194
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3192",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 81,
+  "kickoff": "2027-05-02T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipower"
+  },
+  "away": {
+   "kind": "club",
+   "id": "tainan-tsg"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3192
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3195",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "number": 84,
+  "kickoff": "2027-05-02T19:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "futuro"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3195
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3197",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 2,
+  "kickoff": "2026-10-09T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3197
+  },
+  "venue": "nanzih",
+  "video": "Hlxie_EGmVg"
+ },
+ {
+  "id": "3199",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 4,
+  "kickoff": "2026-10-09T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3199
+  },
+  "venue": "ming-chuan",
+  "video": "GKr97ZPSkUM"
+ },
+ {
+  "id": "3198",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 3,
+  "kickoff": "2026-10-09T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3198
+  },
+  "venue": "xitun",
+  "video": "su4j7LKVcK0"
+ },
+ {
+  "id": "3196",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 1,
+  "kickoff": "2026-10-09T20:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3196
+  },
+  "venue": "xitun",
+  "video": "TdagK8Ex6Ss"
+ },
+ {
+  "id": "3202",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 7,
+  "kickoff": "2026-10-17T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   8
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3202
+  },
+  "venue": "fu-jen",
+  "video": "Fn38RSXhKWo"
+ },
+ {
+  "id": "3200",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 5,
+  "kickoff": "2026-10-17T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3200
+  },
+  "venue": "taiyuan",
+  "video": "FQNRY0uvVvY"
+ },
+ {
+  "id": "3201",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 6,
+  "kickoff": "2026-10-17T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   8
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3201
+  },
+  "venue": "taipei",
+  "video": "WzE3-zI3WWs"
+ },
+ {
+  "id": "3203",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 8,
+  "kickoff": "2026-10-17T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3203
+  },
+  "venue": "taipei",
+  "video": "d1xhMuSm_K0"
+ },
+ {
+  "id": "3206",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 11,
+  "kickoff": "2026-10-24T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3206
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3205",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 10,
+  "kickoff": "2026-10-24T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3205
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3204",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 9,
+  "kickoff": "2026-10-24T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3204
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3211",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 16,
+  "kickoff": "2026-10-31T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3211
+  },
+  "venue": "fu-jen",
+  "video": "LhOm6_7pb4Q"
+ },
+ {
+  "id": "3209",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 14,
+  "kickoff": "2026-10-31T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3209
+  },
+  "venue": "chiayi",
+  "video": "_qO3t9jyn-4"
+ },
+ {
+  "id": "3210",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 15,
+  "kickoff": "2026-10-31T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   2
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3210
+  },
+  "venue": "hualien",
+  "video": "NqFmp1Nnkh8"
+ },
+ {
+  "id": "3208",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 13,
+  "kickoff": "2026-10-31T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3208
+  },
+  "venue": "taiyuan",
+  "video": "RwPHlGeb2Gs"
+ },
+ {
+  "id": "3213",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 18,
+  "kickoff": "2026-11-07T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3213
+  },
+  "venue": "fu-jen",
+  "video": "G6hpCkjiGy8"
+ },
+ {
+  "id": "3212",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 17,
+  "kickoff": "2026-11-07T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3212
+  },
+  "venue": "taiyuan",
+  "video": "rP9zjNZI90M"
+ },
+ {
+  "id": "3214",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 19,
+  "kickoff": "2026-11-07T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   6
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3214
+  },
+  "venue": "xitun",
+  "video": "_Q-id7u-Ync"
+ },
+ {
+  "id": "3207",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 12,
+  "kickoff": "2026-11-29T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3207
+  },
+  "venue": "nanzih",
+  "video": "lO6epuBVDIY"
+ },
+ {
+  "id": "3218",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 23,
+  "kickoff": "2026-12-12T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3218
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3217",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 22,
+  "kickoff": "2026-12-12T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3217
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3219",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 24,
+  "kickoff": "2026-12-12T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3219
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3216",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 21,
+  "kickoff": "2026-12-12T16:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3216
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3222",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 27,
+  "kickoff": "2026-12-19T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3222
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3223",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 28,
+  "kickoff": "2026-12-19T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3223
+  },
+  "venue": "hsinchu-2"
+ },
+ {
+  "id": "3221",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 26,
+  "kickoff": "2026-12-19T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3221
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3220",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 25,
+  "kickoff": "2026-12-19T20:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3220
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3227",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 32,
+  "kickoff": "2026-12-26T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3227
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3225",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 30,
+  "kickoff": "2026-12-26T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3225
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3226",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 31,
+  "kickoff": "2026-12-26T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3226
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3224",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 29,
+  "kickoff": "2026-12-26T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3224
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3230",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 35,
+  "kickoff": "2027-01-09T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3230
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3229",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 34,
+  "kickoff": "2027-01-09T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3229
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3228",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 33,
+  "kickoff": "2027-01-09T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3228
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3231",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 36,
+  "kickoff": "2027-01-09T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3231
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3233",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 38,
+  "kickoff": "2027-01-16T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3233
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3234",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 39,
+  "kickoff": "2027-01-16T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3234
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3235",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 40,
+  "kickoff": "2027-01-16T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3235
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3232",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 37,
+  "kickoff": "2027-01-16T20:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3232
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3236",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 41,
+  "kickoff": "2027-01-23T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3236
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3237",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 42,
+  "kickoff": "2027-01-23T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3237
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3239",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 44,
+  "kickoff": "2027-01-23T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3239
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3238",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 43,
+  "kickoff": "2027-01-23T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3238
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3243",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 48,
+  "kickoff": "2027-01-30T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3243
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3240",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 45,
+  "kickoff": "2027-01-30T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3240
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3242",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 47,
+  "kickoff": "2027-01-30T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3242
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3241",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 46,
+  "kickoff": "2027-01-30T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3241
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3246",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 51,
+  "kickoff": "2027-03-13T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3246
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3247",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 52,
+  "kickoff": "2027-03-13T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3247
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3244",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 49,
+  "kickoff": "2027-03-13T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3244
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3245",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 50,
+  "kickoff": "2027-03-14T12:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3245
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3249",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 54,
+  "kickoff": "2027-03-20T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3249
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3248",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 53,
+  "kickoff": "2027-03-20T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3248
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3250",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 55,
+  "kickoff": "2027-03-20T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3250
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3251",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 56,
+  "kickoff": "2027-03-20T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3251
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3252",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 57,
+  "kickoff": "2027-03-24T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3252
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3253",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 58,
+  "kickoff": "2027-03-24T18:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3253
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3257",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 62,
+  "kickoff": "2027-03-28T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3257
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3258",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 63,
+  "kickoff": "2027-03-28T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3258
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3256",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 61,
+  "kickoff": "2027-03-28T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3256
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3259",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 64,
+  "kickoff": "2027-03-28T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3259
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3254",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 59,
+  "kickoff": "2027-04-24T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3254
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3255",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 60,
+  "kickoff": "2027-04-24T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3255
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3263",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 68,
+  "kickoff": "2027-04-30T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3263
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3262",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 67,
+  "kickoff": "2027-05-01T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3262
+  },
+  "venue": "banqiao"
+ },
+ {
+  "id": "3261",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 66,
+  "kickoff": "2027-05-02T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3261
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3260",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 65,
+  "kickoff": "2027-05-02T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3260
+  },
+  "venue": "taiyuan"
+ },
+ {
+  "id": "3264",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 69,
+  "kickoff": "2027-05-08T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3264
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3265",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 70,
+  "kickoff": "2027-05-08T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3265
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3266",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 71,
+  "kickoff": "2027-05-08T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3266
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3267",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 72,
+  "kickoff": "2027-05-08T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3267
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3271",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 76,
+  "kickoff": "2027-05-15T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3271
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3270",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 75,
+  "kickoff": "2027-05-15T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3270
+  },
+  "venue": "chiayi"
+ },
+ {
+  "id": "3268",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 73,
+  "kickoff": "2027-05-15T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3268
+  },
+  "venue": "xizhi"
+ },
+ {
+  "id": "3269",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 74,
+  "kickoff": "2027-05-15T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3269
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3274",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 79,
+  "kickoff": "2027-05-22T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3274
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3275",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 80,
+  "kickoff": "2027-05-22T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3275
+  },
+  "venue": "taipei"
+ },
+ {
+  "id": "3272",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 77,
+  "kickoff": "2027-05-22T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3272
+  },
+  "venue": "xitun"
+ },
+ {
+  "id": "3273",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 78,
+  "kickoff": "2027-05-22T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3273
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "3277",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 82,
+  "kickoff": "2027-05-29T15:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "taichung-sakura"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3277
+  },
+  "venue": "fu-jen"
+ },
+ {
+  "id": "3278",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 83,
+  "kickoff": "2027-05-29T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "hualien"
+  },
+  "away": {
+   "kind": "club",
+   "id": "ac-taipei-women"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3278
+  },
+  "venue": "hualien"
+ },
+ {
+  "id": "3279",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 84,
+  "kickoff": "2027-05-29T16:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "taipei-bravo"
+  },
+  "away": {
+   "kind": "club",
+   "id": "valkyrie"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3279
+  },
+  "venue": "ming-chuan"
+ },
+ {
+  "id": "3276",
+  "competition": "mulan-league",
+  "season": "mulan-league-2026-27",
+  "number": 81,
+  "kickoff": "2027-05-29T17:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "home": {
+   "kind": "club",
+   "id": "kaohsiung-attackers-women"
+  },
+  "away": {
+   "kind": "club",
+   "id": "blue-whale"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "id": 3276
+  },
+  "venue": "nanzih"
+ },
+ {
+  "id": "women-2026-03-04",
+  "competition": "afc-womens-asian-cup",
+  "kickoff": "2026-03-04T13:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Perth",
+   "zh": "伯斯"
+  },
+  "home": {
+   "kind": "team",
+   "id": "japan"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8156
+ },
+ {
+  "id": "women-2026-03-07",
+  "competition": "afc-womens-asian-cup",
+  "kickoff": "2026-03-07T13:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Perth",
+   "zh": "伯斯"
+  },
+  "home": {
+   "kind": "national",
+   "id": "women"
+  },
+  "away": {
+   "kind": "team",
+   "id": "vietnam"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8159
+ },
+ {
+  "id": "women-2026-03-10",
+  "competition": "afc-womens-asian-cup",
+  "kickoff": "2026-03-10T20:00+11:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Sydney",
+   "zh": "雪梨"
+  },
+  "home": {
+   "kind": "team",
+   "id": "india"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8164
+ },
+ {
+  "id": "women-2026-03-14",
+  "competition": "afc-womens-asian-cup",
+  "kickoff": "2026-03-14T13:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Perth",
+   "zh": "伯斯"
+  },
+  "home": {
+   "kind": "team",
+   "id": "china"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "after_extra_time": true,
+  "story": 8169
+ },
+ {
+  "id": "women-2026-03-19",
+  "competition": "afc-womens-asian-cup",
+  "kickoff": "2026-03-19T19:00+10:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Gold Coast",
+   "zh": "黃金海岸"
+  },
+  "home": {
+   "kind": "team",
+   "id": "north-korea"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   4,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8185
+ },
+ {
+  "id": "women-2026-06-05",
+  "competition": "eaff-e-1-preliminary-round",
+  "kickoff": "2026-06-05T19:15+10:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Dededo, Guam",
+   "zh": "關島"
+  },
+  "home": {
+   "kind": "national",
+   "id": "women"
+  },
+  "away": {
+   "kind": "team",
+   "id": "northern-mariana-islands"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "women-2026-06-07",
+  "competition": "eaff-e-1-preliminary-round",
+  "kickoff": "2026-06-07T14:30+10:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Dededo, Guam",
+   "zh": "關島"
+  },
+  "home": {
+   "kind": "team",
+   "id": "northern-mariana-islands"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   13
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "women-2026-06-09",
+  "competition": "eaff-e-1-preliminary-round",
+  "kickoff": "2026-06-09T18:00+10:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Dededo, Guam",
+   "zh": "關島"
+  },
+  "home": {
+   "kind": "team",
+   "id": "south-korea"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "after_extra_time": true
+ },
+ {
+  "id": "women-2026-09-14",
+  "competition": "asian-games",
+  "kickoff": "2026-09-14T16:00+09:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Fukuroi",
+   "zh": "日本袋井"
+  },
+  "home": {
+   "kind": "national",
+   "id": "women"
+  },
+  "away": {
+   "kind": "team",
+   "id": "vietnam"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8471
+ },
+ {
+  "id": "women-2026-09-17",
+  "competition": "asian-games",
+  "kickoff": "2026-09-17T16:00+09:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Fukuroi",
+   "zh": "日本袋井"
+  },
+  "home": {
+   "kind": "team",
+   "id": "thailand"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8479
+ },
+ {
+  "id": "women-2026-09-21",
+  "competition": "asian-games",
+  "kickoff": "2026-09-21T19:30+09:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Fukuroi",
+   "zh": "日本袋井"
+  },
+  "home": {
+   "kind": "team",
+   "id": "japan"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   4,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8491
+ },
+ {
+  "id": "women-2026-09-25",
+  "competition": "asian-games",
+  "kickoff": "2026-09-25T15:00+09:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Fukuroi",
+   "zh": "日本袋井"
+  },
+  "home": {
+   "kind": "team",
+   "id": "north-korea"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "women-2026-11-28",
+  "competition": "fifa-womens-world-cup-play-off",
+  "kickoff": "2026-11-28T14:00+00:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Salé, Morocco",
+   "zh": "摩洛哥薩累"
+  },
+  "home": {
+   "kind": "national",
+   "id": "women"
+  },
+  "away": {
+   "kind": "team",
+   "id": "south-africa"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   1
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  },
+  "story": 8426
+ },
+ {
+  "id": "women-2026-12-01",
+  "competition": "fifa-womens-world-cup-play-off",
+  "kickoff": "2026-12-01T14:00+00:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Salé, Morocco",
+   "zh": "摩洛哥薩累"
+  },
+  "home": {
+   "kind": "team",
+   "id": "papua-new-guinea"
+  },
+  "away": {
+   "kind": "national",
+   "id": "women"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   5
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "women-2026-12-05",
+  "competition": "fifa-womens-world-cup-play-off",
+  "kickoff": "2026-12-05T17:00+00:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Salé, Morocco",
+   "zh": "摩洛哥薩累"
+  },
+  "home": {
+   "kind": "national",
+   "id": "women"
+  },
+  "away": {
+   "kind": "team",
+   "id": "ecuador"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [
+   {
+    "label": {
+     "zh": "ELTA",
+     "en": "ELTA"
+    },
+    "url": "https://eltaott.tv/"
+   },
+   {
+    "label": {
+     "zh": "DAZN",
+     "en": "DAZN"
+    },
+    "url": "https://www.dazn.com/zh-TW/home"
+   }
+  ],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_women%27s_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "men-2026-03-31",
+  "competition": "afc-asian-cup-qualifying",
+  "kickoff": "2026-03-31T18:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Taipei",
+   "zh": "臺北"
+  },
+  "home": {
+   "kind": "national",
+   "id": "men"
+  },
+  "away": {
+   "kind": "team",
+   "id": "sri-lanka"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+   ]
+  },
+  "story": 8200
+ },
+ {
+  "id": "men-2026-11-11",
+  "competition": "casper-cup",
+  "kickoff": "2026-11-11T19:00+07:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Ninh Bình",
+   "zh": "越南寧平"
+  },
+  "home": {
+   "kind": "team",
+   "id": "vietnam"
+  },
+  "away": {
+   "kind": "national",
+   "id": "men"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "men-2026-11-14",
+  "competition": "casper-cup",
+  "kickoff": "2026-11-14T19:00+07:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "city": {
+   "en": "Ninh Bình",
+   "zh": "越南寧平"
+  },
+  "home": {
+   "kind": "national",
+   "id": "men"
+  },
+  "away": {
+   "kind": "team",
+   "id": "kyrgyzstan"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   3
+  ],
+  "watch": [],
+  "origin": "real",
+  "legacy": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_Taipei_national_football_team"
+   ]
+  }
+ },
+ {
+  "id": "women-u17-2026-10-1",
+  "competition": "afc-u17-womens-asian-cup-qualifying",
+  "kickoff": "2026-10-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "women-u17"
+  },
+  "away": {
+   "kind": "team",
+   "id": "laos"
+  },
+  "state": "finished",
+  "score": [
+   6,
+   0
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "women-u17-2026-10-2",
+  "competition": "afc-u17-womens-asian-cup-qualifying",
+  "kickoff": "2026-10-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "women-u17"
+  },
+  "away": {
+   "kind": "team",
+   "id": "cambodia"
+  },
+  "state": "finished",
+  "score": [
+   12,
+   0
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "men-u20-2026-09-1",
+  "competition": "afc-u20-asian-cup-qualifying-development-phase",
+  "kickoff": "2026-09-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "men-u20"
+  },
+  "away": {
+   "kind": "team",
+   "id": "singapore"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   0
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "men-u20-2026-09-2",
+  "competition": "afc-u20-asian-cup-qualifying-development-phase",
+  "kickoff": "2026-09-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "men-u20"
+  },
+  "away": {
+   "kind": "team",
+   "id": "bhutan"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "men-u20-2026-08-3",
+  "competition": "afc-u20-asian-cup-qualifying-development-phase",
+  "kickoff": "2026-08-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "men-u20"
+  },
+  "away": {
+   "kind": "team",
+   "id": "macau"
+  },
+  "state": "finished",
+  "score": [
+   5,
+   0
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "women-futsal-2025-05-1",
+  "competition": "afc-womens-futsal-asian-cup",
+  "kickoff": "2025-05-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "women-futsal"
+  },
+  "away": {
+   "kind": "team",
+   "id": "iran"
+  },
+  "state": "finished",
+  "score": [
+   1,
+   3
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "women-futsal-2025-05-2",
+  "competition": "afc-womens-futsal-asian-cup",
+  "kickoff": "2025-05-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "women-futsal"
+  },
+  "away": {
+   "kind": "team",
+   "id": "china"
+  },
+  "state": "finished",
+  "score": [
+   3,
+   5
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "women-futsal-2025-05-3",
+  "competition": "afc-womens-futsal-asian-cup",
+  "kickoff": "2025-05-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "women-futsal"
+  },
+  "away": {
+   "kind": "team",
+   "id": "uzbekistan"
+  },
+  "state": "finished",
+  "score": [
+   6,
+   1
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "men-futsal-2023-10-1",
+  "competition": "afc-futsal-asian-cup-qualifying",
+  "kickoff": "2023-10-01T00:00+08:00",
+  "time_confirmed": false,
+  "date_precision": "month",
+  "home": {
+   "kind": "national",
+   "id": "men-futsal"
+  },
+  "away": {
+   "kind": "team",
+   "id": "japan"
+  },
+  "state": "finished",
+  "score": [
+   0,
+   3
+  ],
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-1",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 1,
+  "kickoff": "2026-12-07T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "ximen-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-2",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 2,
+  "kickoff": "2026-12-07T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "minhe-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-3",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 3,
+  "kickoff": "2026-12-07T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "shunan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "xitun-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-4",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 4,
+  "kickoff": "2026-12-07T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "zhongshan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-5",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 5,
+  "kickoff": "2026-12-07T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "fengli-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-6",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 6,
+  "kickoff": "2026-12-07T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "qingshui-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-7",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 7,
+  "kickoff": "2026-12-07T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "tianmu-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-8",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 8,
+  "kickoff": "2026-12-07T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "nanping-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-9",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 9,
+  "kickoff": "2026-12-08T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "ximen-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-10",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 10,
+  "kickoff": "2026-12-08T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "minhe-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-11",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 11,
+  "kickoff": "2026-12-08T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "shunan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-12",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 12,
+  "kickoff": "2026-12-08T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "zhongshan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "xitun-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-13",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 13,
+  "kickoff": "2026-12-08T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "fengli-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-14",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 14,
+  "kickoff": "2026-12-08T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "qingshui-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-15",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 15,
+  "kickoff": "2026-12-08T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "tianmu-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-16",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 16,
+  "kickoff": "2026-12-08T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "nanping-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-17",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 17,
+  "kickoff": "2026-12-09T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "ximen-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "minhe-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-18",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 18,
+  "kickoff": "2026-12-09T08:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-19",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 19,
+  "kickoff": "2026-12-09T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "shunan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "zhongshan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-20",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 20,
+  "kickoff": "2026-12-09T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "xitun-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-21",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 21,
+  "kickoff": "2026-12-09T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "fengli-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "qingshui-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-22",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 22,
+  "kickoff": "2026-12-09T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-23",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 23,
+  "kickoff": "2026-12-09T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "tianmu-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "nanping-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-24",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "group",
+  "number": 24,
+  "kickoff": "2026-12-09T11:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-25",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "quarter",
+  "number": 25,
+  "kickoff": "2026-12-10T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group A winner",
+    "zh": "A組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group D runner-up",
+    "zh": "D組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-26",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "quarter",
+  "number": 26,
+  "kickoff": "2026-12-10T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group B winner",
+    "zh": "B組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group C runner-up",
+    "zh": "C組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-27",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "quarter",
+  "number": 27,
+  "kickoff": "2026-12-10T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group C winner",
+    "zh": "C組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group B runner-up",
+    "zh": "B組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-28",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "quarter",
+  "number": 28,
+  "kickoff": "2026-12-10T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group D winner",
+    "zh": "D組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group A runner-up",
+    "zh": "A組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-29",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "semi",
+  "number": 29,
+  "kickoff": "2026-12-11T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 25",
+    "zh": "第25場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 26",
+    "zh": "第26場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-30",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "semi",
+  "number": 30,
+  "kickoff": "2026-12-11T09:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 27",
+    "zh": "第27場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 28",
+    "zh": "第28場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-31",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "third",
+  "number": 31,
+  "kickoff": "2026-12-11T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Loser of match 29",
+    "zh": "第29場敗隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Loser of match 30",
+    "zh": "第30場敗隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s4-32",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s4",
+  "stage": "final",
+  "number": 32,
+  "kickoff": "2026-12-11T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 30",
+    "zh": "第30場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 29",
+    "zh": "第29場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-1",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 1,
+  "kickoff": "2026-12-07T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "chenggong-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "nanguo-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-2",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 2,
+  "kickoff": "2026-12-07T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "jinhu-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "kaixuan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-3",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 3,
+  "kickoff": "2026-12-07T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-4",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 4,
+  "kickoff": "2026-12-07T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-5",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 5,
+  "kickoff": "2026-12-07T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "shidong-whirlwind-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-6",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 6,
+  "kickoff": "2026-12-07T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "fengxiang-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "laicuo-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-7",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 7,
+  "kickoff": "2026-12-07T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "qiaoai-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-8",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 8,
+  "kickoff": "2026-12-07T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "luzhou-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-9",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 9,
+  "kickoff": "2026-12-08T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "jinhu-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "chenggong-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-10",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 10,
+  "kickoff": "2026-12-08T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "kaixuan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "nanguo-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-11",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 11,
+  "kickoff": "2026-12-08T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-12",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 12,
+  "kickoff": "2026-12-08T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-13",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 13,
+  "kickoff": "2026-12-08T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "fengxiang-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-14",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 14,
+  "kickoff": "2026-12-08T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "laicuo-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "shidong-whirlwind-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-15",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 15,
+  "kickoff": "2026-12-08T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "qiaoai-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-16",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 16,
+  "kickoff": "2026-12-08T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "luzhou-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-17",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 17,
+  "kickoff": "2026-12-09T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "chenggong-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "kaixuan-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-18",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 18,
+  "kickoff": "2026-12-09T12:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "nanguo-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "jinhu-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "A"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-19",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 19,
+  "kickoff": "2026-12-09T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "wenshan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "xiehe-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-20",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 20,
+  "kickoff": "2026-12-09T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "guoan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "beicheng-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "B"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-21",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 21,
+  "kickoff": "2026-12-09T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "jiande-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "laicuo-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-22",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 22,
+  "kickoff": "2026-12-09T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "shidong-whirlwind-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "fengxiang-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "C"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-23",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 23,
+  "kickoff": "2026-12-09T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "team",
+   "id": "qiaoai-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "luzhou-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-24",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "group",
+  "number": 24,
+  "kickoff": "2026-12-09T15:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "team",
+   "id": "tongan-es"
+  },
+  "away": {
+   "kind": "team",
+   "id": "ruixing-es"
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real",
+  "group": "D"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-25",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "quarter",
+  "number": 25,
+  "kickoff": "2026-12-10T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group A winner",
+    "zh": "A組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group D runner-up",
+    "zh": "D組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-26",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "quarter",
+  "number": 26,
+  "kickoff": "2026-12-10T13:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group B winner",
+    "zh": "B組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group C runner-up",
+    "zh": "C組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-27",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "quarter",
+  "number": 27,
+  "kickoff": "2026-12-10T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group C winner",
+    "zh": "C組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group B runner-up",
+    "zh": "B組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-28",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "quarter",
+  "number": 28,
+  "kickoff": "2026-12-10T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group D winner",
+    "zh": "D組第一"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Group A runner-up",
+    "zh": "A組第二"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-29",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "semi",
+  "number": 29,
+  "kickoff": "2026-12-11T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 25",
+    "zh": "第25場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 26",
+    "zh": "第26場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-30",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "semi",
+  "number": 30,
+  "kickoff": "2026-12-11T10:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 27",
+    "zh": "第27場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 28",
+    "zh": "第28場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-31",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "third",
+  "number": 31,
+  "kickoff": "2026-12-11T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "A",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Loser of match 29",
+    "zh": "第29場敗隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Loser of match 30",
+    "zh": "第30場敗隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "schoolchildrens-cup-2026-s6-32",
+  "competition": "schoolchildrens-cup",
+  "season": "schoolchildrens-cup-2026",
+  "division": "s6",
+  "stage": "final",
+  "number": 32,
+  "kickoff": "2026-12-11T14:30+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "pitch": "B",
+  "home": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 30",
+    "zh": "第30場勝隊"
+   }
+  },
+  "away": {
+   "kind": "placeholder",
+   "label": {
+    "en": "Winner of match 29",
+    "zh": "第29場勝隊"
+   }
+  },
+  "state": "scheduled",
+  "score": null,
+  "watch": [],
+  "origin": "real"
+ },
+ {
+  "id": "sample",
+  "competition": "premier-league",
+  "season": "premier-league-2026-27",
+  "kickoff": "2026-11-28T19:00+08:00",
+  "time_confirmed": true,
+  "date_precision": "time",
+  "venue": "fu-jen",
+  "home": {
+   "kind": "club",
+   "id": "hang-yuan"
+  },
+  "away": {
+   "kind": "club",
+   "id": "leopard-cat"
+  },
+  "state": "finished",
+  "score": [
+   2,
+   1
+  ],
+  "report": {
+   "home": {
+    "formation": "4-3-3",
+    "starting": [
+     {
+      "player": "#1",
+      "number": 1
+     },
+     {
+      "player": "#2",
+      "number": 2
+     },
+     {
+      "player": "#5",
+      "number": 5
+     },
+     {
+      "player": "#4",
+      "number": 4
+     },
+     {
+      "player": "#3",
+      "number": 3
+     },
+     {
+      "player": "#6",
+      "number": 6
+     },
+     {
+      "player": "#8",
+      "number": 8
+     },
+     {
+      "player": "#10",
+      "number": 10
+     },
+     {
+      "player": "#7",
+      "number": 7
+     },
+     {
+      "player": "#9",
+      "number": 9
+     },
+     {
+      "player": "#11",
+      "number": 11
+     }
+    ],
+    "bench": [
+     {
+      "player": "#12",
+      "number": 12
+     },
+     {
+      "player": "#13",
+      "number": 13
+     },
+     {
+      "player": "#14",
+      "number": 14
+     },
+     {
+      "player": "#15",
+      "number": 15
+     },
+     {
+      "player": "#16",
+      "number": 16
+     },
+     {
+      "player": "#18",
+      "number": 18
+     },
+     {
+      "player": "#19",
+      "number": 19
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "starting": [
+     {
+      "player": "#1",
+      "number": 1
+     },
+     {
+      "player": "#2",
+      "number": 2
+     },
+     {
+      "player": "#4",
+      "number": 4
+     },
+     {
+      "player": "#5",
+      "number": 5
+     },
+     {
+      "player": "#3",
+      "number": 3
+     },
+     {
+      "player": "#7",
+      "number": 7
+     },
+     {
+      "player": "#6",
+      "number": 6
+     },
+     {
+      "player": "#8",
+      "number": 8
+     },
+     {
+      "player": "#11",
+      "number": 11
+     },
+     {
+      "player": "#9",
+      "number": 9
+     },
+     {
+      "player": "#10",
+      "number": 10
+     }
+    ],
+    "bench": [
+     {
+      "player": "#12",
+      "number": 12
+     },
+     {
+      "player": "#13",
+      "number": 13
+     },
+     {
+      "player": "#14",
+      "number": 14
+     },
+     {
+      "player": "#15",
+      "number": 15
+     },
+     {
+      "player": "#17",
+      "number": 17
+     },
+     {
+      "player": "#20",
+      "number": 20
+     },
+     {
+      "player": "#21",
+      "number": 21
+     }
+    ]
+   },
+   "events": [
+    {
+     "minute": 23,
+     "side": "away",
+     "type": "goal",
+     "player": "#9"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "type": "yellow",
+     "player": "#6"
+    },
+    {
+     "minute": 58,
+     "side": "home",
+     "type": "goal",
+     "player": "#10"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "type": "sub",
+     "player": "#17",
+     "off": "#11"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "type": "sub",
+     "player": "#14",
+     "off": "#8"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "type": "yellow",
+     "player": "#4"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "type": "goal",
+     "player": "#7"
+    }
+   ]
+  },
+  "watch": [],
+  "origin": "sample"
+ }
+]

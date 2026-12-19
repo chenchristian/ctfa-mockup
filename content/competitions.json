@@ -1,0 +1,248 @@
+[
+ {
+  "id": "premier-league",
+  "kind": "league",
+  "organiser": "ctfa",
+  "gender": "men",
+  "format": "11",
+  "name": {
+   "en": "Taiwan Football Premier League",
+   "zh": "台灣企業甲級足球聯賽"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/2026-a"
+  }
+ },
+ {
+  "id": "mulan-league",
+  "kind": "league",
+  "organiser": "ctfa",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "Taiwan Mulan Football League",
+   "zh": "台灣木蘭足球聯賽"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/2026mulan"
+  }
+ },
+ {
+  "id": "schoolchildrens-cup",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "U12",
+  "format": "11",
+  "name": {
+   "en": "National Schoolchildren's Cup",
+   "zh": "全國學童盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/u12-tournamnet/schoolboy-cup.html"
+  }
+ },
+ {
+  "id": "juvenile-cup",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "U12",
+  "format": "11",
+  "name": {
+   "en": "National Juvenile Cup",
+   "zh": "全國少年盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/u12-tournamnet/juvenile-cup.html"
+  }
+ },
+ {
+  "id": "adolescent-cup",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "U15",
+  "format": "11",
+  "name": {
+   "en": "National Adolescent Cup",
+   "zh": "全國青少年盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/u15-tournamnet/adolescent-cup.html"
+  }
+ },
+ {
+  "id": "youth-cup",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "U18",
+  "format": "11",
+  "name": {
+   "en": "National Youth Cup",
+   "zh": "全國青年盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/u18-tournamnet/youth-cup.html"
+  }
+ },
+ {
+  "id": "sports-ministry-cup-futsal",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "5v5",
+  "format": "11",
+  "name": {
+   "en": "Sports Ministry Cup, futsal",
+   "zh": "全國運動部盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/futsal-tournamnet/sports-cup.html"
+  }
+ },
+ {
+  "id": "association-cup-futsal",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "age": "5v5",
+  "format": "11",
+  "name": {
+   "en": "Association Cup, futsal",
+   "zh": "全國協會盃"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tournament/futsal-tournamnet/association-cup.html"
+  }
+ },
+ {
+  "id": "afc-womens-asian-cup",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "AFC Women's Asian Cup",
+   "zh": "亞足聯女子亞洲盃"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "eaff-e-1-preliminary-round",
+  "kind": "international",
+  "organiser": "eaff",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "EAFF E-1 preliminary round",
+   "zh": "東亞盃資格賽"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "asian-games",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "Asian Games",
+   "zh": "亞洲運動會"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "fifa-womens-world-cup-play-off",
+  "kind": "international",
+  "organiser": "fifa",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "FIFA Women's World Cup play-off",
+   "zh": "FIFA女子世界盃洲際附加賽"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "afc-asian-cup-qualifying",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "men",
+  "format": "11",
+  "name": {
+   "en": "AFC Asian Cup qualifying",
+   "zh": "亞洲盃資格賽"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "casper-cup",
+  "kind": "international",
+  "organiser": "other",
+  "gender": "men",
+  "format": "11",
+  "name": {
+   "en": "Casper Cup",
+   "zh": "Casper Cup"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "afc-u17-womens-asian-cup-qualifying",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "women",
+  "format": "11",
+  "name": {
+   "en": "AFC U17 Women's Asian Cup qualifying",
+   "zh": "亞足聯U17女子亞洲盃資格賽"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "afc-u20-asian-cup-qualifying-development-phase",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "men",
+  "format": "11",
+  "name": {
+   "en": "AFC U20 Asian Cup qualifying, development phase",
+   "zh": "亞足聯U20亞洲盃資格賽發展組"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "afc-womens-futsal-asian-cup",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "women",
+  "format": "futsal",
+  "name": {
+   "en": "AFC Women's Futsal Asian Cup",
+   "zh": "亞足聯女子五人制亞洲盃"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "afc-futsal-asian-cup-qualifying",
+  "kind": "international",
+  "organiser": "afc",
+  "gender": "men",
+  "format": "futsal",
+  "name": {
+   "en": "AFC Futsal Asian Cup qualifying",
+   "zh": "亞足聯五人制亞洲盃資格賽"
+  },
+  "origin": "real"
+ }
+]

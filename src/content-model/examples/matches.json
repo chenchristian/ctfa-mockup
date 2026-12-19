@@ -1,12 +1,12 @@
 [
   {
-    "id": "premier-league-3115",
+    "id": "3115",
+    "competition": "premier-league",
     "season": "premier-league-2026-27",
-    "stage": "regular",
-    "round": 1,
     "number": 4,
     "kickoff": "2026-09-13T15:30+08:00",
-    "venue": "nanzih",
+    "time_confirmed": true,
+    "date_precision": "time",
     "home": {
       "kind": "club",
       "id": "taipower"
@@ -20,42 +20,22 @@
       1,
       0
     ],
-    "video": "AkpvLCED-Bc",
+    "watch": [],
     "origin": "real",
     "legacy": {
-      "id": 3115,
-      "url": "https://www.ctfa.com.tw/2026-a/matchreport/67-tfpl2026/3115.html"
-    }
+      "id": 3115
+    },
+    "venue": "nanzih",
+    "video": "AkpvLCED-Bc"
   },
   {
-    "id": "women-2026-03-04",
-    "season": "asian-cup-women-2026",
-    "stage": "group",
-    "group": "A",
-    "kickoff": "2026-03-04T13:00+08:00",
-    "city": {
-      "zh": "伯斯",
-      "en": "Perth"
-    },
-    "home": {
-      "kind": "team",
-      "id": "japan"
-    },
-    "away": {
-      "kind": "national",
-      "id": "women"
-    },
-    "state": "finished",
-    "score": [
-      2,
-      0
-    ],
-    "origin": "real"
-  },
-  {
-    "id": "sample-final",
+    "id": "sample",
+    "competition": "premier-league",
     "season": "premier-league-2026-27",
     "kickoff": "2026-11-28T19:00+08:00",
+    "time_confirmed": true,
+    "date_precision": "time",
+    "venue": "fu-jen",
     "home": {
       "kind": "club",
       "id": "hang-yuan"
@@ -69,55 +49,243 @@
       2,
       1
     ],
-    "origin": "sample",
     "report": {
       "home": {
+        "formation": "4-3-3",
         "starting": [
           {
-            "player": "sample-a",
-            "number": 1,
-            "position": "GK"
+            "player": "#1",
+            "number": 1
+          },
+          {
+            "player": "#2",
+            "number": 2
+          },
+          {
+            "player": "#5",
+            "number": 5
+          },
+          {
+            "player": "#4",
+            "number": 4
+          },
+          {
+            "player": "#3",
+            "number": 3
+          },
+          {
+            "player": "#6",
+            "number": 6
+          },
+          {
+            "player": "#8",
+            "number": 8
+          },
+          {
+            "player": "#10",
+            "number": 10
+          },
+          {
+            "player": "#7",
+            "number": 7
+          },
+          {
+            "player": "#9",
+            "number": 9
+          },
+          {
+            "player": "#11",
+            "number": 11
           }
         ],
         "bench": [
           {
-            "player": "sample-b",
+            "player": "#12",
             "number": 12
+          },
+          {
+            "player": "#13",
+            "number": 13
+          },
+          {
+            "player": "#14",
+            "number": 14
+          },
+          {
+            "player": "#15",
+            "number": 15
+          },
+          {
+            "player": "#16",
+            "number": 16
+          },
+          {
+            "player": "#18",
+            "number": 18
+          },
+          {
+            "player": "#19",
+            "number": 19
           }
         ]
       },
       "away": {
+        "formation": "4-4-2",
         "starting": [
           {
-            "player": "sample-c",
-            "number": 1,
-            "position": "GK"
+            "player": "#1",
+            "number": 1
+          },
+          {
+            "player": "#2",
+            "number": 2
+          },
+          {
+            "player": "#4",
+            "number": 4
+          },
+          {
+            "player": "#5",
+            "number": 5
+          },
+          {
+            "player": "#3",
+            "number": 3
+          },
+          {
+            "player": "#7",
+            "number": 7
+          },
+          {
+            "player": "#6",
+            "number": 6
+          },
+          {
+            "player": "#8",
+            "number": 8
+          },
+          {
+            "player": "#11",
+            "number": 11
+          },
+          {
+            "player": "#9",
+            "number": 9
+          },
+          {
+            "player": "#10",
+            "number": 10
           }
         ],
-        "bench": []
+        "bench": [
+          {
+            "player": "#12",
+            "number": 12
+          },
+          {
+            "player": "#13",
+            "number": 13
+          },
+          {
+            "player": "#14",
+            "number": 14
+          },
+          {
+            "player": "#15",
+            "number": 15
+          },
+          {
+            "player": "#17",
+            "number": 17
+          },
+          {
+            "player": "#20",
+            "number": 20
+          },
+          {
+            "player": "#21",
+            "number": 21
+          }
+        ]
       },
       "events": [
         {
-          "minute": 34,
-          "side": "home",
+          "minute": 23,
+          "side": "away",
           "type": "goal",
-          "player": "sample-a"
+          "player": "#9"
         },
         {
-          "minute": 45,
-          "added": 2,
-          "side": "away",
+          "minute": 41,
+          "side": "home",
           "type": "yellow",
-          "player": "sample-c"
+          "player": "#6"
+        },
+        {
+          "minute": 58,
+          "side": "home",
+          "type": "goal",
+          "player": "#10"
+        },
+        {
+          "minute": 66,
+          "side": "away",
+          "type": "sub",
+          "player": "#17",
+          "off": "#11"
         },
         {
           "minute": 70,
           "side": "home",
           "type": "sub",
-          "player": "sample-b",
-          "off": "sample-a"
+          "player": "#14",
+          "off": "#8"
+        },
+        {
+          "minute": 74,
+          "side": "away",
+          "type": "yellow",
+          "player": "#4"
+        },
+        {
+          "minute": 83,
+          "side": "home",
+          "type": "goal",
+          "player": "#7"
         }
       ]
-    }
+    },
+    "watch": [],
+    "origin": "sample"
+  },
+  {
+    "id": "schoolchildrens-cup-2026-s4-25",
+    "competition": "schoolchildrens-cup",
+    "season": "schoolchildrens-cup-2026",
+    "division": "s4",
+    "stage": "quarter",
+    "number": 25,
+    "kickoff": "2026-12-10T09:30+08:00",
+    "time_confirmed": true,
+    "date_precision": "time",
+    "pitch": "A",
+    "home": {
+      "kind": "placeholder",
+      "label": {
+        "en": "Group A winner",
+        "zh": "A組第一"
+      }
+    },
+    "away": {
+      "kind": "placeholder",
+      "label": {
+        "en": "Group D runner-up",
+        "zh": "D組第二"
+      }
+    },
+    "state": "scheduled",
+    "score": null,
+    "watch": [],
+    "origin": "real"
   }
 ]

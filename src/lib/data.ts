@@ -1,98 +1,259 @@
-import clubsJson from "../data/clubs.json";
-import venuesJson from "../data/venues.json";
-import matchesJson from "../data/matches.json";
-import standingsJson from "../data/standings.json";
-import competitionsJson from "../data/competitions.json";
-import newsJson from "../data/news.json";
-import noticesJson from "../data/notices.json";
-import noticeTypesJson from "../data/notice-types.json";
-import categoriesJson from "../data/news-categories.json";
-import teamsJson from "../data/national-teams.json";
-import nationalJson from "../data/national-matches.json";
-import coursesJson from "../data/courses.json";
-import cpdJson from "../data/cpd.json";
-import refereesJson from "../data/referees.json";
-import committeesJson from "../data/committees.json";
-import othersJson from "../data/other-teams.json";
-import tournamentJson from "../data/tournament.json";
-import cupsJson from "../data/cups.json";
-import safetyJson from "../data/safety.json";
-import leadersJson from "../data/leaders.json";
-import documentsJson from "../data/documents.json";
-import docTypesJson from "../data/document-types.json";
-import siteJson from "../data/site.json";
+/**
+ * The one place pages get content from.
+ *
+ * Content lives in ../../content/ in the shape of the content model (src/content-model/schema.ts).
+ * This file turns it into what the pages need: lists, lookups, and things worked out from the content,
+ * such as league tables and each team's fixtures. When the CMS arrives, only the top of this file changes:
+ * the collections are fetched from it instead of read from files. The pages stay as they are.
+ */
+import type { z } from "astro/zod";
+import type * as M from "../content-model/schema";
+import settingsJson from "../../content/settings.json";
+import heroJson from "../../content/hero-slides.json";
+import partnersJson from "../../content/partners.json";
+import postsJson from "../../content/posts.json";
+import documentsJson from "../../content/documents.json";
+import venuesJson from "../../content/venues.json";
+import clubsJson from "../../content/clubs.json";
+import teamsJson from "../../content/teams.json";
+import peopleJson from "../../content/people.json";
+import nationalTeamsJson from "../../content/national-teams.json";
+import competitionsJson from "../../content/competitions.json";
+import seasonsJson from "../../content/seasons.json";
+import matchesJson from "../../content/matches.json";
+import coursesJson from "../../content/courses.json";
+import committeesJson from "../../content/committees.json";
+import { categoryNames, docTypeNames, leagueKey, noticeTypeNames, positionNames } from "./labels";
+
+// ---------- The collections, as stored ----------
+
+type Of<T extends z.ZodType> = z.infer<T>;
+const C = {
+  settings: settingsJson as unknown as Of<typeof M.settings>,
+  hero: heroJson as unknown as Of<typeof M.heroSlide>[],
+  partners: partnersJson as unknown as Of<typeof M.partner>[],
+  posts: postsJson as unknown as Of<typeof M.post>[],
+  documents: documentsJson as unknown as Of<typeof M.document>[],
+  venues: venuesJson as unknown as Of<typeof M.venue>[],
+  clubs: clubsJson as unknown as Of<typeof M.club>[],
+  teams: teamsJson as unknown as Of<typeof M.team>[],
+  people: peopleJson as unknown as Of<typeof M.person>[],
+  nationalTeams: nationalTeamsJson as unknown as Of<typeof M.nationalTeam>[],
+  competitions: competitionsJson as unknown as Of<typeof M.competition>[],
+  seasons: seasonsJson as unknown as Of<typeof M.season>[],
+  matches: matchesJson as unknown as Of<typeof M.match>[],
+  courses: coursesJson as unknown as Of<typeof M.course>[],
+  committees: committeesJson as unknown as Of<typeof M.committee>[],
+};
+type CMatch = (typeof C.matches)[number];
+type CSide = CMatch["home"];
+const find = <T extends { id: string | number }>(list: T[], id: string | number, what: string): T => {
+  const x = list.find((r) => r.id === id);
+  if (!x) throw new Error(`Unknown ${what}: ${id}`);
+  return x;
+};
+const person = (id: string) => find(C.people, id, "person");
+const compName = (id: string) => find(C.competitions, id, "competition").name as Text;
+
+// ---------- Shapes the pages use ----------
 
 export type Lang = "zh" | "en";
 export type Text = { en: string; zh: string };
 export type Score = [number, number] | null;
-export interface Club { id: string; competition: string; name: Text; short: Text; city: Text; crest: string | null }
+export interface Club { id: string; competition: string; name: Text; short: Text; city: Text; crest: string | null; code: string }
 export interface Match { id: number; competition: string; kickoff: string; home: string; away: string; score: Score; state: string; venue: string | null; video: string | null }
-export interface Standing { competition: string; position: number; club: string; played: number; won: number; drawn: number; lost: number; gd: number; points: number }
+export interface Standing { competition: string; position: number; club: string; played: number; won: number; drawn: number; lost: number; gf: number; ga: number; gd: number; points: number }
 export interface News { id: number; date: string; category: string; title: Text; body: { en: string[]; zh: string[] }; source: string; image: string | null; width?: number; height?: number }
-export interface Player { number: number | null; position: string | null; position_name: { en: string | null; zh: string | null }; name: Text; club: string | null }
+export interface Player { number: number | null; position: string | null; position_name: { en: string | null; zh: string | null }; name: Text; club: string | null; zh_confirmed: boolean }
 export interface Team { id: string; name: Text; coach: string; squad_note: Text; squad: Player[] }
-export interface NationalMatch { id: string; team: string; kickoff: string; competition: Text; opponent: { name: Text }; side: string; watch: { name: string; url: string }[]; score: Score; state: string; city: Text }
+export interface NationalMatch { id: string; team: string; kickoff: string; competition: Text; opponent: { name: Text; flag?: string }; side: string; watch: { name: string; url: string }[]; score: Score; state: string; city: Text; note: string | null }
 export interface Course { id: number; role: string; level: Text; city: { en: string | null; zh: string | null }; start: string | null; end: string | null; cancelled: boolean; source: string; seats?: number; deadline?: string; fee?: number; venue?: Text; who?: Text }
-
-export const site = siteJson;
-export const clubs = clubsJson as Club[];
-export const matches = matchesJson as Match[];
-export const standings = standingsJson as Standing[];
-export const competitions = competitionsJson as { id: string; name: Text; season: string }[];
-export const news = newsJson as unknown as News[];
 export interface Notice { id: number; type: string; title: Text; date: string; source: string | null }
-export const notices = noticesJson as Notice[];
-export const noticeTypes = noticeTypesJson as { id: string; name: Text }[];
-/** Which match a story is about. */
-export const reportOf: Record<number, string> = { 8491: "women-2026-09-21", 8479: "women-2026-09-17", 8471: "women-2026-09-14", 8426: "women-2026-11-28", 8200: "men-2026-03-31", 8192: "men-2026-03-31", 8185: "women-2026-03-19", 8169: "women-2026-03-14", 8164: "women-2026-03-10", 8159: "women-2026-03-07", 8156: "women-2026-03-04" };
-export const categories = (categoriesJson as { id: string; name: Text }[]).filter((c) => news.some((n) => n.category === c.id));
-export const teams = teamsJson as Team[];
-export const nationalMatches = nationalJson as unknown as NationalMatch[];
-export interface OtherTeam { id: string; group: string; name: Text; coach: Text | null; updates: { date: string; title: Text }[]; results: { month: string; competition: Text; opponent: Text; score: [number, number] }[] }
-export const otherTeams = othersJson as unknown as OtherTeam[];
-export const courses = coursesJson as Course[];
+export interface OtherTeam { id: string; group: string; name: Text; coach: Text | null; updates: { date: string; title: Text; source: string }[]; results: { month: string; competition: Text; opponent: Text; score: [number, number] }[] }
 /** Continuing education: short sessions that count toward keeping a license. */
 export interface Cpd extends Omit<Course, "level" | "city"> { title: Text; city: Text; hours?: number }
-export const cpd = cpdJson as Cpd[];
-/** FIFA's 2026 list of referees from Taiwan. */
-export const referees = refereesJson as { source: string; groups: { name: Text; people: Text[] }[] };
-export const committees = committeesJson as { id: string; city: Text; name: Text }[];
 export interface CupMatch { no: number; date: string; time: string; pitch: string; stage: string; group: string | null; home: Text; away: Text }
 export interface Division { id: string; name: Text; groups: { name: string; teams: Text[] }[]; matches: CupMatch[] }
-export const tournament = tournamentJson as unknown as { name: Text; source: string; divisions: Division[]; venues: { name: Text; address: string }[]; updates: { id: number; title: Text; date: string; source: string }[]; days: string[] };
-export const cups = cupsJson as { name: Text; age: string; source: string }[];
-export const safety = safetyJson as { id: number; kind: string; title: Text; date: string; source: string }[];
-export const leaders = leadersJson as { role: Text; names: string[] }[];
 export interface Doc { id: string; type: string; title: Text; date: string | null; source: string }
-export const documents = documentsJson as Doc[];
-export const docTypes = docTypesJson as { id: string; name: Text }[];
+
+// ---------- Site-wide ----------
+
+const facebook = C.settings.social.find((s) => s.network === "facebook")!.url;
+export const site = {
+  snapshot: C.settings.snapshot!,
+  demo_now: C.settings.demo_now!,
+  name: C.settings.name as Text,
+  short: C.settings.short,
+  contact: { address_zh: C.settings.contact.address.zh, phone: C.settings.contact.phone, email: C.settings.contact.email },
+  links: { registration: C.settings.links.registration, tickets: C.settings.links.tickets, facebook },
+  social: C.settings.social,
+};
+export const partners = C.partners.filter((p) => p.active).sort((a, b) => a.order - b.order).map((p) => ({ id: p.id, name: p.name as Text, url: p.url, image: p.logo.src, width: p.logo.width, height: p.logo.height }));
+export const heroSlides = C.hero.filter((h) => h.active).sort((a, b) => a.order - b.order);
+
+// ---------- Clubs, leagues and tables ----------
+
+const leagueSeasons = C.seasons.filter((s) => s.current && s.competition in leagueKey);
+const leagueOf = (clubId: string) => leagueKey[leagueSeasons.find((s) => s.teams.includes(clubId))!.competition];
+export const clubs: Club[] = C.clubs.map((c) => ({ id: c.id, competition: leagueOf(c.id), name: c.name as Text, short: c.short as Text, city: c.city as Text, crest: c.crest?.src ?? null, code: c.code }));
+export const competitions = C.competitions.filter((c) => c.kind === "league").map((c) => ({ id: leagueKey[c.id], name: c.name as Text, season: leagueSeasons.find((s) => s.competition === c.id)!.name.zh }));
+export const matches: Match[] = C.matches
+  .filter((m) => m.competition in leagueKey && m.origin === "real")
+  .map((m) => ({ id: Number(m.id), competition: leagueKey[m.competition], kickoff: m.kickoff, home: (m.home as { id: string }).id, away: (m.away as { id: string }).id, score: m.score, state: m.state, venue: m.venue ?? null, video: m.video ?? null }));
+
+/** League tables, worked out from the results with each season's rules. Never typed in. */
+export const standings: Standing[] = leagueSeasons.flatMap((s) => {
+  const key = leagueKey[s.competition];
+  const rules = s.rules ?? { win: 3, draw: 1, loss: 0, tiebreak: ["points", "gd", "goals"] };
+  const rows = s.teams.map((club) => ({ competition: key, position: 0, club, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0, gd: 0, points: 0 }));
+  for (const m of matches) {
+    if (m.competition !== key || !m.score) continue;
+    for (const [id, f, a] of [[m.home, m.score[0], m.score[1]], [m.away, m.score[1], m.score[0]]] as const) {
+      const r = rows.find((x) => x.club === id)!;
+      r.played++; r.gf += f; r.ga += a;
+      if (f > a) r.won++; else if (f === a) r.drawn++; else r.lost++;
+    }
+  }
+  for (const r of rows) {
+    r.gd = r.gf - r.ga;
+    r.points = r.won * rules.win + r.drawn * rules.draw + r.lost * rules.loss - s.deductions.filter((d) => d.team === r.club).reduce((n, d) => n + d.points, 0);
+  }
+  // Head-to-head compares two teams at a time, on the matches between just those two, as CTFA's current league software does.
+  // This reproduces CTFA's published tables exactly; confirm against the league regulations (MOCKUP-GAPS.md).
+  const h2h = (a: string, b: string) => {
+    const r = { [a]: { points: 0, gd: 0 }, [b]: { points: 0, gd: 0 } };
+    for (const m of matches) {
+      if (m.competition !== key || !m.score || !((m.home === a && m.away === b) || (m.home === b && m.away === a))) continue;
+      const [h, w] = [m.home, m.away], [x, y] = m.score;
+      r[h].gd += x - y; r[w].gd += y - x;
+      if (x > y) r[h].points += 3; else if (x < y) r[w].points += 3; else { r[h].points++; r[w].points++; }
+    }
+    return r;
+  };
+  const by: Record<string, (r: Standing, o: Standing) => number> = {
+    points: (r) => r.points, gd: (r) => r.gd, goals: (r) => r.gf,
+    "head-to-head-points": (r, o) => h2h(r.club, o.club)[r.club].points, "head-to-head-gd": (r, o) => h2h(r.club, o.club)[r.club].gd,
+  };
+  const keys = rules.tiebreak.filter((t) => t in by);
+  rows.sort((a, b) => keys.reduce((d, k) => d || by[k](b, a) - by[k](a, b), 0));
+  rows.forEach((r, i) => (r.position = i + 1));
+  return rows;
+});
+export const club = (id: string): Club => find(clubs, id, "club");
+export const venue = (id: string | null) => (id ? (C.venues.find((v) => v.id === id)?.name as Text | undefined) : undefined);
+
+// ---------- News and notices ----------
+
+const texts = (blocks: { type: string; text?: string }[] | null) => (blocks ?? []).map((b) => b.text ?? "");
+const untagged = (p: (typeof C.posts)[number]) => p.tags.teams.length === 0 && p.tags.competitions.length === 0;
+export const news: News[] = C.posts.filter((p) => p.kind === "news").map((p) => ({
+  id: p.id, date: p.date, category: p.category!, title: p.title as Text, body: { zh: texts(p.body.zh), en: texts(p.body.en) }, source: p.legacy?.url ?? "",
+  // A held photo (rights not yet cleared) is never shown.
+  image: p.image && !p.image.held ? p.image.src : null, ...(p.image?.width && !p.image.held ? { width: p.image.width, height: p.image.height } : {}),
+}));
+// Until every old post is copied over, the notices list shows the notices picked for the demo; team and cup posts show on their own pages.
+export const notices: Notice[] = C.posts.filter((p) => p.kind === "notice" && untagged(p)).map((p) => ({ id: p.id, type: p.notice_type!, title: p.title as Text, date: p.date, source: p.legacy?.url ?? null }));
+export const noticeTypes = noticeTypeNames;
+/** Which match a story is about. */
+export const reportOf: Record<number, string> = Object.fromEntries(C.posts.filter((p) => p.match).map((p) => [p.id, p.match!]));
+export const categories = categoryNames.filter((c) => news.some((n) => n.category === c.id));
+const postsFor = (tag: "teams" | "competitions", id: string) => C.posts.filter((p) => p.tags[tag].includes(id));
+
+// ---------- National teams ----------
+
+const name = (id: string) => person(id).name as { zh: string; en: string | null };
+export const teams: Team[] = C.nationalTeams.filter((t) => t.group === "senior").sort((a, b) => a.order - b.order).map((t) => ({
+  id: t.id, name: t.name as Text, coach: t.coach ? (name(t.coach).en ?? name(t.coach).zh) : "", squad_note: t.squad!.name as Text,
+  squad: t.squad!.players.map((pl) => {
+    const p = person(pl.person), pos = p.player?.position ?? null;
+    return { number: pl.number, position: pos, position_name: pos ? positionNames[pos] : { en: null, zh: null }, name: p.name as Text, club: p.player?.club ?? null, zh_confirmed: p.name_confirmed };
+  }),
+}));
+const nationalSide = (m: CMatch) => [m.home, m.away].find((s) => s.kind === "national") as { kind: "national"; id: string } | undefined;
+const sideTeam = (s: CSide) => (s.kind === "team" ? find(C.teams, s.id, "team") : undefined);
+export const nationalMatches: NationalMatch[] = C.matches.filter((m) => m.date_precision === "time" && teams.some((t) => t.id === nationalSide(m)?.id)).map((m) => {
+  const home = m.home.kind === "national", opp = sideTeam(home ? m.away : m.home)!;
+  return {
+    id: m.id, team: nationalSide(m)!.id, kickoff: m.kickoff, competition: compName(m.competition), opponent: { name: opp.name as Text, ...(opp.flag ? { flag: opp.flag } : {}) },
+    side: home ? "home" : "away", watch: m.watch.map((w) => ({ name: w.label.en ?? w.label.zh, url: w.url })), score: m.score && (home ? m.score : [m.score[1], m.score[0]]),
+    state: m.state, city: m.city as Text, note: m.after_extra_time ? "aet" : null,
+  };
+});
+export const otherTeams: OtherTeam[] = C.nationalTeams.filter((t) => t.group !== "senior").sort((a, b) => a.order - b.order).map((t) => ({
+  id: t.id, group: t.group === "futsal" ? "futsal" : `${t.gender}-youth`, name: t.name as Text, coach: t.coach ? (person(t.coach).name as Text) : null,
+  updates: postsFor("teams", t.id).map((p) => ({ date: p.date, title: p.title as Text, source: p.legacy?.url ?? "" })),
+  results: C.matches.filter((m) => m.date_precision === "month" && nationalSide(m)?.id === t.id).map((m) => ({ month: m.kickoff.slice(0, 7), competition: compName(m.competition), opponent: sideTeam(m.away)!.name as Text, score: m.score! })),
+}));
+
+// ---------- Coaches and referees ----------
+
+const courseBase = (c: (typeof C.courses)[number]) => ({
+  id: c.id, role: c.role, start: c.start ?? null, end: c.end ?? null, cancelled: c.cancelled, source: c.legacy?.url ?? "",
+  ...(c.seats !== undefined && { seats: c.seats }), ...(c.deadline && { deadline: c.deadline }), ...(c.fee !== undefined && { fee: c.fee }),
+  ...(c.venue && { venue: c.venue as Text }), ...(c.who && { who: c.who as Text }),
+});
+const licence = (c: (typeof C.courses)[number]): Course => ({ ...courseBase(c), level: c.level as Text, city: c.city ?? { en: null, zh: null } });
+export const courses: Course[] = C.courses.filter((c) => c.kind === "licence" && c.origin === "real").map(licence);
+/** Invented courses, shown only on the course page with a "sample" label. */
+export const sampleCourses: Course[] = C.courses.filter((c) => c.kind === "licence" && c.origin === "sample").map(licence);
+export const cpd: Cpd[] = C.courses.filter((c) => c.kind === "cpd").map((c) => ({ ...courseBase(c), title: c.title as Text, city: c.city as Text, ...(c.hours !== undefined && { hours: c.hours }) }));
+const refs = C.people.filter((p) => p.referee);
+/** FIFA's 2026 list of referees from Taiwan. */
+export const referees = {
+  source: refs[0]?.legacy?.sources?.[0] ?? "",
+  groups: [...new Set(refs.map((p) => p.referee!.grade.zh))].map((g) => ({ name: refs.find((p) => p.referee!.grade.zh === g)!.referee!.grade as Text, people: refs.filter((p) => p.referee!.grade.zh === g).map((p) => p.name as Text) })),
+};
+
+// ---------- Cups ----------
+
+const CUP = "schoolchildrens-cup";
+const cupSeason = C.seasons.find((s) => s.competition === CUP && s.current)!;
+const sideName = (s: CSide) => (s.kind === "placeholder" ? s.label : find(C.teams, s.id, "team").name) as Text;
+export const tournament = {
+  name: cupSeason.name as Text,
+  source: cupSeason.legacy?.url ?? "",
+  divisions: cupSeason.divisions.map((d): Division => ({
+    id: d.id, name: d.name as Text,
+    groups: d.groups.map((g) => ({ name: g.id, teams: g.teams.map((t) => find(C.teams, t, "team").name as Text) })),
+    matches: C.matches.filter((m) => m.season === cupSeason.id && m.division === d.id).map((m) => ({ no: m.number!, date: m.kickoff.slice(0, 10), time: m.kickoff.slice(11, 16), pitch: m.pitch!, stage: m.stage!, group: m.group ?? null, home: sideName(m.home), away: sideName(m.away) })),
+  })),
+  venues: cupSeason.venues.map((v) => { const x = find(C.venues, v, "venue"); return { name: x.name as Text, address: x.address?.zh ?? "" }; }),
+  updates: postsFor("competitions", CUP).map((p) => ({ id: p.id, type: p.notice_type!, title: p.title as Text, date: p.date, source: p.legacy?.url ?? "" })),
+  days: cupSeason.days,
+};
+export const cups = C.competitions.filter((c) => c.kind === "cup").map((c) => ({ name: c.name as Text, age: c.age!, source: c.legacy?.url ?? "" }));
+
+// ---------- About ----------
+
+export const safety = C.documents.filter((d) => d.type.startsWith("safety-")).map((d) => ({ id: Number(d.id), kind: d.type.replace("safety-", ""), title: d.title as Text, date: d.date!, source: d.legacy?.url ?? "" }));
+const leaderList = C.people.filter((p) => p.roles.some((r) => r.role === "leader"));
+export const leaders = [...new Set(leaderList.map((p) => p.roles[0].title!.zh))].map((zh) => ({ role: leaderList.find((p) => p.roles[0].title!.zh === zh)!.roles[0].title as Text, names: leaderList.filter((p) => p.roles[0].title!.zh === zh).map((p) => p.name.zh) }));
+export const committees = C.committees.filter((c) => c.kind === "local").map((c) => ({ id: c.id, city: c.city as Text, name: c.name as Text }));
+export const documents: Doc[] = C.documents.filter((d) => !d.type.startsWith("safety-")).map((d) => ({ id: d.id, type: d.type, title: d.title as Text, date: d.date, source: d.legacy?.url ?? "" }));
+export const docTypes = docTypeNames;
+
+// ---------- Dates, money ----------
+
 /** NT$ with US$ beside it, at about NT$31 to US$1. */
 export const money = (nt: number) => `NT$${nt.toLocaleString("en-US")} (~US$${Math.round(nt / 31)})`;
+/** The demo runs on a fixed date so countdowns never go stale. */
+export const now = new Date(site.demo_now);
 /** Today in Taiwan, on the demo's fixed date. */
 export const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(now);
 export type CourseState = "open" | "closed" | "running" | "finished" | "cancelled";
 export const courseState = (c: Pick<Course, "cancelled" | "start" | "end" | "deadline">): CourseState => (c.cancelled ? "cancelled" : c.end! < today() ? "finished" : c.start! <= today() ? "running" : c.deadline && c.deadline < today() ? "closed" : "open");
-export const club = (id: string): Club => {
-  const c = clubs.find((x) => x.id === id);
-  if (!c) throw new Error(`Unknown club: ${id}`);
-  return c;
-};
-export const venue = (id: string | null) => (venuesJson as { id: string; name: Text }[]).find((v) => v.id === id)?.name;
 
-/** The demo runs on a fixed date so countdowns never go stale. */
-export const now = new Date(site.demo_now);
+// ---------- Fixtures: every match in one shape ----------
 
 /** National and league matches in one shape, so one card can show both. */
 export interface Fixture { id: string; homeId?: string; awayId?: string; group: "nat" | "men" | "mulan"; comp: Text; kickoff: string; home: Side; away: Side; score: Score; place?: Text; /** The full match on CTFA TV. */ video?: string; /** Where to watch it live. */ watch: { name: string; url: string }[] }
 /** CTFA's own YouTube channel. It shows the Mulan League live. Premier League live broadcasts are paused, see "paused". */
-export const ctfaTv = { name: "CTFA TV", url: "https://www.youtube.com/@CTFATV/streams" };
+export const ctfaTv = { name: "CTFA TV", url: C.settings.links.tv };
 export const paused = "https://www.ctfa.com.tw/index.php?option=com_content&view=article&id=8560&Itemid=7746";
 export interface Side { name: Text; crest?: string | null; code: string }
 export const TPE: Side = { name: { en: "Chinese Taipei", zh: "中華台北" }, code: "TPE" };
-export const CODES: Record<string, string> = { "Sri Lanka": "SRI", Vietnam: "VIE", Kyrgyzstan: "KGZ", Japan: "JPN", India: "IND", China: "CHN", "North Korea": "PRK", Thailand: "THA", "South Africa": "RSA", "Papua New Guinea": "PNG", Ecuador: "ECU", "South Korea": "KOR", "Northern Mariana Islands": "NMI", Macau: "MAC", Bhutan: "BHU", Singapore: "SGP", Cambodia: "CAM", Laos: "LAO", Uzbekistan: "UZB", Iran: "IRN", Australia: "AUS" };
-/** Letters shown until a club's real crest is available. */
-const CLUB_CODES: Record<string, string> = { Attackers: "ATK", "Hang Yuan": "HYU", "AC Taipei": "ACT", "Tainan TSG": "TSG", "Leopard Cat": "LEO", Futuro: "FUT", Taipower: "TPC", Rock: "ROC", "Blue Whale": "BWH", Sakura: "SAK", Bravo: "BRV", Hualien: "HUA", Valkyrie: "VAL" };
-export const clubSide = (id: string): Side => { const c = club(id); return { name: c.short, crest: c.crest, code: CLUB_CODES[c.short.en] ?? c.short.en.slice(0, 3).toUpperCase() }; };
+export const CODES: Record<string, string> = Object.fromEntries(C.teams.filter((t) => t.code).map((t) => [t.name.en!, t.code!]));
+export const clubSide = (id: string): Side => { const c = club(id); return { name: c.short, crest: c.crest, code: c.code }; };
 export const fixtures: Fixture[] = [
   ...nationalMatches.map((m): Fixture => {
     const opp: Side = { name: m.opponent.name, code: CODES[m.opponent.name.en] ?? "???" };
@@ -107,3 +268,7 @@ export const teamFixtures = (team: string) => fixtures.filter((f) => f.group ===
 export type State = "done" | "soon" | "pending";
 /** "pending" means the match date has passed but CTFA's site had no score yet. */
 export const state = (f: Fixture): State => (f.score ? "done" : new Date(f.kickoff) > now ? "soon" : "pending");
+
+// ---------- The sample match (invented) ----------
+
+export const sampleMatch = C.matches.find((m) => m.id === "sample")!;

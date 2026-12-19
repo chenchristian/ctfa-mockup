@@ -1,0 +1,150 @@
+[
+ {
+  "id": "nanzih",
+  "name": {
+   "en": "Nanzih Football Stadium",
+   "zh": "楠梓足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "fu-jen",
+  "name": {
+   "en": "Fu Jen University Football Field",
+   "zh": "輔仁大學足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "xitun",
+  "name": {
+   "en": "Taichung Xitun Football Field",
+   "zh": "台中西屯足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "tainan",
+  "name": {
+   "en": "Tainan Municipal Football Field",
+   "zh": "台南市立足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "taipei",
+  "name": {
+   "en": "Taipei Municipal Stadium",
+   "zh": "臺北田徑場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "taiyuan",
+  "name": {
+   "en": "Taichung Taiyuan Football Field",
+   "zh": "太原足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "xizhi",
+  "name": {
+   "en": "Xizhi Sports Field",
+   "zh": "汐止綜合運動場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "ntsu",
+  "name": {
+   "en": "National Taiwan Sport University Stadium",
+   "zh": "國體大田徑場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "hsinchu-2",
+  "name": {
+   "en": "Hsinchu County Second Stadium",
+   "zh": "新竹縣第二運動場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "nantun",
+  "name": {
+   "en": "Nantun Artificial Turf Pitch",
+   "zh": "南屯人工草皮練習場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "chiayi",
+  "name": {
+   "en": "Chiayi County Stadium",
+   "zh": "嘉義縣立田徑場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "banqiao",
+  "name": {
+   "en": "Banqiao First Stadium",
+   "zh": "板橋第一運動場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "hualien",
+  "name": {
+   "en": "Hualien Stadium",
+   "zh": "花蓮田徑場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "ming-chuan",
+  "name": {
+   "en": "Ming Chuan University Football Field",
+   "zh": "銘傳大學人工草皮足球場"
+  },
+  "origin": "real"
+ },
+ {
+  "id": "chiayi-county-stadium",
+  "name": {
+   "en": "Chiayi County Stadium",
+   "zh": "嘉義縣立田徑場"
+  },
+  "address": {
+   "zh": "嘉義縣朴子市朴子三路6號",
+   "en": null
+  },
+  "origin": "real"
+ },
+ {
+  "id": "dongshi-junior-high-school",
+  "name": {
+   "en": "Dongshi Junior High School",
+   "zh": "嘉義縣立東石國中"
+  },
+  "address": {
+   "zh": "嘉義縣朴子市安福里山通路6號",
+   "en": null
+  },
+  "origin": "real"
+ },
+ {
+  "id": "fengshan-sports-ground-kaohsiung",
+  "name": {
+   "en": "Fengshan Sports Ground, Kaohsiung",
+   "zh": "高雄市鳳山運動場"
+  },
+  "address": {
+   "zh": "高雄市鳳山區興中里立志街129號",
+   "en": null
+  },
+  "origin": "real"
+ }
+]
