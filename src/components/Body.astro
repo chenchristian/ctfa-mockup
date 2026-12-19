@@ -1,0 +1,37 @@
+---
+/**
+ * Renders a post's or page's body: the content model's blocks (paragraph, heading, list, table, photo, file, video, quote).
+ * Links inside text are written [label](url); a url without http points to a file on this site.
+ */
+import { asset } from "../lib/i18n";
+type Block = { type: string; text?: string; level?: number; ordered?: boolean; items?: string[]; rows?: string[][]; head?: string[]; image?: { src: string; width?: number; height?: number; alt?: { zh: string; en: string | null } }; file?: { src: string; name: string }; youtube?: string; by?: string };
+interface Props { blocks: Block[]; lang: "zh" | "en"; lead?: boolean }
+const { blocks, lang, lead = false } = Astro.props;
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const url = (u: string) => (/^(https?:|mailto:)/.test(u) ? u : asset(u));
+/** Escape, then turn [label](url) into links. */
+const rich = (s: string) => esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, u) => `<a href="${url(u.replace(/&amp;/g, "&"))}">${label}</a>`).replace(/\n/g, "<br />");
+// Short lines without end punctuation are details such as "Kick-off: 18:30", not prose.
+const detail = (p: string) => lang === "zh" && p.length < 60 && !/[。！？」…）]$/.test(p);
+const firstP = blocks.findIndex((b) => b.type === "p");
+---
+{blocks.map((b, k) =>
+  b.type === "p" ? <p class:list={{ first: lead && k === firstP, detail: detail(b.text!) }} set:html={rich(b.text!)} /> :
+  b.type === "h" ? (b.level === 2 ? <h2 set:html={rich(b.text!)} /> : <h3 set:html={rich(b.text!)} />) :
+  b.type === "list" ? (b.ordered ? <ol>{b.items!.map((i) => <li set:html={rich(i)} />)}</ol> : <ul>{b.items!.map((i) => <li set:html={rich(i)} />)}</ul>) :
+  b.type === "table" ? <div class="table"><table>{b.head && <thead><tr>{b.head.map((c) => <th set:html={rich(c)} />)}</tr></thead>}<tbody>{b.rows!.map((r) => <tr>{r.map((c) => <td set:html={rich(c)} />)}</tr>)}</tbody></table></div> :
+  b.type === "image" ? <figure><img src={asset(b.image!.src)} width={b.image!.width} height={b.image!.height} alt={b.image!.alt?.[lang] ?? ""} loading="lazy" /></figure> :
+  b.type === "file" ? <p><a class="file" href={asset(b.file!.src)}>{b.file!.name}</a></p> :
+  b.type === "video" ? <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${b.youtube}`} title="YouTube" loading="lazy" allowfullscreen></iframe></div> :
+  b.type === "quote" ? <blockquote><p set:html={rich(b.text!)} />{b.by && <cite>{b.by}</cite>}</blockquote> : null
+)}
+<style>
+  p + p, * + :is(p, ul, ol, figure, .table, .video, blockquote) { margin-top: 1.15em; } :is(h2, h3) { margin-top: 1.6em; margin-bottom: .5em; font-stretch: 100%; } h2 { font-size: 1.375rem; } h3 { font-size: 1.1875rem; }
+  .first { font-size: 1.3125rem; font-weight: 600; line-height: 1.6; } .detail { font-weight: 650; margin-top: .35em; } p:not(.detail) + .detail { margin-top: 1.4em; }
+  ul, ol { padding-left: 1.4em; } ul { list-style: disc; } ol { list-style: decimal; } li + li { margin-top: .4em; }
+  a { color: var(--blue); font-weight: 650; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+  figure img { width: 100%; height: auto; border-radius: var(--radius); background: var(--navy); }
+  .table { overflow-x: auto; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line); } table { border-collapse: collapse; min-width: 100%; font-size: 1rem; } :is(td, th) { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; } tr:last-child td { border-bottom: 0; } tbody tr:first-child td { font-weight: 700; background: #eef4fb; }
+  .video { aspect-ratio: 16 / 9; } .video iframe { width: 100%; height: 100%; border: 0; border-radius: var(--radius); }
+  blockquote { border-left: 4px solid var(--sky); padding-left: 18px; } cite { display: block; margin-top: 6px; color: var(--muted); font-style: normal; }
+</style>

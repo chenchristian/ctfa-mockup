@@ -20,6 +20,15 @@ export const noticeTypeNames: { id: string; name: Text }[] = [
   { id: "jobs", name: { en: "Jobs and selection", zh: "徵才與遴選" } },
   { id: "discipline", name: { en: "Disciplinary decisions", zh: "紀律處分" } },
   { id: "general", name: { en: "General", zh: "一般公告" } },
+  { id: "squad", name: { en: "National team squads and camps", zh: "國家隊名單與集訓" } },
+  { id: "course", name: { en: "Courses", zh: "講習公告" } },
+  { id: "draw", name: { en: "Draws", zh: "抽籤" } },
+  { id: "entries", name: { en: "Entries", zh: "報名" } },
+  { id: "change", name: { en: "Changes", zh: "異動" } },
+  { id: "rules", name: { en: "Competition rules", zh: "競賽規程" } },
+  { id: "links", name: { en: "Streams and links", zh: "直播與連結" } },
+  { id: "finance", name: { en: "Finance", zh: "財務" } },
+  { id: "safeguarding", name: { en: "Safeguarding", zh: "安全保障" } },
 ];
 export const docTypeNames: { id: string; name: Text }[] = [
   { id: "finance", name: { en: "Finance", zh: "財務" } },

@@ -29,7 +29,7 @@ const days = (d: (typeof cup.divisions)[number]) => [...new Set(d.matches.map((m
   <section class="how"><div class="wrap"><h2>{zh ? "比賽怎麼進行" : "How it works"}</h2><ol>{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol><a class="btn rules" href={documents.find((d) => d.id === "8489")!.source}>{zh ? "查看競賽規程" : "Competition rules (Chinese)"}</a></div></section>
   <section class="section"><div class="wrap two">
     <div><h2>{zh ? "場地" : "Venues"}</h2><ul class="ven">{cup.venues.map((v) => <li><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${v.name.zh} ${v.address}`)}`}><b>{v.name[lang]}</b><span lang="zh-Hant-TW">{v.address}</span><em>{zh ? "開啟地圖" : "Open map"}</em></a></li>)}</ul></div>
-    <div><h2>{zh ? "最新公告" : "Updates"}</h2><ul class="ups">{cup.updates.map((u, i) => <li hidden={i > 5}><a href={u.source}><time datetime={u.date}>{date(lang, u.date)}</time><b>{u.title[lang]}</b></a></li>)}</ul><button class="btn blue all">{zh ? "顯示全部公告" : "Show all updates"}</button></div>
+    <div><h2>{zh ? "最新公告" : "Updates"}</h2><ul class="ups">{cup.updates.map((u, i) => <li hidden={i > 5}><a href={u.page ? link(lang, `news/${u.id}`) : u.source}><time datetime={u.date}>{date(lang, u.date)}</time><b>{u.title[lang]}</b></a></li>)}</ul><button class="btn blue all">{zh ? "顯示全部公告" : "Show all updates"}</button></div>
   </div></section>
 </Page>
 <script>

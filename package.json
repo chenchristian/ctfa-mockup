@@ -6,7 +6,9 @@
     "check:content": "node scripts/check-content.ts",
     "dev": "astro dev --port 4321",
     "build": "astro check && astro build",
-    "preview": "astro preview --port 4321"
+    "preview": "astro preview --port 4321",
+    "media": "node scripts/media.mjs",
+    "import:posts": "python3 scripts/import-posts.py"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

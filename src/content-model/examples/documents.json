@@ -8,7 +8,17 @@
     },
     "date": "2026-10-15",
     "year": 2026,
-    "files": [],
+    "files": [
+      {
+        "src": "media/files/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf",
+        "name": "第13屆第13次競賽籌備委員會會議紀錄.pdf",
+        "kind": "pdf",
+        "bytes": 83474,
+        "lang": "zh",
+        "legacy_url": "https://www.ctfa.com.tw/attachments/article/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf",
+        "source": "files/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf"
+      }
+    ],
     "current": true,
     "tags": {
       "teams": [],
@@ -19,7 +29,9 @@
     "translation": "machine",
     "origin": "real",
     "legacy": {
-      "url": "https://www.ctfa.com.tw/tournament/rules-html/8512-0002.html"
+      "url": "https://www.ctfa.com.tw/tournament/rules-html/8512-0002.html",
+      "id": 8512,
+      "section": "各級賽事規則"
     }
   }
 ]

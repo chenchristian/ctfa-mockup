@@ -33,13 +33,15 @@ export const origin = z.enum(["real", "sample"]);
 export const legacy = z.object({ id: z.union([z.string(), z.number()]).optional(), url: url.optional(), section: z.string().optional(), sources: z.array(url).optional() });
 
 /** `alt` can be left out when the image sits next to a title that says the same thing. */
-export const image = z.object({ src: z.string(), alt: text.optional(), width: z.number().int().optional(), height: z.number().int().optional(), credit: z.string().optional(), held: z.boolean().optional() });
-export const file = z.object({ src: z.string(), name: z.string(), kind: z.enum(["pdf", "doc", "xls", "ppt", "image", "zip", "other"]), bytes: z.number().int().optional(), lang: z.enum(["zh", "en", "both"]).default("zh"), legacy_url: url.optional() });
+/** `source`: where the original sits in the private copy of the old site (scraped-data/), used to make the web version and, later, to load it into the CMS. */
+export const image = z.object({ src: z.string(), alt: text.optional(), width: z.number().int().optional(), height: z.number().int().optional(), credit: z.string().optional(), held: z.boolean().optional(), source: z.string().optional() });
+export const file = z.object({ src: z.string(), name: z.string(), kind: z.enum(["pdf", "doc", "xls", "ppt", "image", "zip", "other"]), bytes: z.number().int().optional(), lang: z.enum(["zh", "en", "both"]).default("zh"), legacy_url: url.optional(), source: z.string().optional() });
 export const link = z.object({ label: text, url });
 
 /**
  * Rich text as a list of blocks. Converts one-to-one into the CMS's editor format later.
  * Each language has its own list, because Chinese and English paragraphs don't always line up.
+ * Text may hold links written as [label](https://…).
  */
 export const block = z.discriminatedUnion("type", [
   z.object({ type: z.literal("p"), text: z.string() }),
@@ -126,6 +128,12 @@ export const post = z.object({
   attachments: z.array(file).default([]),
   tags,
   match: z.string().optional(), // the match a report is about
+  /**
+   * Shown as a title only, with no text or files, because it names people the concept site must not:
+   * individual disciplinary cases, players under 18, or lists of people (course results, award winners).
+   * Kept so the migration is complete; CTFA decides how these appear on the real site.
+   */
+  withheld: z.enum(["discipline", "youth-names", "names"]).optional(),
   featured: z.boolean().default(false),
   translation,
   origin,

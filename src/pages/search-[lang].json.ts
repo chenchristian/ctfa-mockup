@@ -17,7 +17,7 @@ export const GET: APIRoute = ({ params }) => {
   courses.forEach((c) => add("course", { en: `${c.role === "referee" ? "Referee" : "Coach"}, ${c.level.en}`, zh: `${c.level.zh}${c.role === "referee" ? "裁判" : "教練"}講習` }, c.city[l] ?? "", href(l, "learn"), `${c.city.en} ${c.city.zh}`));
   cpd.forEach((c) => add("course", c.title, c.city[l], href(l, "learn/?kind=cpd"), `${c.city.en} ${c.city.zh}`));
   documents.forEach((d) => add("doc", d.title, d.date ? date(l, d.date) : "", d.source));
-  notices.forEach((n) => add("notice", n.title, date(l, n.date), n.source ?? href(l, "news/?view=notices&type=discipline")));
+  notices.forEach((n) => add("notice", n.title, date(l, n.date), n.page ? href(l, `news/${n.id}`) : href(l, `news/?view=notices&type=${n.type}`)));
   committees.forEach((c) => add("local", c.name, c.city[l], href(l, `play/?county=${c.id}#finder`), `${c.city.en} ${c.city.zh}`));
   if (zh) out.forEach((r) => { r[1] = space(r[1]); r[2] = space(r[2]); });
   return new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json; charset=utf-8" } });

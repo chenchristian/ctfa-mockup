@@ -63,13 +63,21 @@ export type Score = [number, number] | null;
 export interface Club { id: string; competition: string; name: Text; short: Text; city: Text; crest: string | null; code: string }
 export interface Match { id: number; competition: string; kickoff: string; home: string; away: string; score: Score; state: string; venue: string | null; video: string | null }
 export interface Standing { competition: string; position: number; club: string; played: number; won: number; drawn: number; lost: number; gf: number; ga: number; gd: number; points: number }
-export interface News { id: number; date: string; category: string; title: Text; body: { en: string[]; zh: string[] }; source: string; image: string | null; width?: number; height?: number }
+export type Block = Of<typeof M.block>;
+export interface Attachment { src: string; name: string; kind: string; bytes?: number }
+/** A news story or a notice, as its page shows it. */
+export interface News {
+  id: number; kind: "news" | "notice"; date: string; category: string; type?: string; title: Text; body: { en: string[]; zh: string[] };
+  blocks: { zh: Block[]; en: Block[] | null }; attachments: Attachment[]; source: string; image: string | null; width?: number; height?: number;
+  /** false until the English is written; the English page then shows the Chinese. */
+  translated: boolean;
+}
 export interface Player { number: number | null; position: string | null; position_name: { en: string | null; zh: string | null }; name: Text; club: string | null; zh_confirmed: boolean }
 export interface Team { id: string; name: Text; coach: string; squad_note: Text; squad: Player[] }
 export interface NationalMatch { id: string; team: string; kickoff: string; competition: Text; opponent: { name: Text; flag?: string }; side: string; watch: { name: string; url: string }[]; score: Score; state: string; city: Text; note: string | null }
 export interface Course { id: number; role: string; level: Text; city: { en: string | null; zh: string | null }; start: string | null; end: string | null; cancelled: boolean; source: string; seats?: number; deadline?: string; fee?: number; venue?: Text; who?: Text }
-export interface Notice { id: number; type: string; title: Text; date: string; source: string | null }
-export interface OtherTeam { id: string; group: string; name: Text; coach: Text | null; updates: { date: string; title: Text; source: string }[]; results: { month: string; competition: Text; opponent: Text; score: [number, number] }[] }
+export interface Notice { id: number; type: string; title: Text; date: string; source: string | null; /** Has its own page on this site (false when withheld). */ page: boolean }
+export interface OtherTeam { id: string; group: string; name: Text; coach: Text | null; updates: { id: number; page: boolean; date: string; title: Text; source: string }[]; results: { month: string; competition: Text; opponent: Text; score: [number, number] }[] }
 /** Continuing education: short sessions that count toward keeping a license. */
 export interface Cpd extends Omit<Course, "level" | "city"> { title: Text; city: Text; hours?: number }
 export interface CupMatch { no: number; date: string; time: string; pitch: string; stage: string; group: string | null; home: Text; away: Text }
@@ -96,7 +104,8 @@ export const heroSlides = C.hero.filter((h) => h.active).sort((a, b) => a.order 
 const leagueSeasons = C.seasons.filter((s) => s.current && s.competition in leagueKey);
 const leagueOf = (clubId: string) => leagueKey[leagueSeasons.find((s) => s.teams.includes(clubId))!.competition];
 export const clubs: Club[] = C.clubs.map((c) => ({ id: c.id, competition: leagueOf(c.id), name: c.name as Text, short: c.short as Text, city: c.city as Text, crest: c.crest?.src ?? null, code: c.code }));
-export const competitions = C.competitions.filter((c) => c.kind === "league").map((c) => ({ id: leagueKey[c.id], name: c.name as Text, season: leagueSeasons.find((s) => s.competition === c.id)!.name.zh }));
+// Leagues with a current season in the data. Second Division, Futsal and Youth League join once CTFA sends their fixtures.
+export const competitions = C.competitions.filter((c) => c.kind === "league" && c.id in leagueKey).map((c) => ({ id: leagueKey[c.id], name: c.name as Text, season: leagueSeasons.find((s) => s.competition === c.id)!.name.zh }));
 export const matches: Match[] = C.matches
   .filter((m) => m.competition in leagueKey && m.origin === "real")
   .map((m) => ({ id: Number(m.id), competition: leagueKey[m.competition], kickoff: m.kickoff, home: (m.home as { id: string }).id, away: (m.away as { id: string }).id, score: m.score, state: m.state, venue: m.venue ?? null, video: m.video ?? null }));
@@ -144,16 +153,21 @@ export const venue = (id: string | null) => (id ? (C.venues.find((v) => v.id ===
 
 // ---------- News and notices ----------
 
-const texts = (blocks: { type: string; text?: string }[] | null) => (blocks ?? []).map((b) => b.text ?? "");
-const untagged = (p: (typeof C.posts)[number]) => p.tags.teams.length === 0 && p.tags.competitions.length === 0;
-export const news: News[] = C.posts.filter((p) => p.kind === "news").map((p) => ({
-  id: p.id, date: p.date, category: p.category!, title: p.title as Text, body: { zh: texts(p.body.zh), en: texts(p.body.en) }, source: p.legacy?.url ?? "",
+const texts = (blocks: Block[] | null) => (blocks ?? []).flatMap((b) => (b.type === "p" ? [b.text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")] : []));
+/** English falls back to Chinese until it's translated. */
+const both = (t: { zh: string; en: string | null }): Text => ({ zh: t.zh, en: t.en ?? t.zh });
+const view = (p: (typeof C.posts)[number]): News => ({
+  id: p.id, kind: p.kind, date: p.date, category: p.category ?? "", type: p.notice_type, title: both(p.title), translated: p.title.en !== null,
+  body: { zh: texts(p.body.zh), en: p.body.en ? texts(p.body.en) : texts(p.body.zh) }, blocks: { zh: p.body.zh, en: p.body.en },
+  attachments: p.attachments.map((f) => ({ src: f.src, name: f.name, kind: f.kind, ...(f.bytes ? { bytes: f.bytes } : {}) })), source: p.legacy?.url ?? "",
   // A held photo (rights not yet cleared) is never shown.
   image: p.image && !p.image.held ? p.image.src : null, ...(p.image?.width && !p.image.held ? { width: p.image.width, height: p.image.height } : {}),
-}));
-// Until every old post is copied over, the notices list shows the notices picked for the demo; team and cup posts show on their own pages.
-export const notices: Notice[] = C.posts.filter((p) => p.kind === "notice" && untagged(p)).map((p) => ({ id: p.id, type: p.notice_type!, title: p.title as Text, date: p.date, source: p.legacy?.url ?? null }));
-export const noticeTypes = noticeTypeNames;
+});
+export const news: News[] = C.posts.filter((p) => p.kind === "news" && !p.withheld).map(view);
+/** Every post with a page of its own: stories and notices. Withheld posts (they name people) have none. */
+export const postPages: News[] = C.posts.filter((p) => !p.withheld).map(view);
+export const notices: Notice[] = C.posts.filter((p) => p.kind === "notice").map((p) => ({ id: p.id, type: p.notice_type!, title: both(p.title), date: p.date, source: p.legacy?.url ?? null, page: !p.withheld }));
+export const noticeTypes = noticeTypeNames.filter((t) => notices.some((n) => n.type === t.id));
 /** Which match a story is about. */
 export const reportOf: Record<number, string> = Object.fromEntries(C.posts.filter((p) => p.match).map((p) => [p.id, p.match!]));
 export const categories = categoryNames.filter((c) => news.some((n) => n.category === c.id));
@@ -181,7 +195,7 @@ export const nationalMatches: NationalMatch[] = C.matches.filter((m) => m.date_p
 });
 export const otherTeams: OtherTeam[] = C.nationalTeams.filter((t) => t.group !== "senior").sort((a, b) => a.order - b.order).map((t) => ({
   id: t.id, group: t.group === "futsal" ? "futsal" : `${t.gender}-youth`, name: t.name as Text, coach: t.coach ? (person(t.coach).name as Text) : null,
-  updates: postsFor("teams", t.id).map((p) => ({ date: p.date, title: p.title as Text, source: p.legacy?.url ?? "" })),
+  updates: postsFor("teams", t.id).map((p) => ({ id: p.id, page: !p.withheld, date: p.date, title: both(p.title), source: p.legacy?.url ?? "" })),
   results: C.matches.filter((m) => m.date_precision === "month" && nationalSide(m)?.id === t.id).map((m) => ({ month: m.kickoff.slice(0, 7), competition: compName(m.competition), opponent: sideTeam(m.away)!.name as Text, score: m.score! })),
 }));
 
@@ -218,7 +232,7 @@ export const tournament = {
     matches: C.matches.filter((m) => m.season === cupSeason.id && m.division === d.id).map((m) => ({ no: m.number!, date: m.kickoff.slice(0, 10), time: m.kickoff.slice(11, 16), pitch: m.pitch!, stage: m.stage!, group: m.group ?? null, home: sideName(m.home), away: sideName(m.away) })),
   })),
   venues: cupSeason.venues.map((v) => { const x = find(C.venues, v, "venue"); return { name: x.name as Text, address: x.address?.zh ?? "" }; }),
-  updates: postsFor("competitions", CUP).map((p) => ({ id: p.id, type: p.notice_type!, title: p.title as Text, date: p.date, source: p.legacy?.url ?? "" })),
+  updates: postsFor("competitions", CUP).map((p) => ({ id: p.id, page: !p.withheld, type: p.notice_type!, title: both(p.title), date: p.date, source: p.legacy?.url ?? "" })),
   days: cupSeason.days,
 };
 export const cups = C.competitions.filter((c) => c.kind === "cup").map((c) => ({ name: c.name as Text, age: c.age!, source: c.legacy?.url ?? "" }));
@@ -229,7 +243,9 @@ export const safety = C.documents.filter((d) => d.type.startsWith("safety-")).ma
 const leaderList = C.people.filter((p) => p.roles.some((r) => r.role === "leader"));
 export const leaders = [...new Set(leaderList.map((p) => p.roles[0].title!.zh))].map((zh) => ({ role: leaderList.find((p) => p.roles[0].title!.zh === zh)!.roles[0].title as Text, names: leaderList.filter((p) => p.roles[0].title!.zh === zh).map((p) => p.name.zh) }));
 export const committees = C.committees.filter((c) => c.kind === "local").map((c) => ({ id: c.id, city: c.city as Text, name: c.name as Text }));
-export const documents: Doc[] = C.documents.filter((d) => !d.type.startsWith("safety-")).map((d) => ({ id: d.id, type: d.type, title: d.title as Text, date: d.date, source: d.legacy?.url ?? "" }));
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+/** Documents open their file on this site once it's copied, and the old site's page until then. */
+export const documents: Doc[] = C.documents.filter((d) => !d.type.startsWith("safety-")).map((d) => ({ id: d.id, type: d.type, title: both(d.title), date: d.date, source: d.files[0] ? `${base}/${d.files[0].src}` : (d.legacy?.url ?? "") }));
 export const docTypes = docTypeNames;
 
 // ---------- Dates, money ----------

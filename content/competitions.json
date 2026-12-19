@@ -244,5 +244,62 @@
    "zh": "亞足聯五人制亞洲盃資格賽"
   },
   "origin": "real"
+ },
+ {
+  "id": "second-division",
+  "kind": "league",
+  "organiser": "ctfa",
+  "gender": "men",
+  "format": "11",
+  "name": {
+   "zh": "台灣乙級足球聯賽",
+   "en": "Taiwan Second Division Football League"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/taiwan-football-league-2nd-division/tfl2nd-fixture.html"
+  }
+ },
+ {
+  "id": "futsal-league",
+  "kind": "league",
+  "organiser": "ctfa",
+  "gender": "men",
+  "format": "futsal",
+  "name": {
+   "zh": "台灣五人制足球聯賽",
+   "en": "Taiwan Futsal League"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/tfl/tfl-fixture.html"
+  }
+ },
+ {
+  "id": "youth-league",
+  "kind": "league",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "format": "11",
+  "name": {
+   "zh": "臺灣青年足球聯賽",
+   "en": "Taiwan Youth Football League"
+  },
+  "origin": "real",
+  "legacy": {
+   "url": "https://www.ctfa.com.tw/taiwan-youth-football-league/tyfl-news.html"
+  }
+ },
+ {
+  "id": "presidents-cup",
+  "kind": "cup",
+  "organiser": "ctfa",
+  "gender": "mixed",
+  "format": "11",
+  "name": {
+   "zh": "全國總統盃足球錦標賽",
+   "en": "President's Cup"
+  },
+  "origin": "real"
  }
 ]

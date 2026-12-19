@@ -37,6 +37,8 @@ Every kind of content on the site and what it holds. 19 December 2026.
 | **documents** | Official files: statutes, regulations, competition rules, Laws of the Game, FIFA and AFC rules, finance reports, minutes, forms, manuals, calendars, policies. Type, year, files, whether it's the current version | `documents.json`, `document-types.json` |
 | **pages** | Pages staff edit as a whole: profile, safety, anti-doping, medical, certificates. Body, contacts, last updated, who reviewed it | Text written into the page files today |
 
+**Withheld** posts show their title only, with no text, photos or files: individual disciplinary cases, notices listing people by name (course admissions, results), and anything about players under 18. Posts about youth teams, youth and school cups, and grassroots events show no photos. Posts about the former president, or naming a young player or a disciplinary case in the title, are left out altogether (list in `scraped-data/posts-left-out.txt`).
+
 **Tags** are how one post shows up in the right places. A post tagged `teams: ["women"]` appears on the women's team page. A post tagged `competitions: ["premier-league"]` appears on the league page. Staff write a post once.
 
 **Body** is a list of blocks: paragraph, heading, list, table, image, file, YouTube video, quote. Each language has its own list. The CMS's text editor saves the same blocks.

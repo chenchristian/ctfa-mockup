@@ -8,7 +8,17 @@
   },
   "date": "2026-10-15",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf",
+    "name": "第13屆第13次競賽籌備委員會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 83474,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf",
+    "source": "files/8512/第13屆第13次競賽籌備委員會會議紀錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -19,7 +29,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8512-0002.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8512-0002.html",
+   "id": 8512,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -31,7 +43,17 @@
   },
   "date": "2026-10-15",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8511/第13屆第12次競賽籌備委員會會議記錄.pdf",
+    "name": "第13屆第12次競賽籌備委員會會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 77612,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8511/第13屆第12次競賽籌備委員會會議記錄.pdf",
+    "source": "files/8511/第13屆第12次競賽籌備委員會會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -42,7 +64,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8511-0001.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8511-0001.html",
+   "id": 8511,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -54,7 +78,17 @@
   },
   "date": "2026-10-15",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8510/第13屆第11次競賽籌備委員會會議記錄.pdf",
+    "name": "第13屆第11次競賽籌備委員會會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 109942,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8510/第13屆第11次競賽籌備委員會會議記錄.pdf",
+    "source": "files/8510/第13屆第11次競賽籌備委員會會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -65,7 +99,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8510-0000.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8510-0000.html",
+   "id": 8510,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -100,7 +136,17 @@
   },
   "date": "2026-09-22",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8486/第60次選訓會議會議記錄.pdf",
+    "name": "第60次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 316130,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8486/第60次選訓會議會議記錄.pdf",
+    "source": "files/8486/第60次選訓會議會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -111,7 +157,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8486-13-60.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8486-13-60.html",
+   "id": 8486,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -123,7 +171,26 @@
   },
   "date": "2026-09-14",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8469/114及113年度會計師查核報告.pdf",
+    "name": "114及113年度會計師查核報告",
+    "kind": "pdf",
+    "bytes": 3753014,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8469/114及113年度會計師查核報告.pdf",
+    "source": "files/8469/114及113年度會計師查核報告.pdf"
+   },
+   {
+    "src": "media/files/8469/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf",
+    "name": "114年決算表、資產負債表、補助、捐贈收入、財產目錄",
+    "kind": "pdf",
+    "bytes": 3996719,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8469/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf",
+    "source": "files/8469/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -134,7 +201,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8469-11509140601.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8469-11509140601.html",
+   "id": 8469,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -146,7 +215,17 @@
   },
   "date": "2026-09-14",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8468/第13屆第6次會員大會會議紀錄1.pdf",
+    "name": "第13屆第6次會員大會會議紀錄",
+    "kind": "pdf",
+    "bytes": 192918,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8468/第13屆第6次會員大會會議紀錄1.pdf",
+    "source": "files/8468/第13屆第6次會員大會會議紀錄1.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -157,7 +236,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8468-115091406.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8468-115091406.html",
+   "id": 8468,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -169,7 +250,26 @@
   },
   "date": "2026-09-10",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8464/第58次選訓會議紀錄.pdf",
+    "name": "第58次選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 373108,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8464/第58次選訓會議紀錄.pdf",
+    "source": "files/8464/第58次選訓會議紀錄.pdf"
+   },
+   {
+    "src": "media/files/8464/第59次選訓會議記錄.pdf",
+    "name": "第59次選訓會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 296035,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8464/第59次選訓會議記錄.pdf",
+    "source": "files/8464/第59次選訓會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -180,7 +280,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8464-13-58-59.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8464-13-58-59.html",
+   "id": 8464,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -192,7 +294,35 @@
   },
   "date": "2026-09-03",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8443/第54次選訓會議會議記錄0728.pdf",
+    "name": "第54次選訓會議會議記錄0728.pdf",
+    "kind": "pdf",
+    "bytes": 225464,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8443/第54次選訓會議會議記錄0728.pdf",
+    "source": "files/8443/第54次選訓會議會議記錄0728.pdf"
+   },
+   {
+    "src": "media/files/8443/第56次選訓會議會議記錄.pdf",
+    "name": "第56次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 294110,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8443/第56次選訓會議會議記錄.pdf",
+    "source": "files/8443/第56次選訓會議會議記錄.pdf"
+   },
+   {
+    "src": "media/files/8443/第57次選訓會議會議記錄.pdf",
+    "name": "第57次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 211860,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8443/第57次選訓會議會議記錄.pdf",
+    "source": "files/8443/第57次選訓會議會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -203,7 +333,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8443-13-54-56-57.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8443-13-54-56-57.html",
+   "id": 8443,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -215,7 +347,35 @@
   },
   "date": "2026-08-18",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8417/第52次選訓會議會議記錄0630.pdf",
+    "name": "第52次選訓會議會議記錄0630.pdf",
+    "kind": "pdf",
+    "bytes": 210814,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8417/第52次選訓會議會議記錄0630.pdf",
+    "source": "files/8417/第52次選訓會議會議記錄0630.pdf"
+   },
+   {
+    "src": "media/files/8417/第53次選訓會議會議記錄.pdf",
+    "name": "第53次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 593253,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8417/第53次選訓會議會議記錄.pdf",
+    "source": "files/8417/第53次選訓會議會議記錄.pdf"
+   },
+   {
+    "src": "media/files/8417/第55次選訓會議紀錄0810.pdf",
+    "name": "第55次選訓會議紀錄0810.pdf",
+    "kind": "pdf",
+    "bytes": 395358,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8417/第55次選訓會議紀錄0810.pdf",
+    "source": "files/8417/第55次選訓會議紀錄0810.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -226,7 +386,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8417-13-52-53-55.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8417-13-52-53-55.html",
+   "id": 8417,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -238,7 +400,26 @@
   },
   "date": "2026-08-12",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8410/115年中華民國足球協會辦理教練培訓資格檢定及實施計畫修正後.pdf",
+    "name": "115年中華民國足球協會辦理教練培訓資格檢定及實施計畫修正後.pdf",
+    "kind": "pdf",
+    "bytes": 767043,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8410/115年中華民國足球協會辦理教練培訓資格檢定及實施計畫修正後.pdf",
+    "source": "files/8410/115年中華民國足球協會辦理教練培訓資格檢定及實施計畫修正後.pdf"
+   },
+   {
+    "src": "media/files/8410/115年度辦理教練資格檢定及管理實施計畫.pdf",
+    "name": "115年度辦理教練資格檢定及管理實施計畫.pdf",
+    "kind": "pdf",
+    "bytes": 649036,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8410/115年度辦理教練資格檢定及管理實施計畫.pdf",
+    "source": "files/8410/115年度辦理教練資格檢定及管理實施計畫.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -249,7 +430,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/coach/download-files/8410-20260812-1545.html"
+   "url": "https://www.ctfa.com.tw/coach/download-files/8410-20260812-1545.html",
+   "id": 8410,
+   "section": "相關檔案文件下載"
   }
  },
  {
@@ -261,7 +444,35 @@
   },
   "date": "2026-07-31",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8390/114年及113年度財務報表暨會計師查核報告書(會計師簽證).pdf",
+    "name": "114年及113年度財務報表暨會計師查核報告書(會計師簽證)",
+    "kind": "pdf",
+    "bytes": 6524333,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8390/114年及113年度財務報表暨會計師查核報告書(會計師簽證).pdf",
+    "source": "files/8390/114年及113年度財務報表暨會計師查核報告書(會計師簽證).pdf"
+   },
+   {
+    "src": "media/files/8390/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf",
+    "name": "114年決算表、資產負債表、補助、捐贈收入、財產目錄",
+    "kind": "pdf",
+    "bytes": 3242625,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8390/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf",
+    "source": "files/8390/114年決算表、資產負債表、補助、捐贈收入、財產目錄.pdf"
+   },
+   {
+    "src": "media/files/8390/第13屆第24次理事會實體暨線上會議會議記錄.pdf",
+    "name": "第13屆第24次理事會實體暨線上會議會議記錄",
+    "kind": "pdf",
+    "bytes": 181341,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8390/第13屆第24次理事會實體暨線上會議會議記錄.pdf",
+    "source": "files/8390/第13屆第24次理事會實體暨線上會議會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -272,7 +483,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8390-1150731-02.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8390-1150731-02.html",
+   "id": 8390,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -284,7 +497,17 @@
   },
   "date": "2026-07-31",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8389/Changes to the Laws of the Game 2026_27 CH.pdf",
+    "name": "Changes to the Laws of the Game 2026_27 CH",
+    "kind": "pdf",
+    "bytes": 975465,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8389/Changes%20to%20the%20Laws%20of%20the%20Game%202026_27%20CH.pdf",
+    "source": "files/8389/Changes to the Laws of the Game 2026_27 CH.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -295,7 +518,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/lotg/8389-20260731-01.html"
+   "url": "https://www.ctfa.com.tw/download/lotg/8389-20260731-01.html",
+   "id": 8389,
+   "section": "相關檔案下載"
   }
  },
  {
@@ -307,7 +532,17 @@
   },
   "date": "2026-07-17",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8364/第13屆第10次競賽籌備委員會會議記錄.pdf",
+    "name": "第13屆第10次競賽籌備委員會會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 102676,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8364/第13屆第10次競賽籌備委員會會議記錄.pdf",
+    "source": "files/8364/第13屆第10次競賽籌備委員會會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -318,7 +553,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8364-20260717.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8364-20260717.html",
+   "id": 8364,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -330,7 +567,35 @@
   },
   "date": "2026-07-07",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8343/會議記錄(第50次選訓會議)0617-1.pdf",
+    "name": "會議記錄(第50次選訓會議)0617-1.pdf",
+    "kind": "pdf",
+    "bytes": 353537,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8343/會議記錄(第50次選訓會議)0617-1.pdf",
+    "source": "files/8343/會議記錄(第50次選訓會議)0617-1.pdf"
+   },
+   {
+    "src": "media/files/8343/第49次選訓會議會議記錄.pdf",
+    "name": "第49次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 701018,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8343/第49次選訓會議會議記錄.pdf",
+    "source": "files/8343/第49次選訓會議會議記錄.pdf"
+   },
+   {
+    "src": "media/files/8343/第51次選訓會議會議記錄-1.pdf",
+    "name": "第51次選訓會議會議記錄-1.pdf",
+    "kind": "pdf",
+    "bytes": 233227,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8343/第51次選訓會議會議記錄-1.pdf",
+    "source": "files/8343/第51次選訓會議會議記錄-1.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -341,7 +606,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8343-13-49-50-51.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8343-13-49-50-51.html",
+   "id": 8343,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -353,7 +620,17 @@
   },
   "date": "2026-05-13",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8283/第13屆第23次線上臨時理事會會議記錄.pdf",
+    "name": "第13屆第23次線上臨時理事會會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 116696,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8283/第13屆第23次線上臨時理事會會議記錄.pdf",
+    "source": "files/8283/第13屆第23次線上臨時理事會會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -364,7 +641,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8283-115023.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8283-115023.html",
+   "id": 8283,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -376,7 +655,26 @@
   },
   "date": "2026-05-05",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8256/國女足事件調查報告 - 公開版本.pdf",
+    "name": "國女足事件調查報告 - 公開版本.pdf",
+    "kind": "pdf",
+    "bytes": 172722,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8256/國女足事件調查報告%20-%20公開版本.pdf",
+    "source": "files/8256/國女足事件調查報告 - 公開版本.pdf"
+   },
+   {
+    "src": "media/files/8256/第47次選訓會議會議記錄.pdf",
+    "name": "第47次選訓會議會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 143243,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8256/第47次選訓會議會議記錄.pdf",
+    "source": "files/8256/第47次選訓會議會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -387,7 +685,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8256-13-47.html"
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8256-13-47.html",
+   "id": 8256,
+   "section": "財務報告/會議記錄"
   }
  },
  {
@@ -399,7 +699,17 @@
   },
   "date": "2026-05-05",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8254/第13屆第9次競賽籌備委員會會議記錄.pdf",
+    "name": "第13屆第9次競賽籌備委員會會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 93629,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8254/第13屆第9次競賽籌備委員會會議記錄.pdf",
+    "source": "files/8254/第13屆第9次競賽籌備委員會會議記錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -410,7 +720,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8254-20260505.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8254-20260505.html",
+   "id": 8254,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -422,7 +734,17 @@
   },
   "date": "2026-04-24",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8233/中華民國足球協會115年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "name": "中華民國足球協會115年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "kind": "pdf",
+    "bytes": 286986,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8233/中華民國足球協會115年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "source": "files/8233/中華民國足球協會115年度辦理裁判資格檢定及管理實施計畫-備查版.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -433,7 +755,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/lotg/8233-202604241445.html"
+   "url": "https://www.ctfa.com.tw/download/lotg/8233-202604241445.html",
+   "id": 8233,
+   "section": "相關檔案下載"
   }
  },
  {
@@ -445,7 +769,17 @@
   },
   "date": "2026-04-14",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8213/2025-26 中文版五人制足球規則.pdf",
+    "name": "2025-26 中文版五人制足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 4909089,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8213/2025-26%20中文版五人制足球規則.pdf",
+    "source": "files/8213/2025-26 中文版五人制足球規則.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -456,7 +790,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/lotg/8213-20260414.html"
+   "url": "https://www.ctfa.com.tw/download/lotg/8213-20260414.html",
+   "id": 8213,
+   "section": "相關檔案下載"
   }
  },
  {
@@ -468,7 +804,17 @@
   },
   "date": "2026-02-13",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8142/2026-27CTFA競賽組年度行事曆草案(更新木蘭+青年聯賽0701).pdf",
+    "name": "2026-27CTFA競賽組年度行事曆草案(更新木蘭+青年聯賽0701).pdf",
+    "kind": "pdf",
+    "bytes": 212668,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8142/2026-27CTFA競賽組年度行事曆草案(更新木蘭+青年聯賽0701).pdf",
+    "source": "files/8142/2026-27CTFA競賽組年度行事曆草案(更新木蘭+青年聯賽0701).pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -479,7 +825,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/20210122-1140/8142-2026-27ctfa.html"
+   "url": "https://www.ctfa.com.tw/20210122-1140/8142-2026-27ctfa.html",
+   "id": 8142,
+   "section": "足協行事曆"
   }
  },
  {
@@ -491,7 +839,17 @@
   },
   "date": "2026-01-29",
   "year": 2026,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8134/第13屆第8次競賽籌備委員會會議紀錄.pdf",
+    "name": "第13屆第8次競賽籌備委員會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 74039,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8134/第13屆第8次競賽籌備委員會會議紀錄.pdf",
+    "source": "files/8134/第13屆第8次競賽籌備委員會會議紀錄.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -502,7 +860,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/tournament/rules-html/8134-20260129.html"
+   "url": "https://www.ctfa.com.tw/tournament/rules-html/8134-20260129.html",
+   "id": 8134,
+   "section": "各級賽事規則"
   }
  },
  {
@@ -514,7 +874,17 @@
   },
   "date": "2025-12-16",
   "year": 2025,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/8109/2025-26中文版足球規則.pdf",
+    "name": "2025-26中文版足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 5448248,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8109/2025-26中文版足球規則.pdf",
+    "source": "files/8109/2025-26中文版足球規則.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -525,7 +895,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/lotg/8109-202512161655.html"
+   "url": "https://www.ctfa.com.tw/download/lotg/8109-202512161655.html",
+   "id": 8109,
+   "section": "相關檔案下載"
   }
  },
  {
@@ -537,7 +909,26 @@
   },
   "date": "2025-06-10",
   "year": 2025,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/7717/Circular-31_EN.pdf",
+    "name": "Circular-31_EN.pdf",
+    "kind": "pdf",
+    "bytes": 276142,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7717/Circular-31_EN.pdf",
+    "source": "files/7717/Circular-31_EN.pdf"
+   },
+   {
+    "src": "media/files/7717/國際足總第31號通函0603 _CH.pdf",
+    "name": "國際足總第31號通函0603 _CH.pdf",
+    "kind": "pdf",
+    "bytes": 1494981,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7717/國際足總第31號通函0603%20_CH.pdf",
+    "source": "files/7717/國際足總第31號通函0603 _CH.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -548,7 +939,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/lotg/7717-202506101450.html"
+   "url": "https://www.ctfa.com.tw/download/lotg/7717-202506101450.html",
+   "id": 7717,
+   "section": "相關檔案下載"
   }
  },
  {
@@ -560,7 +953,17 @@
   },
   "date": "2025-06-04",
   "year": 2025,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/7704/中華民國足球協會114年度辦理教練資格檢定及管理實施計畫.pdf",
+    "name": "中華民國足球協會114年度辦理教練資格檢定及管理實施計畫.pdf",
+    "kind": "pdf",
+    "bytes": 634009,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7704/中華民國足球協會114年度辦理教練資格檢定及管理實施計畫.pdf",
+    "source": "files/7704/中華民國足球協會114年度辦理教練資格檢定及管理實施計畫.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -571,7 +974,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/coach/download-files/7704-11.html"
+   "url": "https://www.ctfa.com.tw/coach/download-files/7704-11.html",
+   "id": 7704,
+   "section": "相關檔案文件下載"
   }
  },
  {
@@ -583,7 +988,26 @@
   },
   "date": "2025-01-02",
   "year": 2025,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/6883/中華民國足球協會增能講習申請要點.docx",
+    "name": "中華民國足球協會增能講習申請要點.docx",
+    "kind": "doc",
+    "bytes": 46778,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6883/中華民國足球協會增能講習申請要點.docx",
+    "source": "files/6883/中華民國足球協會增能講習申請要點.docx"
+   },
+   {
+    "src": "media/files/6883/增能研習會_成果報告書_範本.docx",
+    "name": "增能研習會_成果報告書_範本.docx",
+    "kind": "doc",
+    "bytes": 29525,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6883/增能研習會_成果報告書_範本.docx",
+    "source": "files/6883/增能研習會_成果報告書_範本.docx"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -594,7 +1018,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/coach/download-files/6883-20231225-1422.html"
+   "url": "https://www.ctfa.com.tw/coach/download-files/6883-20231225-1422.html",
+   "id": 6883,
+   "section": "相關檔案文件下載"
   }
  },
  {
@@ -606,7 +1032,17 @@
   },
   "date": "2024-07-09",
   "year": 2024,
-  "files": [],
+  "files": [
+   {
+    "src": "media/files/7212/FIFA Integrity Handbook 2024_EN.pdf",
+    "name": "FIFA Integrity Handbook 2024_EN.pdf",
+    "kind": "pdf",
+    "bytes": 5998856,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7212/FIFA%20Integrity%20Handbook%202024_EN.pdf",
+    "source": "files/7212/FIFA Integrity Handbook 2024_EN.pdf"
+   }
+  ],
   "current": true,
   "tags": {
    "teams": [],
@@ -617,7 +1053,9 @@
   "translation": "machine",
   "origin": "real",
   "legacy": {
-   "url": "https://www.ctfa.com.tw/download/fifa-documents/7212-fifa-integrity-handbook-2024-en.html"
+   "url": "https://www.ctfa.com.tw/download/fifa-documents/7212-fifa-integrity-handbook-2024-en.html",
+   "id": 7212,
+   "section": "國際足總相關規定"
   }
  },
  {
@@ -1096,6 +1534,2590 @@
   "legacy": {
    "id": 7474,
    "url": "https://www.ctfa.com.tw/aboutus/2025-01-15-07-35-29/7474-1120528.html"
+  }
+ },
+ {
+  "id": "8281",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第22次理事會暨第11次監事會議紀錄",
+   "en": null
+  },
+  "date": "2026-04-27",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8281/理監事會議紀錄1150513.pdf",
+    "name": "第13屆第22次理事會暨第11次監事會議紀錄",
+    "kind": "pdf",
+    "bytes": 136141,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8281/理監事會議紀錄1150513.pdf",
+    "source": "files/8281/理監事會議紀錄1150513.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8281,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8281-115022.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8184",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第44次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2026-03-19",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8184/第13屆第44次選訓會議紀錄0302.pdf",
+    "name": "第13屆第44次選訓會議紀錄0302.pdf",
+    "kind": "pdf",
+    "bytes": 212722,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8184/第13屆第44次選訓會議紀錄0302.pdf",
+    "source": "files/8184/第13屆第44次選訓會議紀錄0302.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8184,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8184-13-44.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8157",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第43次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2026-03-05",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8157/第43次選訓會議紀錄-0225.pdf",
+    "name": "第43次選訓會議紀錄-0225.pdf",
+    "kind": "pdf",
+    "bytes": 387351,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8157/第43次選訓會議紀錄-0225.pdf",
+    "source": "files/8157/第43次選訓會議紀錄-0225.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8157,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8157-13-43.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8177",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第21次理事會 & 第10次臨時監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-27",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8177/第13屆第21次臨時理事會暨第10次臨時監事會議紀錄1141231.pdf",
+    "name": "第13屆第21次理事會 & 第10次臨時監事會 會議紀錄",
+    "kind": "pdf",
+    "bytes": 142878,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8177/第13屆第21次臨時理事會暨第10次臨時監事會議紀錄1141231.pdf",
+    "source": "files/8177/第13屆第21次臨時理事會暨第10次臨時監事會議紀錄1141231.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8177,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8177-115162.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8129",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第42次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-22",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8129/第42次選訓會議紀錄.pdf",
+    "name": "第42次選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 315959,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8129/第42次選訓會議紀錄.pdf",
+    "source": "files/8129/第42次選訓會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8129,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8129-13-42.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8179",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第5次臨時會員大會會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-12",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8179/第13屆第5次會員大會會議紀錄.pdf",
+    "name": "第13屆第5次臨時會員大會會議紀錄",
+    "kind": "pdf",
+    "bytes": 201021,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8179/第13屆第5次會員大會會議紀錄.pdf",
+    "source": "files/8179/第13屆第5次會員大會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8179,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8179-115062.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8122",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第41次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-12",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8122/第13屆第41次選訓會議會議紀錄.pdf",
+    "name": "第13屆第41次選訓會議會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 431285,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8122/第13屆第41次選訓會議會議紀錄.pdf",
+    "source": "files/8122/第13屆第41次選訓會議會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8122,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8122-13-41.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8176",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第20次理事會會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-05",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8176/第13屆第20次臨時理事會議紀錄1141213.pdf",
+    "name": "第13屆第20次理事會會議紀錄",
+    "kind": "pdf",
+    "bytes": 102321,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8176/第13屆第20次臨時理事會議紀錄1141213.pdf",
+    "source": "files/8176/第13屆第20次臨時理事會議紀錄1141213.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8176,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8176-114025.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8175",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第19次理事會會議紀錄",
+   "en": null
+  },
+  "date": "2026-01-05",
+  "year": 2026,
+  "files": [
+   {
+    "src": "media/files/8175/第13屆第19次臨時理事會議紀錄確認1141118.pdf",
+    "name": "第13屆第19次臨時理事會議紀錄",
+    "kind": "pdf",
+    "bytes": 90036,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8175/第13屆第19次臨時理事會議紀錄確認1141118.pdf",
+    "source": "files/8175/第13屆第19次臨時理事會議紀錄確認1141118.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8175,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8175-114022.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8114",
+  "type": "laws",
+  "title": {
+   "zh": "公告2025-26新修訂FUTSAL足球規則",
+   "en": null
+  },
+  "date": "2025-12-29",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8114/2025-26 Futsal 新修訂足球規則.pdf",
+    "name": "2025-26 Futsal 新修訂足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 593060,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8114/2025-26%20Futsal%20新修訂足球規則.pdf",
+    "source": "files/8114/2025-26 Futsal 新修訂足球規則.pdf"
+   },
+   {
+    "src": "media/files/8114/Futsal Laws of the Game 2025-2026 Summary of changes_EN.pdf",
+    "name": "Futsal Laws of the Game 2025-2026 Summary of changes_EN.pdf",
+    "kind": "pdf",
+    "bytes": 396544,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8114/Futsal%20Laws%20of%20the%20Game%202025-2026%20Summary%20of%20changes_EN.pdf",
+    "source": "files/8114/Futsal Laws of the Game 2025-2026 Summary of changes_EN.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8114,
+   "url": "https://www.ctfa.com.tw/download/lotg/8114-202512290900.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "8105",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第39次及40次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-12-15",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8105/會議紀錄-第40次選訓會議.pdf",
+    "name": "會議紀錄-第40次選訓會議.pdf",
+    "kind": "pdf",
+    "bytes": 395323,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8105/會議紀錄-第40次選訓會議.pdf",
+    "source": "files/8105/會議紀錄-第40次選訓會議.pdf"
+   },
+   {
+    "src": "media/files/8105/會議記錄第39次選訓會議-1106.pdf",
+    "name": "會議記錄第39次選訓會議-1106.pdf",
+    "kind": "pdf",
+    "bytes": 363144,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8105/會議記錄第39次選訓會議-1106.pdf",
+    "source": "files/8105/會議記錄第39次選訓會議-1106.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8105,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8105-13-39-40.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8178",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第9次監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2025-12-10",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8178/第13屆第9次監事會會議紀錄1141112.pdf",
+    "name": "第13屆第9次監事會 會議紀錄",
+    "kind": "pdf",
+    "bytes": 127724,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8178/第13屆第9次監事會會議紀錄1141112.pdf",
+    "source": "files/8178/第13屆第9次監事會會議紀錄1141112.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8178,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8178-1142880.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8174",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第18次理事會會議紀錄",
+   "en": null
+  },
+  "date": "2025-12-10",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8174/115年預算表.pdf",
+    "name": "115年度預算表",
+    "kind": "pdf",
+    "bytes": 141036,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8174/115年預算表.pdf",
+    "source": "files/8174/115年預算表.pdf"
+   },
+   {
+    "src": "media/files/8174/第13屆第18次理事會議紀錄1141108.pdf",
+    "name": "第13屆第18次理事會會議紀錄",
+    "kind": "pdf",
+    "bytes": 156686,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8174/第13屆第18次理事會議紀錄1141108.pdf",
+    "source": "files/8174/第13屆第18次理事會議紀錄1141108.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8174,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8174-1142891.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8052",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第38次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-10-29",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8052/第38次選訓會議紀錄.pdf",
+    "name": "第38次選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 406776,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8052/第38次選訓會議紀錄.pdf",
+    "source": "files/8052/第38次選訓會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8052,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8052-13-38.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "8051",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第35、36、37次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-10-22",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/8051/第35次選訓會議紀錄.pdf",
+    "name": "第35次選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 399924,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8051/第35次選訓會議紀錄.pdf",
+    "source": "files/8051/第35次選訓會議紀錄.pdf"
+   },
+   {
+    "src": "media/files/8051/第36次選訓會議紀錄1007.pdf",
+    "name": "第36次選訓會議紀錄1007.pdf",
+    "kind": "pdf",
+    "bytes": 371641,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8051/第36次選訓會議紀錄1007.pdf",
+    "source": "files/8051/第36次選訓會議紀錄1007.pdf"
+   },
+   {
+    "src": "media/files/8051/第37次臨時選訓會議紀錄1015.pdf",
+    "name": "第37次臨時選訓會議紀錄1015.pdf",
+    "kind": "pdf",
+    "bytes": 268723,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/8051/第37次臨時選訓會議紀錄1015.pdf",
+    "source": "files/8051/第37次臨時選訓會議紀錄1015.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 8051,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/8051-13-37.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7972",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第34次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-09-17",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7972/第34次選訓會議紀錄.pdf",
+    "name": "第34次選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 319570,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7972/第34次選訓會議紀錄.pdf",
+    "source": "files/7972/第34次選訓會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7972,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7972-13-34.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7957",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第33次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-09-11",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7957/會議記錄(第33次選訓會議).pdf",
+    "name": "會議記錄(第33次選訓會議).pdf",
+    "kind": "pdf",
+    "bytes": 413100,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7957/會議記錄(第33次選訓會議).pdf",
+    "source": "files/7957/會議記錄(第33次選訓會議).pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7957,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7957-13-33.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7921",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第17次理事會會議紀錄",
+   "en": null
+  },
+  "date": "2025-08-26",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7921/第13屆第17次理事會議紀錄.pdf",
+    "name": "第13屆第17次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 141990,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7921/第13屆第17次理事會議紀錄.pdf",
+    "source": "files/7921/第13屆第17次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7921,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7921-20250826.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7920",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第8次監事會會議紀錄",
+   "en": null
+  },
+  "date": "2025-08-26",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7920/第13屆第8次監事會會議紀錄.pdf",
+    "name": "第13屆第8次監事會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 101349,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7920/第13屆第8次監事會會議紀錄.pdf",
+    "source": "files/7920/第13屆第8次監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7920,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7920-13-8.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7866",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第32次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-08-08",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7866/第32次選訓會議會議紀錄.pdf",
+    "name": "第32次選訓會議會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 506430,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7866/第32次選訓會議會議紀錄.pdf",
+    "source": "files/7866/第32次選訓會議會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7866,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7866-13-32.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7829",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第31次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-07-21",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7829/第31次選訓會議紀錄0718.pdf",
+    "name": "第31次選訓會議紀錄0718.pdf",
+    "kind": "pdf",
+    "bytes": 420043,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7829/第31次選訓會議紀錄0718.pdf",
+    "source": "files/7829/第31次選訓會議紀錄0718.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7829,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7829-13-31.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7762",
+  "type": "laws",
+  "title": {
+   "zh": "2025-26新修訂足球規則",
+   "en": null
+  },
+  "date": "2025-06-26",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7762/Changes to the Laws of the Game 2025_26 CH .pdf",
+    "name": "Changes to the Laws of the Game 2025_26 CH .pdf",
+    "kind": "pdf",
+    "bytes": 844115,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7762/Changes%20to%20the%20Laws%20of%20the%20Game%202025_26%20CH%20.pdf",
+    "source": "files/7762/Changes to the Laws of the Game 2025_26 CH .pdf"
+   },
+   {
+    "src": "media/files/7762/Changes to the Laws of the Game 2025_26.pdf",
+    "name": "Changes to the Laws of the Game 2025_26.pdf",
+    "kind": "pdf",
+    "bytes": 1831213,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7762/Changes%20to%20the%20Laws%20of%20the%20Game%202025_26.pdf",
+    "source": "files/7762/Changes to the Laws of the Game 2025_26.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7762,
+   "url": "https://www.ctfa.com.tw/download/lotg/7762-202506261615.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7757",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第10次五人制足球委員會會議紀綠",
+   "en": null
+  },
+  "date": "2025-06-25",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7757/中華民國足球協會第13屆第10次五人制足球委員會會議紀綠 (1).pdf",
+    "name": "中華民國足球協會第13屆第10次五人制足球委員會會議紀綠 (1).pdf",
+    "kind": "pdf",
+    "bytes": 248819,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7757/中華民國足球協會第13屆第10次五人制足球委員會會議紀綠%20(1).pdf",
+    "source": "files/7757/中華民國足球協會第13屆第10次五人制足球委員會會議紀綠 (1).pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7757,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7757-20250625-1600.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7746",
+  "type": "finance",
+  "title": {
+   "zh": "公告本會113年財務報表、113及112年度會計師查核報告書、114年度收支預算表",
+   "en": null
+  },
+  "date": "2025-06-20",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7746/113及112年會計師查核報告書.pdf",
+    "name": "113及112年會計師查核報告書.pdf",
+    "kind": "pdf",
+    "bytes": 7264104,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7746/113及112年會計師查核報告書.pdf",
+    "source": "files/7746/113及112年會計師查核報告書.pdf"
+   },
+   {
+    "src": "media/files/7746/113年決算表、資產負債表、補助款、捐贈收入、財產目錄.pdf",
+    "name": "113年決算表、資產負債表、補助款、捐贈收入、財產目錄.pdf",
+    "kind": "pdf",
+    "bytes": 5478478,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7746/113年決算表、資產負債表、補助款、捐贈收入、財產目錄.pdf",
+    "source": "files/7746/113年決算表、資產負債表、補助款、捐贈收入、財產目錄.pdf"
+   },
+   {
+    "src": "media/files/7746/114收支預算表.pdf",
+    "name": "114收支預算表.pdf",
+    "kind": "pdf",
+    "bytes": 173529,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7746/114收支預算表.pdf",
+    "source": "files/7746/114收支預算表.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7746,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7746-1140524-113.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7745",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第4次會員大會 會議紀錄",
+   "en": null
+  },
+  "date": "2025-06-20",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7745/第13屆第4次會員大會會議紀錄.pdf",
+    "name": "第13屆第4次會員大會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 353823,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7745/第13屆第4次會員大會會議紀錄.pdf",
+    "source": "files/7745/第13屆第4次會員大會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7745,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7745-1140524-04.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7732",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第30次線上選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-06-15",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7732/第30次選訓會議會議紀錄.pdf",
+    "name": "第30次選訓會議會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 341360,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7732/第30次選訓會議會議紀錄.pdf",
+    "source": "files/7732/第30次選訓會議會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7732,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7732-13-30.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7703",
+  "type": "coaches",
+  "title": {
+   "zh": "114年度中華民國足球協會辦理教練培訓資格檢定及實施計畫",
+   "en": null
+  },
+  "date": "2025-06-04",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7703/114年度中華民國足球協會辦理教練培訓資格檢定及實施計畫.pdf",
+    "name": "114年度中華民國足球協會辦理教練培訓資格檢定及實施計畫.pdf",
+    "kind": "pdf",
+    "bytes": 769715,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7703/114年度中華民國足球協會辦理教練培訓資格檢定及實施計畫.pdf",
+    "source": "files/7703/114年度中華民國足球協會辦理教練培訓資格檢定及實施計畫.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7703,
+   "url": "https://www.ctfa.com.tw/coach/download-files/7703-114.html",
+   "section": "相關檔案文件下載"
+  }
+ },
+ {
+  "id": "7692",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第16次理事會議紀錄",
+   "en": null
+  },
+  "date": "2025-06-03",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7692/第13屆第16次理事會議紀錄.pdf",
+    "name": "第13屆第16次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 133293,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7692/第13屆第16次理事會議紀錄.pdf",
+    "source": "files/7692/第13屆第16次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7692,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7692-13-16-20250603.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7691",
+  "type": "finance",
+  "title": {
+   "zh": "第13屆第7次臨時監事會",
+   "en": null
+  },
+  "date": "2025-06-03",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7691/第13屆第7次臨時監事會會議紀錄.pdf",
+    "name": "第13屆第7次臨時監事會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 81012,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7691/第13屆第7次臨時監事會會議紀錄.pdf",
+    "source": "files/7691/第13屆第7次臨時監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7691,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7691-13-07-20250603.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7671",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第29次線上臨時選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-05-20",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7671/會議紀錄(第29次選訓會議).pdf",
+    "name": "會議紀錄(第29次選訓會議).pdf",
+    "kind": "pdf",
+    "bytes": 380212,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7671/會議紀錄(第29次選訓會議).pdf",
+    "source": "files/7671/會議紀錄(第29次選訓會議).pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7671,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7671-13-29.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7614",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第28次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-04-23",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7614/會議紀錄(第28次選訓會議).pdf",
+    "name": "會議紀錄(第28次選訓會議).pdf",
+    "kind": "pdf",
+    "bytes": 230241,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7614/會議紀錄(第28次選訓會議).pdf",
+    "source": "files/7614/會議紀錄(第28次選訓會議).pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7614,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7614-13-28.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7582",
+  "type": "laws",
+  "title": {
+   "zh": "2024/25五人制足球規則(中文)",
+   "en": null
+  },
+  "date": "2025-04-09",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7582/2024~25 中文版五人制足球規則.pdf",
+    "name": "2024~25 中文版五人制足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 5610865,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7582/2024~25%20中文版五人制足球規則.pdf",
+    "source": "files/7582/2024~25 中文版五人制足球規則.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7582,
+   "url": "https://www.ctfa.com.tw/download/lotg/7582-202504090955.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7570",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第27次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-03-31",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7570/會議紀綠(第27次選訓會議).pdf",
+    "name": "會議紀綠(第27次選訓會議).pdf",
+    "kind": "pdf",
+    "bytes": 288300,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7570/會議紀綠(第27次選訓會議).pdf",
+    "source": "files/7570/會議紀綠(第27次選訓會議).pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7570,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7570-114-03-31-1.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "6888",
+  "type": "coaches",
+  "title": {
+   "zh": "114年度地方足球組織申辦教練講習",
+   "en": null
+  },
+  "date": "2025-03-27",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/6888/114年度地方足球組織申辦教練講習 (範本).docx",
+    "name": "114年度地方足球組織申辦教練講習 (範本).docx",
+    "kind": "doc",
+    "bytes": 24552,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/114年度地方足球組織申辦教練講習%20(範本).docx",
+    "source": "files/6888/114年度地方足球組織申辦教練講習 (範本).docx"
+   },
+   {
+    "src": "media/files/6888/Safeguarding­_FUTSAL.pdf",
+    "name": "Safeguarding­_FUTSAL.pdf",
+    "kind": "pdf",
+    "bytes": 331282,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/Safeguarding­_FUTSAL.pdf",
+    "source": "files/6888/Safeguarding­_FUTSAL.pdf"
+   },
+   {
+    "src": "media/files/6888/Safeguarding.pdf",
+    "name": "Safeguarding.pdf",
+    "kind": "pdf",
+    "bytes": 338293,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/Safeguarding.pdf",
+    "source": "files/6888/Safeguarding.pdf"
+   },
+   {
+    "src": "media/files/6888/中華體總_講習會_成果報告書_範本.docx",
+    "name": "中華體總_講習會_成果報告書_範本.docx",
+    "kind": "doc",
+    "bytes": 24115,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/中華體總_講習會_成果報告書_範本.docx",
+    "source": "files/6888/中華體總_講習會_成果報告書_範本.docx"
+   },
+   {
+    "src": "media/files/6888/具結書國家A級CTFA B.pdf",
+    "name": "具結書國家A級CTFA B.pdf",
+    "kind": "pdf",
+    "bytes": 104515,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/具結書國家A級CTFA%20B.pdf",
+    "source": "files/6888/具結書國家A級CTFA B.pdf"
+   },
+   {
+    "src": "media/files/6888/具結書國家B級CTFA C.pdf",
+    "name": "具結書國家B級CTFA C.pdf",
+    "kind": "pdf",
+    "bytes": 104509,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/具結書國家B級CTFA%20C.pdf",
+    "source": "files/6888/具結書國家B級CTFA C.pdf"
+   },
+   {
+    "src": "media/files/6888/具結書國家C級CTFAD.pdf",
+    "name": "具結書國家C級CTFAD.pdf",
+    "kind": "pdf",
+    "bytes": 104518,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6888/具結書國家C級CTFAD.pdf",
+    "source": "files/6888/具結書國家C級CTFAD.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6888,
+   "url": "https://www.ctfa.com.tw/coach/download-files/6888-20031226-1416.html",
+   "section": "相關檔案文件下載"
+  }
+ },
+ {
+  "id": "7545",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第15次理事會 會議紀錄",
+   "en": null
+  },
+  "date": "2025-03-13",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7545/第13屆第15次理事會議紀錄.pdf",
+    "name": "第13屆第15次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 414954,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7545/第13屆第15次理事會議紀錄.pdf",
+    "source": "files/7545/第13屆第15次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7545,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7545-13-15.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7534",
+  "type": "referees",
+  "title": {
+   "zh": "114年度辦理裁判證效期展延申請辦法",
+   "en": null
+  },
+  "date": "2025-03-04",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7534/CTFA裁判證展延申請表.docx",
+    "name": "CTFA裁判證展延申請表.docx",
+    "kind": "doc",
+    "bytes": 26414,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7534/CTFA裁判證展延申請表.docx",
+    "source": "files/7534/CTFA裁判證展延申請表.docx"
+   },
+   {
+    "src": "media/files/7534/CTFA裁判證展延資料檢核表.pdf",
+    "name": "CTFA裁判證展延資料檢核表.pdf",
+    "kind": "pdf",
+    "bytes": 130773,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7534/CTFA裁判證展延資料檢核表.pdf",
+    "source": "files/7534/CTFA裁判證展延資料檢核表.pdf"
+   },
+   {
+    "src": "media/files/7534/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告-20250707.pdf",
+    "name": "中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告-20250707.pdf",
+    "kind": "pdf",
+    "bytes": 279363,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7534/中華民國足球協會辦理（裁判）資格檢定及管理辦法%20專業進修課程公告-20250707.pdf",
+    "source": "files/7534/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告-20250707.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7534,
+   "url": "https://www.ctfa.com.tw/judge/referee-refreshment-system/7534-202503041335.html",
+   "section": "裁判回流架構"
+  }
+ },
+ {
+  "id": "7525",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第25、26次線上臨時選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-02-27",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7525/第25次臨時選訓會議紀錄.pdf",
+    "name": "第25次臨時選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 150771,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7525/第25次臨時選訓會議紀錄.pdf",
+    "source": "files/7525/第25次臨時選訓會議紀錄.pdf"
+   },
+   {
+    "src": "media/files/7525/第26次臨時選訓會議紀錄.pdf",
+    "name": "第26次臨時選訓會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 149941,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7525/第26次臨時選訓會議紀錄.pdf",
+    "source": "files/7525/第26次臨時選訓會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7525,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7525-13-25-26.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7490",
+  "type": "referees",
+  "title": {
+   "zh": "中華民國足球協會114年度辦理裁判資格檢定及管理實施計畫",
+   "en": null
+  },
+  "date": "2025-02-05",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7490/中華民國足球協會114年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "name": "中華民國足球協會114年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "kind": "pdf",
+    "bytes": 247915,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7490/中華民國足球協會114年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "source": "files/7490/中華民國足球協會114年度辦理裁判資格檢定及管理實施計畫-備查版.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7490,
+   "url": "https://www.ctfa.com.tw/download/lotg/7490-202502051630.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7481",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第24次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2025-01-23",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7481/會議紀錄-第24次選訓會議0120修.pdf",
+    "name": "會議紀錄-第24次選訓會議0120修.pdf",
+    "kind": "pdf",
+    "bytes": 226834,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7481/會議紀錄-第24次選訓會議0120修.pdf",
+    "source": "files/7481/會議紀錄-第24次選訓會議0120修.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7481,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7481-13-24.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7473",
+  "type": "laws",
+  "title": {
+   "zh": "公告2024-25新修訂FUTSAL足球規則,",
+   "en": null
+  },
+  "date": "2025-01-15",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7473/Circular 1907_Futsal Laws of the Game 2024-25 CH .pdf",
+    "name": "Circular 1907_Futsal Laws of the Game 2024-25 CH .pdf",
+    "kind": "pdf",
+    "bytes": 371998,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7473/Circular%201907_Futsal%20Laws%20of%20the%20Game%202024-25%20CH%20.pdf",
+    "source": "files/7473/Circular 1907_Futsal Laws of the Game 2024-25 CH .pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7473,
+   "url": "https://www.ctfa.com.tw/download/lotg/7473-202501151031.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7463",
+  "type": "referees",
+  "title": {
+   "zh": "有關教育部公告，因應嚴重特殊傳染性肺炎（COVID-19）疫情之裁判證效期一案",
+   "en": null
+  },
+  "date": "2025-01-03",
+  "year": 2025,
+  "files": [
+   {
+    "src": "media/files/7463/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc",
+    "name": "中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc",
+    "kind": "doc",
+    "bytes": 120320,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7463/中華民國足球協會辦理（裁判）資格檢定及管理辦法%20專業進修課程公告.doc",
+    "source": "files/7463/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc"
+   },
+   {
+    "src": "media/files/7463/教育部公告-111.112不受6小時限制-1130019685A號公告 (1).pdf",
+    "name": "教育部公告-111.112不受6小時限制-1130019685A號公告 (1).pdf",
+    "kind": "pdf",
+    "bytes": 545042,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7463/教育部公告-111.112不受6小時限制-1130019685A號公告%20(1).pdf",
+    "source": "files/7463/教育部公告-111.112不受6小時限制-1130019685A號公告 (1).pdf"
+   },
+   {
+    "src": "media/files/7463/有關教育部公告，因應嚴重特殊傳染性肺炎（COVID-19）疫情之裁判證效期一案_公告版.docx",
+    "name": "有關教育部公告，因應嚴重特殊傳染性肺炎（COVID-19）疫情之裁判證效期一案_公告版.docx",
+    "kind": "doc",
+    "bytes": 298251,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7463/有關教育部公告，因應嚴重特殊傳染性肺炎（COVID-19）疫情之裁判證效期一案_公告版.docx",
+    "source": "files/7463/有關教育部公告，因應嚴重特殊傳染性肺炎（COVID-19）疫情之裁判證效期一案_公告版.docx"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7463,
+   "url": "https://www.ctfa.com.tw/judge/referee-refreshment-system/7463-20250103.html",
+   "section": "裁判回流架構"
+  }
+ },
+ {
+  "id": "7453",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第6次監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-12-20",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7453/第13屆第6次監事會會議紀錄.pdf",
+    "name": "第13屆第6次監事會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 111461,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7453/第13屆第6次監事會會議紀錄.pdf",
+    "source": "files/7453/第13屆第6次監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7453,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7453-2023-13-6.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7442",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第14次理事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-12-11",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7442/第13屆第14次理事會議紀錄.pdf",
+    "name": "第13屆第14次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 99931,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7442/第13屆第14次理事會議紀錄.pdf",
+    "source": "files/7442/第13屆第14次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7442,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7442-13-11-16.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7436",
+  "type": "calendar",
+  "title": {
+   "zh": "2025-26CTFA競賽組年度行事曆草案",
+   "en": null
+  },
+  "date": "2024-12-04",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7436/2026年競賽組年度計劃草案-學童盃更新.pdf",
+    "name": "2026年競賽組年度計劃草案-學童盃更新.pdf",
+    "kind": "pdf",
+    "bytes": 298994,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7436/2026年競賽組年度計劃草案-學童盃更新.pdf",
+    "source": "files/7436/2026年競賽組年度計劃草案-學童盃更新.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7436,
+   "url": "https://www.ctfa.com.tw/20210122-1140/7436-20241204.html",
+   "section": "足協行事曆"
+  }
+ },
+ {
+  "id": "7433",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第23次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2024-12-01",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7433/會議紀錄.pdf",
+    "name": "會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 323708,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7433/會議紀錄.pdf",
+    "source": "files/7433/會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7433,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7433-13-23.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7423",
+  "type": "afc",
+  "title": {
+   "zh": "FIFA Diploma in Football Medicine",
+   "en": null
+  },
+  "date": "2024-11-22",
+  "year": 2024,
+  "files": [],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7423,
+   "url": "https://www.ctfa.com.tw/download/afc-documents/7423-fifa-diploma-in-football-medicine.html",
+   "section": "亞足聯相關規定"
+  }
+ },
+ {
+  "id": "7395",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第22次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2024-11-06",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7395/會議記錄-第22次選訓-修1101.pdf",
+    "name": "會議記錄-第22次選訓-修1101.pdf",
+    "kind": "pdf",
+    "bytes": 247369,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7395/會議記錄-第22次選訓-修1101.pdf",
+    "source": "files/7395/會議記錄-第22次選訓-修1101.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7395,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7395-13-22.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7369",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第21次選訓委員會視訊會議紀錄",
+   "en": null
+  },
+  "date": "2024-10-22",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7369/會議紀錄含簽到表-更新0910.pdf",
+    "name": "會議紀錄含簽到表-更新0910.pdf",
+    "kind": "pdf",
+    "bytes": 520670,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7369/會議紀錄含簽到表-更新0910.pdf",
+    "source": "files/7369/會議紀錄含簽到表-更新0910.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7369,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7369-13-21.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7368",
+  "type": "minutes",
+  "title": {
+   "zh": "中華民國足球協會第13屆第20次選訓委員會會議紀錄",
+   "en": null
+  },
+  "date": "2024-10-22",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7368/(第20次選訓會議)會議記錄.pdf",
+    "name": "(第20次選訓會議)會議記錄.pdf",
+    "kind": "pdf",
+    "bytes": 290848,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7368/(第20次選訓會議)會議記錄.pdf",
+    "source": "files/7368/(第20次選訓會議)會議記錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7368,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7368-113-10-22.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7336",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第13次理事會會議紀錄",
+   "en": null
+  },
+  "date": "2024-10-01",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7336/第13屆第13次理事會議紀錄.pdf",
+    "name": "第13屆第13次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 156531,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7336/第13屆第13次理事會議紀錄.pdf",
+    "source": "files/7336/第13屆第13次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7336,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7336-13-13.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7319",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第5次監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-09-25",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7319/第13屆第5次監事會會議紀錄.pdf",
+    "name": "第13屆第5次監事會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 93235,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7319/第13屆第5次監事會會議紀錄.pdf",
+    "source": "files/7319/第13屆第5次監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7319,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7319-13-5-2.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7243",
+  "type": "laws",
+  "title": {
+   "zh": "2024/25足球規則(中文)",
+   "en": null
+  },
+  "date": "2024-08-06",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7243/2024-2025中文版足球規則.pdf",
+    "name": "2024-2025中文版足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 6731031,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7243/2024-2025中文版足球規則.pdf",
+    "source": "files/7243/2024-2025中文版足球規則.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7243,
+   "url": "https://www.ctfa.com.tw/download/lotg/7243-202408061705.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7155",
+  "type": "finance",
+  "title": {
+   "zh": "公告本會112年財務報表、112及111年度會計師查核報告",
+   "en": null
+  },
+  "date": "2024-06-12",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7155/112及111年度會計師查核報告書.pdf",
+    "name": "112及111年度會計師查核報告書.pdf",
+    "kind": "pdf",
+    "bytes": 12761669,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7155/112及111年度會計師查核報告書.pdf",
+    "source": "files/7155/112及111年度會計師查核報告書.pdf"
+   },
+   {
+    "src": "media/files/7155/112年收支決算表及資產負債表、政府補助一覽表、財產目錄.pdf",
+    "name": "112年收支決算表及資產負債表、政府補助一覽表、財產目錄.pdf",
+    "kind": "pdf",
+    "bytes": 7795877,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7155/112年收支決算表及資產負債表、政府補助一覽表、財產目錄.pdf",
+    "source": "files/7155/112年收支決算表及資產負債表、政府補助一覽表、財產目錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7155,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7155-113-06-12.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7154",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第12次理事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-06-12",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7154/第13屆第12次理事會議紀錄.pdf",
+    "name": "第13屆第12次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 146288,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7154/第13屆第12次理事會議紀錄.pdf",
+    "source": "files/7154/第13屆第12次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7154,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7154-13-6-12-01.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7149",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第4次監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-06-11",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7149/第13屆第4次監事會會議紀錄.pdf",
+    "name": "第13屆第4次監事會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 88538,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7149/第13屆第4次監事會會議紀錄.pdf",
+    "source": "files/7149/第13屆第4次監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7149,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7149-13-4.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7094",
+  "type": "laws",
+  "title": {
+   "zh": "2024-25新修訂足球規則",
+   "en": null
+  },
+  "date": "2024-05-08",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7094/Law_Changes_2024_CH v1.pdf",
+    "name": "Law_Changes_2024_CH v1.pdf",
+    "kind": "pdf",
+    "bytes": 582992,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7094/Law_Changes_2024_CH%20v1.pdf",
+    "source": "files/7094/Law_Changes_2024_CH v1.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7094,
+   "url": "https://www.ctfa.com.tw/download/lotg/7094-202405080955.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7072",
+  "type": "laws",
+  "title": {
+   "zh": "2023/24五人制足球規則(中文)",
+   "en": null
+  },
+  "date": "2024-04-29",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7072/2023~2024 Futsal law of the game CH  V.2.pdf",
+    "name": "2023~2024 Futsal law of the game CH  V.2.pdf",
+    "kind": "pdf",
+    "bytes": 6360367,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7072/2023~2024%20Futsal%20law%20of%20the%20game%20CH%20%20V.2.pdf",
+    "source": "files/7072/2023~2024 Futsal law of the game CH  V.2.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7072,
+   "url": "https://www.ctfa.com.tw/download/lotg/7072-202404290921.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7067",
+  "type": "referees",
+  "title": {
+   "zh": "中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告",
+   "en": null
+  },
+  "date": "2024-04-25",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7067/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc",
+    "name": "中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc",
+    "kind": "doc",
+    "bytes": 120320,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7067/中華民國足球協會辦理（裁判）資格檢定及管理辦法%20專業進修課程公告.doc",
+    "source": "files/7067/中華民國足球協會辦理（裁判）資格檢定及管理辦法 專業進修課程公告.doc"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7067,
+   "url": "https://www.ctfa.com.tw/judge/referee-refreshment-system/7067-20240425.html",
+   "section": "裁判回流架構"
+  }
+ },
+ {
+  "id": "7043",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第3次會員大會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-04-09",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7043/中華足協第13屆第3次會員大會會議紀錄.pdf",
+    "name": "中華足協第13屆第3次會員大會會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 386674,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7043/中華足協第13屆第3次會員大會會議紀錄.pdf",
+    "source": "files/7043/中華足協第13屆第3次會員大會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7043,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7043-113-04.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7042",
+  "type": "finance",
+  "title": {
+   "zh": "公告本會112年財務報表、113年預算表",
+   "en": null
+  },
+  "date": "2024-04-09",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7042/112年財務報表.pdf",
+    "name": "112年財務報表.pdf",
+    "kind": "pdf",
+    "bytes": 7286577,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7042/112年財務報表.pdf",
+    "source": "files/7042/112年財務報表.pdf"
+   },
+   {
+    "src": "media/files/7042/113年收支預算表.pdf",
+    "name": "113年收支預算表.pdf",
+    "kind": "pdf",
+    "bytes": 98114,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7042/113年收支預算表.pdf",
+    "source": "files/7042/113年收支預算表.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7042,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7042-202404.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7014",
+  "type": "laws",
+  "title": {
+   "zh": "2023-2024新修訂五人制足球規則",
+   "en": null
+  },
+  "date": "2024-03-14",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7014/Circular 1868_Futsal Laws of the Game 2023-24 CH V2.pdf",
+    "name": "Circular 1868_Futsal Laws of the Game 2023-24 CH V2.pdf",
+    "kind": "pdf",
+    "bytes": 793370,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7014/Circular%201868_Futsal%20Laws%20of%20the%20Game%202023-24%20CH%20V2.pdf",
+    "source": "files/7014/Circular 1868_Futsal Laws of the Game 2023-24 CH V2.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7014,
+   "url": "https://www.ctfa.com.tw/download/lotg/7014-202403140930.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7013",
+  "type": "referees",
+  "title": {
+   "zh": "中華民國足球協會113年度辦理裁判資格檢定及管理實施計畫",
+   "en": null
+  },
+  "date": "2024-03-13",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7013/中華民國足球協會113年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "name": "中華民國足球協會113年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "kind": "pdf",
+    "bytes": 243542,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7013/中華民國足球協會113年度辦理裁判資格檢定及管理實施計畫-備查版.pdf",
+    "source": "files/7013/中華民國足球協會113年度辦理裁判資格檢定及管理實施計畫-備查版.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7013,
+   "url": "https://www.ctfa.com.tw/download/lotg/7013-20241515.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "7006",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第3次監事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-03-11",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7006/1130301第13屆第3次監事會會議紀錄.pdf",
+    "name": "第13屆第3次監事會 會議紀錄",
+    "kind": "pdf",
+    "bytes": 103750,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7006/1130301第13屆第3次監事會會議紀錄.pdf",
+    "source": "files/7006/1130301第13屆第3次監事會會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7006,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7006-13-3.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "7005",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第11次臨時理事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-03-11",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/7005/第13屆第11次臨時理事會議紀錄.pdf",
+    "name": "第13屆第11次臨時理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 85967,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/7005/第13屆第11次臨時理事會議紀錄.pdf",
+    "source": "files/7005/第13屆第11次臨時理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 7005,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/7005-20240311.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "6983",
+  "type": "minutes",
+  "title": {
+   "zh": "第13屆第10次理事會 會議紀錄",
+   "en": null
+  },
+  "date": "2024-02-29",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/6983/第13屆第10次理事會議紀錄.pdf",
+    "name": "第13屆第10次理事會議紀錄.pdf",
+    "kind": "pdf",
+    "bytes": 114541,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6983/第13屆第10次理事會議紀錄.pdf",
+    "source": "files/6983/第13屆第10次理事會議紀錄.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6983,
+   "url": "https://www.ctfa.com.tw/aboutus/financial-report/6983-13-10.html",
+   "section": "財務報告/會議記錄"
+  }
+ },
+ {
+  "id": "6969",
+  "type": "calendar",
+  "title": {
+   "zh": "2024中華民國足球協會國內賽事行事曆",
+   "en": null
+  },
+  "date": "2024-02-07",
+  "year": 2024,
+  "files": [],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6969,
+   "url": "https://www.ctfa.com.tw/20210122-1140/6969-2024-domestic.html",
+   "section": "足協行事曆"
+  }
+ },
+ {
+  "id": "6901",
+  "type": "laws",
+  "title": {
+   "zh": "2023/24中文版足球規則",
+   "en": null
+  },
+  "date": "2024-01-04",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/6901/2023-2024中文版足球規則.pdf",
+    "name": "2023-2024中文版足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 8445821,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6901/2023-2024中文版足球規則.pdf",
+    "source": "files/6901/2023-2024中文版足球規則.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6901,
+   "url": "https://www.ctfa.com.tw/download/lotg/6901-202404010949.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "6900",
+  "type": "laws",
+  "title": {
+   "zh": "2022/23中文版足球規則",
+   "en": null
+  },
+  "date": "2024-01-04",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/6900/2022-2023中文版足球規則.pdf",
+    "name": "2022-2023中文版足球規則.pdf",
+    "kind": "pdf",
+    "bytes": 9176883,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6900/2022-2023中文版足球規則.pdf",
+    "source": "files/6900/2022-2023中文版足球規則.pdf"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6900,
+   "url": "https://www.ctfa.com.tw/download/lotg/6900-202401040938.html",
+   "section": "相關檔案下載"
+  }
+ },
+ {
+  "id": "6899",
+  "type": "coaches",
+  "title": {
+   "zh": "CTFA RECC 申請表",
+   "en": null
+  },
+  "date": "2024-01-03",
+  "year": 2024,
+  "files": [
+   {
+    "src": "media/files/6899/CTFA RECC 申請表.docx",
+    "name": "CTFA RECC 申請表.docx",
+    "kind": "doc",
+    "bytes": 48157,
+    "lang": "zh",
+    "legacy_url": "https://www.ctfa.com.tw/attachments/article/6899/CTFA%20RECC%20申請表.docx",
+    "source": "files/6899/CTFA RECC 申請表.docx"
+   }
+  ],
+  "current": true,
+  "tags": {
+   "teams": [],
+   "competitions": [],
+   "clubs": [],
+   "topics": []
+  },
+  "translation": "none",
+  "origin": "real",
+  "legacy": {
+   "id": 6899,
+   "url": "https://www.ctfa.com.tw/coach/download-files/6899-2024-1-3-10-27.html",
+   "section": "相關檔案文件下載"
   }
  }
 ]

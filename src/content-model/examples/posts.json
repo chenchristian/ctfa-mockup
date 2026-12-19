@@ -1,79 +1,35 @@
 [
   {
-    "id": 8491,
-    "kind": "news",
-    "category": "women",
-    "date": "2026-09-21",
+    "id": 8444,
+    "kind": "notice",
+    "date": "2026-12-15",
     "title": {
-      "en": "Into the last eight: Chinese Taipei take on champions Japan, North Korea next on 25 September",
-      "zh": "中華女足全力迎戰衛冕軍日本 小組第二晉級八強、25日對戰北韓"
+      "zh": "(2026.12.15更新)2026/27台灣青年足球聯賽完整賽程暨成績公告",
+      "en": null
     },
     "body": {
-      "zh": [
-        {
-          "type": "p",
-          "text": "2026愛知・名古屋亞洲運動會女子足球小組賽最終輪今（21）日登場，中華女子足球代表隊迎戰上屆亞運金牌得主、日本隊。中華隊雖以0比4不敵力拚衛冕的日本隊，仍憑藉前兩戰擊敗越南、泰國所累積的6分，以小組第二名晉級八強。"
-        },
-        {
-          "type": "p",
-          "text": "面對整體實力堅強、控球與傳導節奏出色的日本隊，中華女足開賽即面臨高強度攻勢。第6分鐘，日本隊把握12碼罰球機會，由寶田紗織操刀破門，率先取得領先；第18分鐘，日本隊再從邊路突破後送入禁區，神谷千菜接應得分，中華隊上半場以0比2落後。"
-        },
-        {
-          "type": "p",
-          "text": "易邊後，日本隊於第50分鐘及第57分鐘再度進球，將比分擴大為4比0。中華隊持續透過人員與陣型調整尋找反擊機會，並在防守端全力應對對手攻勢。"
-        },
-        {
-          "type": "p",
-          "text": "儘管比分落後，中華女足並未放慢節奏，持續以積極跑動、前場壓迫與反擊嘗試尋找進攻空間。面對日本隊強大的整體實力，球隊仍奮戰至最後一刻，全力把握每一次攻守機會，終場以0比4不敵日本。"
-        },
-        {
-          "type": "p",
-          "text": "雖未能在小組賽最後一戰帶走勝利，中華女足在三場賽事中先後擊敗越南與泰國，展現團隊韌性與拚戰精神；面對亞洲強權日本，球隊亦全力奮戰至終場。小組賽三戰結束，中華女足以小組第二名晉級八強。"
-        },
-        {
-          "type": "p",
-          "text": "接下來球隊將重新整備、調整狀態，把小組賽累積的經驗帶入淘汰賽，全力迎接八強挑戰，持續為台灣而戰。"
-        },
-        {
-          "type": "p",
-          "text": "9月25日（週五）下午14:00（台灣時間）對戰北韓"
-        }
-      ],
-      "en": [
-        {
-          "type": "p",
-          "text": "Chinese Taipei are through to the quarter-finals of the Asian Games despite a 4–0 defeat by defending champions Japan in their last group match."
-        },
-        {
-          "type": "p",
-          "text": "Japan scored from an early penalty and added a second before half-time, then struck twice more after the break. Chinese Taipei kept pressing and looking for chances on the counter until the final whistle."
-        },
-        {
-          "type": "p",
-          "text": "Wins over Vietnam and Thailand had already earned six points, enough for second place in the group. Next is a quarter-final against North Korea on Friday 25 September, at 14:00 Taiwan time."
-        }
-      ]
+      "zh": [],
+      "en": null
     },
     "gallery": [],
     "attachments": [],
     "tags": {
       "teams": [],
-      "competitions": [],
+      "competitions": [
+        "youth-league"
+      ],
       "clubs": [],
       "topics": []
     },
     "featured": false,
-    "translation": "machine",
+    "translation": "none",
     "origin": "real",
     "legacy": {
-      "id": 8491,
-      "url": "https://www.ctfa.com.tw/representative/women-national-team/8491-20260921.html"
+      "id": 8444,
+      "url": "https://www.ctfa.com.tw/latest-news/ctfa-announcement/tyfl-annoucement/8444-2026-27-0903.html",
+      "section": "台灣青年足球聯賽"
     },
-    "image": {
-      "src": "photos/8491.webp",
-      "credit": "©AINAGOC",
-      "held": true
-    },
-    "match": "women-2026-09-21"
+    "notice_type": "schedule",
+    "withheld": "names"
   }
 ]
